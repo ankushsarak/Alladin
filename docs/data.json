@@ -1,22 +1,20 @@
 {
- "generated": "2026-12-03T05:35:55.114619+05:30",
- "generated_utc": "2026-12-03T00:09:42.262641+00:00",
+ "generated": "2026-12-03T15:06:06.482889+05:30",
+ "generated_utc": "2026-12-03T09:39:12.317538+00:00",
  "sources": {
   "prices": "Yahoo Finance chart API (public)",
   "news": "Google News RSS (public)",
   "engine": "Deterministic rule engine over computed indicators — selection and every price level",
-  "analysis": "Written by Google Gemini"
+  "analysis": "Computed from the indicators (no model available this build)"
  },
  "indices": [
   {
    "symbol": "^NSEI",
    "label": "NIFTY 50",
    "market": "INDIA",
-   "price": 25670.0,
-   "chg": -0.86,
+   "price": 25591.05,
+   "chg": -0.31,
    "spark": [
-    22421.95,
-    22555.75,
     22776.1,
     22603.05,
     22231.8,
@@ -54,18 +52,18 @@
     25884.5,
     25607.2,
     26150.55,
-    25893.25
+    25893.25,
+    25670.0,
+    25591.05
    ]
   },
   {
    "symbol": "^NSEBANK",
    "label": "BANK NIFTY",
    "market": "INDIA",
-   "price": 63785.55,
-   "chg": -0.6,
+   "price": 63120.6,
+   "chg": -1.04,
    "spark": [
-    54450.75,
-    54714.1,
     55128.4,
     55055.55,
     54515.05,
@@ -103,7 +101,9 @@
     63535.3,
     63040.9,
     64787.15,
-    64168.05
+    64168.05,
+    63785.55,
+    63120.6
    ]
   },
   {
@@ -208,384 +208,6 @@
  "tips": {
   "india": [
    {
-    "id": "infy",
-    "symbol": "INFY.NS",
-    "ticker": "INFY",
-    "name": "Infosys",
-    "market": "INDIA",
-    "sector": "Technology",
-    "art": "tech",
-    "cur": "₹",
-    "action": "BUY",
-    "mode": "BUY ON BREAKOUT",
-    "conviction": "HIGH",
-    "score": 100,
-    "price": 1176.7,
-    "chg": -1.76,
-    "entry": [
-     1200.0,
-     1208.39
-    ],
-    "window": "On a close above 1,198.80",
-    "stop": 1119.9,
-    "targets": [
-     1313.78,
-     1389.64,
-     1490.79
-    ],
-    "rr": "1 : 2.2",
-    "risk_pct": 7.0,
-    "size": 5.0,
-    "scores": {
-     "Technical": 5,
-     "Momentum": 4,
-     "Volume": 4,
-     "Location": 3
-    },
-    "indicators": {
-     "rsi": 54.8,
-     "sma20": 1144.53,
-     "sma50": 1100.58,
-     "sma200": 1166.34,
-     "macd_hist": 2.861,
-     "atr": 31.8,
-     "vol_ratio": 1.31,
-     "resistance": 1198.8,
-     "support": 1072.6,
-     "hi52": 2006.45,
-     "lo52": 980.4
-    },
-    "thesis": [
-     "Price is above both the 20- and 50-day averages, which are stacked bullishly.",
-     "MACD sits above its signal line — the momentum cross is positive.",
-     "Recent volume is running 1.31× the 20-day average — participation is confirming.",
-     "Price sits +2.8% from its 20-day average — a reasonable entry zone."
-    ],
-    "sections": {
-     "THE CHART": "Last price 1,176.70. The 20-day average sits at 1,144.53 and the 50-day at 1,100.58, putting price +2.8% from its short-term mean. RSI(14) reads 55 and the MACD histogram is +2.86. Nearest resistance from the last 60 sessions is 1,198.80; the 20-session swing low is 1,072.60. Average true range is 31.80 (2.7% of price), which is what sets the stop distance below.",
-     "THE BUSINESS": "Infosys sits in the technology sector. Alladin's engine scores price behaviour, not company filings — fundamentals are not modelled here, so treat this as a technical read and pair it with your own view of the business.",
-     "THE MACRO": "Over the last 20 sessions the stock has moved -0.7% against its own trend, and +6.6% over the last five. Its 52-week range is 980.40 to 2,006.45, so price is currently 19% of the way up that range.",
-     "THE CATALYST": "Alladin does not model scheduled events. Check the headlines below and the company's own calendar before entering — an earnings date inside the holding window changes the risk materially.",
-     "THE RISKS": "The setup fails on a close below 1,119.90, which is 7.0% under the entry midpoint. That level is placed beneath the recent swing low and roughly 1.6 ATR away, so normal volatility should not trigger it — but a gap through it will fill worse than the stop price.",
-     "THE SIGNAL": "Composite score reflects trend, momentum, volume and entry location computed from real OHLCV. The plan below is arithmetic on those levels: stop from swing low and ATR, targets at 1.3, 2.2 and 3.4 times the risk distance."
-    },
-    "news": [
-     {
-      "h": "Nifty IT Index Falls Nearly 3% Despite Global AI Rally; TCS, Infosys and Tech Mahindra Shares Decline",
-      "src": "Kotak Neo",
-      "time": "14h ago",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOS1QzdnZZMC1vWnItUlFRN0p2REpkVFlRQUxRWkZnS2d5MHBMODVPelM0OXhUdUg2dVdLRTQ5SFNNRTdVSUhqQ1ZxY3o4TGVrNDVOWGhLclp1QVZkczBNQ0ppVWJqbU93eGNNajUwNE5ad1pLSEN4a0VSQUVhcWxBTjc3Nlo1ZW1RWHpXbTZOelI2WDljaU44ak12cE9OTGUxSzZzUkRVdjAzWHVqWlVMaWpCVURaUWZ6OXJnekpzdnZma0VyYUZQd1l6VG4yaXJ0N2xkaUtaVWY?oc=5",
-      "why": "Context only — Alladin's score is computed from price and volume, not from this headline. Read it before you act."
-     },
-     {
-      "h": "Stock Market Today: Sensex Surges 1188 Points, Nifty Nears 26,000; Infosys and Adani Enterprises Lead Gains",
-      "src": "India Infoline",
-      "time": "2d ago",
-      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNWnVhSUNvcl9tYmlmVU9VSDRzY0cxdFRHRFE2SnI4LUk1dEhsMm9UNHEyVlpra1VmQUZaWnFpQmJRREJfbGNGS0UxNWZqV296RC0wbmtzd0lseG01OFNHU3RHdXMxaEhXaWRseWJkN1Uzb3ZCeUFUd3BiTUhnY2JkdEEzaVRqVTRYUlpNLTRzNnNtaTh6ekRLbUVDRGZqSE53a05IVlYyRUktVHZtN243Q2g5cUZVVTBuc05uNGdvUEVnY1p6U1FkYzE3ZjJ1dXdmdERSdENxLWdlamxnaFc0?oc=5",
-      "why": "Context only — Alladin's score is computed from price and volume, not from this headline. Read it before you act."
-     },
-     {
-      "h": "Nifty IT index crashes 2.5% amid recovery in global AI shares; TCS, Infosys lead losses",
-      "src": "Moneycontrol.com",
-      "time": "16h ago",
-      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPNGFBTU5mUE1wQkVVRWJ2MlNwZWdXWTJZSkxzNkMzR2lLWl9kaUFsa0tUVnVSeUwyQVF3clFydnBDVXo0ekc4TkxTVlNkRDVxQXdSMEhIXzJoZURqOHNjUDg3NkVmeXM0Q1FCMk1nUFY0ajQ1V2twQkhSdGgzRXg4QWxVYVNCS3ZNYmtiQUpSQW9ORWwyM2l3SDUxYmdpcng2enZLUjlhWEVDbnJ3MFJtSnBBMm8tekFVZkNhd3I3NDNKLW0tV1BEVGdNb0hidlZHc25xajgzbXZlMmprcEhNN2M3c9IB6AFBVV95cUxQWmJ4NW53RksxdzRoeWJsNWNod2laN3lHaW9fcnVNMy14anhEbWJGZzFUc0xmb29FaUxucERqaEQyNkhnZVJ2TlVIWGM2VmlkTzlkVk5QRDV2YUdKSmNZa2tnZUxLMnpobmZnb0tKcDJLYTc4M2Vfc0ItMXJJTmNGMlFfcjNGTEdWQ1M3dzdIUEFyYTVZYUJ5OU04QkhLNzlJU0FobmEtakJoeEVVTkJIenVFVEduUHFwbk5sODRuY3JhVkhRTjZVa05MVUxiTjYwOFBoNmcyU3g2dTBTQUNrZHVHeDN6S05w?oc=5",
-      "why": "Context only — Alladin's score is computed from price and volume, not from this headline. Read it before you act."
-     }
-    ],
-    "workcase": [
-     "Price is above both the 20- and 50-day averages, which are stacked bullishly.",
-     "The long-term 200-day trend is still up.",
-     "RSI at 55 — strength with room left before exhaustion.",
-     "MACD sits above its signal line — the momentum cross is positive."
-    ],
-    "failcase": [
-     "No disqualifying signal, but no setup is certain."
-    ],
-    "invalidation": "A daily close below ₹1,119.90.",
-    "chart": [
-     {
-      "d": "2026-08-19",
-      "c": 1119.8
-     },
-     {
-      "d": "2026-08-20",
-      "c": 1130.0
-     },
-     {
-      "d": "2026-08-21",
-      "c": 1121.0
-     },
-     {
-      "d": "2026-08-24",
-      "c": 1130.0
-     },
-     {
-      "d": "2026-08-25",
-      "c": 1144.0
-     },
-     {
-      "d": "2026-08-26",
-      "c": 1120.0
-     },
-     {
-      "d": "2026-08-27",
-      "c": 1110.8
-     },
-     {
-      "d": "2026-08-28",
-      "c": 1144.0
-     },
-     {
-      "d": "2026-08-31",
-      "c": 1133.8
-     },
-     {
-      "d": "2026-09-01",
-      "c": 1156.0
-     },
-     {
-      "d": "2026-09-02",
-      "c": 1140.0
-     },
-     {
-      "d": "2026-09-03",
-      "c": 1130.3
-     },
-     {
-      "d": "2026-09-04",
-      "c": 1130.0
-     },
-     {
-      "d": "2026-09-07",
-      "c": 1087.5
-     },
-     {
-      "d": "2026-09-08",
-      "c": 1082.0
-     },
-     {
-      "d": "2026-09-09",
-      "c": 1035.0
-     },
-     {
-      "d": "2026-09-10",
-      "c": 1036.5
-     },
-     {
-      "d": "2026-09-11",
-      "c": 1037.7
-     },
-     {
-      "d": "2026-09-15",
-      "c": 1077.0
-     },
-     {
-      "d": "2026-09-16",
-      "c": 1060.0
-     },
-     {
-      "d": "2026-09-17",
-      "c": 1058.6
-     },
-     {
-      "d": "2026-09-18",
-      "c": 1051.4
-     },
-     {
-      "d": "2026-09-21",
-      "c": 1038.5
-     },
-     {
-      "d": "2026-09-22",
-      "c": 1029.4
-     },
-     {
-      "d": "2026-09-23",
-      "c": 1020.5
-     },
-     {
-      "d": "2026-09-24",
-      "c": 1014.5
-     },
-     {
-      "d": "2026-09-25",
-      "c": 1000.2
-     },
-     {
-      "d": "2026-09-28",
-      "c": 1003.2
-     },
-     {
-      "d": "2026-09-29",
-      "c": 1015.4
-     },
-     {
-      "d": "2026-09-30",
-      "c": 994.1
-     },
-     {
-      "d": "2026-10-01",
-      "c": 1035.0
-     },
-     {
-      "d": "2026-10-05",
-      "c": 1020.5
-     },
-     {
-      "d": "2026-10-06",
-      "c": 1013.85
-     },
-     {
-      "d": "2026-10-07",
-      "c": 992.0
-     },
-     {
-      "d": "2026-10-08",
-      "c": 997.0
-     },
-     {
-      "d": "2026-10-09",
-      "c": 1023.4
-     },
-     {
-      "d": "2026-10-12",
-      "c": 1020.0
-     },
-     {
-      "d": "2026-10-13",
-      "c": 1062.1
-     },
-     {
-      "d": "2026-10-14",
-      "c": 1088.0
-     },
-     {
-      "d": "2026-10-15",
-      "c": 1110.0
-     },
-     {
-      "d": "2026-10-16",
-      "c": 1161.2
-     },
-     {
-      "d": "2026-10-19",
-      "c": 1130.7
-     },
-     {
-      "d": "2026-10-21",
-      "c": 1168.0
-     },
-     {
-      "d": "2026-10-22",
-      "c": 1153.35
-     },
-     {
-      "d": "2026-10-23",
-      "c": 1153.8
-     },
-     {
-      "d": "2026-10-26",
-      "c": 1166.0
-     },
-     {
-      "d": "2026-10-27",
-      "c": 1163.0
-     },
-     {
-      "d": "2026-10-28",
-      "c": 1123.15
-     },
-     {
-      "d": "2026-10-29",
-      "c": 1146.5
-     },
-     {
-      "d": "2026-10-30",
-      "c": 1185.0
-     },
-     {
-      "d": "2026-11-02",
-      "c": 1161.0
-     },
-     {
-      "d": "2026-11-03",
-      "c": 1148.1
-     },
-     {
-      "d": "2026-11-04",
-      "c": 1128.2
-     },
-     {
-      "d": "2026-11-05",
-      "c": 1167.4
-     },
-     {
-      "d": "2026-11-06",
-      "c": 1181.4
-     },
-     {
-      "d": "2026-11-09",
-      "c": 1154.1
-     },
-     {
-      "d": "2026-11-11",
-      "c": 1155.0
-     },
-     {
-      "d": "2026-11-12",
-      "c": 1151.2
-     },
-     {
-      "d": "2026-11-13",
-      "c": 1141.5
-     },
-     {
-      "d": "2026-11-16",
-      "c": 1145.1
-     },
-     {
-      "d": "2026-11-17",
-      "c": 1130.0
-     },
-     {
-      "d": "2026-11-18",
-      "c": 1108.8
-     },
-     {
-      "d": "2026-11-19",
-      "c": 1091.9
-     },
-     {
-      "d": "2026-11-20",
-      "c": 1098.0
-     },
-     {
-      "d": "2026-11-23",
-      "c": 1103.4
-     },
-     {
-      "d": "2026-11-25",
-      "c": 1130.0
-     },
-     {
-      "d": "2026-11-26",
-      "c": 1183.0
-     },
-     {
-      "d": "2026-11-27",
-      "c": 1151.3
-     },
-     {
-      "d": "2026-11-30",
-      "c": 1184.4
-     },
-     {
-      "d": "2026-12-01",
-      "c": 1176.7
-     }
-    ]
-   },
-   {
     "id": "sunpharma",
     "symbol": "SUNPHARMA.NS",
     "ticker": "SUNPHARMA",
@@ -597,75 +219,75 @@
     "action": "BUY",
     "mode": "BUY NOW",
     "conviction": "HIGH",
-    "score": 86,
-    "price": 1913.4,
-    "chg": -0.94,
+    "score": 93,
+    "price": 1898.9,
+    "chg": 0.18,
     "entry": [
-     1907.66,
-     1922.97
+     1893.2,
+     1908.39
     ],
     "window": "First 60–90 minutes of the session",
-    "stop": 1781.24,
+    "stop": 1758.88,
     "targets": [
-     2089.61,
-     2210.27,
-     2371.16
+     2085.29,
+     2213.02,
+     2383.32
     ],
     "rr": "1 : 2.2",
-    "risk_pct": 7.0,
+    "risk_pct": 7.47,
     "size": 5.0,
     "scores": {
      "Technical": 5,
      "Momentum": 3,
      "Volume": 3,
-     "Location": 3
+     "Location": 4
     },
     "indicators": {
-     "rsi": 51.4,
-     "sma20": 1871.4,
-     "sma50": 1824.03,
-     "sma200": 1829.18,
-     "macd_hist": 5.637,
-     "atr": 42.69,
-     "vol_ratio": 1.07,
+     "rsi": 52.2,
+     "sma20": 1884.13,
+     "sma50": 1825.83,
+     "sma200": 1831.15,
+     "macd_hist": 0.57,
+     "atr": 41.54,
+     "vol_ratio": 1.01,
      "resistance": 1970.0,
-     "support": 1722.0,
+     "support": 1762.4,
      "hi52": 2046.9,
      "lo52": 1548.0
     },
     "thesis": [
      "Price is above both the 20- and 50-day averages, which are stacked bullishly.",
      "MACD sits above its signal line — the momentum cross is positive.",
-     "Volume is 1.07× its 20-day average — steady participation.",
-     "Price sits +2.2% from its 20-day average — a reasonable entry zone."
+     "Volume is 1.01× its 20-day average — steady participation.",
+     "Price sits +0.8% from its 20-day average — a reasonable entry zone."
     ],
     "sections": {
-     "THE CHART": "Last price 1,913.40. The 20-day average sits at 1,871.40 and the 50-day at 1,824.03, putting price +2.2% from its short-term mean. RSI(14) reads 51 and the MACD histogram is +5.64. Nearest resistance from the last 60 sessions is 1,970.00; the 20-session swing low is 1,722.00. Average true range is 42.69 (2.2% of price), which is what sets the stop distance below.",
+     "THE CHART": "Last price 1,898.90. The 20-day average sits at 1,884.13 and the 50-day at 1,825.83, putting price +0.8% from its short-term mean. RSI(14) reads 52 and the MACD histogram is +0.57. Nearest resistance from the last 60 sessions is 1,970.00; the 20-session swing low is 1,762.40. Average true range is 41.54 (2.2% of price), which is what sets the stop distance below.",
      "THE BUSINESS": "Sun Pharmaceutical sits in the healthcare sector. Alladin's engine scores price behaviour, not company filings — fundamentals are not modelled here, so treat this as a technical read and pair it with your own view of the business.",
-     "THE MACRO": "Over the last 20 sessions the stock has moved +7.6% against its own trend, and +2.9% over the last five. Its 52-week range is 1,548.00 to 2,046.90, so price is currently 73% of the way up that range.",
+     "THE MACRO": "Over the last 20 sessions the stock has moved +7.3% against its own trend, and -0.9% over the last five. Its 52-week range is 1,548.00 to 2,046.90, so price is currently 70% of the way up that range.",
      "THE CATALYST": "Alladin does not model scheduled events. Check the headlines below and the company's own calendar before entering — an earnings date inside the holding window changes the risk materially.",
-     "THE RISKS": "The setup fails on a close below 1,781.24, which is 7.0% under the entry midpoint. That level is placed beneath the recent swing low and roughly 1.6 ATR away, so normal volatility should not trigger it — but a gap through it will fill worse than the stop price.",
+     "THE RISKS": "The setup fails on a close below 1,758.88, which is 7.5% under the entry midpoint. That level is placed beneath the recent swing low and roughly 1.6 ATR away, so normal volatility should not trigger it — but a gap through it will fill worse than the stop price.",
      "THE SIGNAL": "Composite score reflects trend, momentum, volume and entry location computed from real OHLCV. The plan below is arithmetic on those levels: stop from swing low and ATR, targets at 1.3, 2.2 and 3.4 times the risk distance."
     },
     "news": [
      {
-      "h": "SUNPHARMA Outlook for the Week (November 30, 2026 – December 04, 2026)",
-      "src": "Equitypandit",
-      "time": "5d ago",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9ETjNTOEFacHpneU1FLTZraGM5aWxwWl92MWF0Zm85YXdYbzZSTllZVmtkRXVaa281ZU5vSlZtTHZjRzRtVGN1SnNFWF9BN1FHSXlrWW15ZFBIY3p2em16Ul83YTNOMUE3MVlsZQ?oc=5",
+      "h": "Zydus Life, Sun Pharma, Alkem: Pharma stocks in focus today, NIFTY Pharma up 13% in one month; latest updates to know",
+      "src": "Upstox",
+      "time": "6d ago",
+      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPeDRHd0wxNTdodURsU3V1RHBPdVJmYjF1LWtZQ3dFRU9lNWNOOVdHLWxHZGY1Q2J0R01KdERUYmpsWU8ySUgyMndHdkxZQkRtaThrNGlFOXRwOEpEbHhuZUZtQllja2F4M2FIck9qN3A0Z2N3RmQ1WkpiVnhCTzgtUnI0TFl5LWtYSTM3V005UHR6WFYzazNUcWtVQTZBbzJESkF3UkNzcUd4MFdhN2pNSThIUEVJNFIzNlhmdUFRNTZzazB3Ynp2aDl1cnhURVdGVFo5dlJUQnR3YTlVUERRNzVtWXlmUE5vc1VhdUk4ZjFOMU9TbVNILXVUbDRveEk?oc=5",
       "why": "Context only — Alladin's score is computed from price and volume, not from this headline. Read it before you act."
      },
      {
-      "h": "Systematix flags valuation risk in CDMO stocks, prefers Sun Pharma and Cipla",
-      "src": "CNBC TV18",
-      "time": "13h ago",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQcjVVaW5xWkRCR3VUdkFJM1MwY0g4UzB5eUdkVF9LR0ZHY0lrTUxHVUswdkp6TXFEd3puOGtwNXY0Uzl3SU5Pd2cyS2U5M05uVG1UVEk1SlBCYVlWN3lydE5xbTRDTG91Z01PQVVVVkhhU1c0Q0FkalA3RHl4OWxZLXpzZVV4OTZOb3J3MnZiWl9hcEhZeU9BUXdDQ0xMaHhJaTFOTXNWUVZZSUFxV2dFbFBUTG9HTnhZN1JPa3pyMldtdGJQUmdKd3Y3cHBMRnVJTi1mVV9R0gHbAUFVX3lxTFBtWlprdVNTWTA0dVFUeHNnTng2RmFhenhJN1hGSno4RHY1SzRfdG4ydGVHRmZZemtLNlJNQ29DQzdSTVRfdDRXeFhnRWV5WGRLT3dHZW4zU3VFbXpNX0xyZWswalpyUEM4LVlFa3lCRmhDZ1J1eGlTaFc1Sno0VVF2N2I0MmdVdFZpenpJeFpuUmNlTXJrZ1B5LVJSSkhmdmVFZlc5Ny01LXhYaGJIUE1ZcE1kcG1uQTIyRkpTSkEtZUgyckI4MFNyOFE2R3lsT3BMT2hEOUpJeFdjcw?oc=5",
+      "h": "Sun Pharma API CEO S. Damodharan resigns effective Nov 30",
+      "src": "scanx.trade",
+      "time": "1d ago",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOMWtweUdjWFg0UmdtYTZ1djVhRnlTMEVwMzVoZTVBZkdFTXpPb21BRkxndnY2cE4zc0E5SjVWdmJRNndsN2EzYW1ZSEVibFR5czNpclFVSFNXREY3OUxpVjY5Qlo2bHRJMmo4dXlselItRUo5aUlrdVRpWEpscl9EYTVEM051eFdITWlTM2c1a0VIc2lyTFhobEk2MkdwM1V0eVR3cWNxNWk4U2MyMkpLX2NKdlRBQURtel9fUHlJVQ?oc=5",
       "why": "Context only — Alladin's score is computed from price and volume, not from this headline. Read it before you act."
      },
      {
       "h": "Sun Pharma down 2%, stock hits over 5-month low",
       "src": "Business Standard",
-      "time": "49d ago",
+      "time": "50d ago",
       "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQTmsydlBsMW41bTAwbEY5eUFCb2N0bjB2V3BxSWttRExCWjJfN0dhN0FUSElid1VfTTZWTEVScVJ4Zk0xOG5DRDBNN0RnRG5qc01MRUxUTm9LYjJSX1RPSnZfVzVxRU11YlR3WmhoYlN0SFlmdWVqX0Zxd3ZmUlFxQnNSTlVJUG9OLS1wYzNqbzgtX09lNzNtYVZxRE5IemNPZnF4YUlnOXlyQ09xSVRhaXJzdHpMTUN6VlV1cktuMEFNQdIBxwFBVV95cUxPWC1jT0RCdnQ2Z3NZTWtxZmVZZE0xOFVkaEpHcXprR29BcnFLdlV3WktfT1JoNlV3b2hsOTl5MDc2WXR6UVNVdXI2bXRLbGRtZV8yakdqNjFBMzhVQ3FBWlRwWE95SkMzd0dIVnNRTFdzSFpwa2lTMkV6N0MtaXlFY0RYMzdqQV9hTXhGT3RaZE9OLTVURE5mY3RMZktUYTdhU0ZaQm9kbW1KMGZiWXVycm40NGExaUNaOEFBSDd3LUtSYnpSWk9V?oc=5",
       "why": "Context only — Alladin's score is computed from price and volume, not from this headline. Read it before you act."
      }
@@ -673,22 +295,14 @@
     "workcase": [
      "Price is above both the 20- and 50-day averages, which are stacked bullishly.",
      "The long-term 200-day trend is still up.",
-     "RSI at 51 — momentum is recovering from neutral.",
+     "RSI at 52 — strength with room left before exhaustion.",
      "MACD sits above its signal line — the momentum cross is positive."
     ],
     "failcase": [
      "No disqualifying signal, but no setup is certain."
     ],
-    "invalidation": "A daily close below ₹1,781.24.",
+    "invalidation": "A daily close below ₹1,758.88.",
     "chart": [
-     {
-      "d": "2026-08-19",
-      "c": 1900.0
-     },
-     {
-      "d": "2026-08-20",
-      "c": 1904.0
-     },
      {
       "d": "2026-08-21",
       "c": 1902.4
@@ -960,6 +574,14 @@
      {
       "d": "2026-12-01",
       "c": 1913.4
+     },
+     {
+      "d": "2026-12-02",
+      "c": 1895.5
+     },
+     {
+      "d": "2026-12-03",
+      "c": 1898.9
      }
     ]
    },
@@ -973,39 +595,39 @@
     "art": "tech",
     "cur": "₹",
     "action": "BUY",
-    "mode": "WAIT",
+    "mode": "BUY NOW",
     "conviction": "HIGH",
-    "score": 83,
-    "price": 2625.1,
-    "chg": -3.92,
+    "score": 87,
+    "price": 2501.1,
+    "chg": -0.84,
     "entry": [
-     2465.3,
-     2490.08
+     2493.6,
+     2513.61
     ],
-    "window": "On a pullback to the 20-day average",
+    "window": "First 60–90 minutes of the session",
     "stop": 2312.37,
     "targets": [
-     2692.61,
-     2841.4,
-     3039.79
+     2752.22,
+     2924.33,
+     3153.82
     ],
     "rr": "1 : 2.2",
-    "risk_pct": 6.67,
+    "risk_pct": 7.64,
     "size": 5.0,
     "scores": {
      "Technical": 5,
      "Momentum": 4,
-     "Volume": 4,
-     "Location": 1
+     "Volume": 3,
+     "Location": 4
     },
     "indicators": {
-     "rsi": 63.5,
-     "sma20": 2477.69,
-     "sma50": 2342.2,
-     "sma200": 2363.43,
-     "macd_hist": 14.783,
-     "atr": 73.72,
-     "vol_ratio": 1.17,
+     "rsi": 54.6,
+     "sma20": 2478.82,
+     "sma50": 2356.77,
+     "sma200": 2359.09,
+     "macd_hist": 2.719,
+     "atr": 78.5,
+     "vol_ratio": 0.92,
      "resistance": 2640.3,
      "support": 2317.0,
      "hi52": 4494.9,
@@ -1014,25 +636,18 @@
     "thesis": [
      "Price is above both the 20- and 50-day averages, which are stacked bullishly.",
      "MACD sits above its signal line — the momentum cross is positive.",
-     "Volume is 1.17× its 20-day average — steady participation.",
+     "Price sits +0.9% from its 20-day average — a reasonable entry zone.",
      "The long-term 200-day trend is still up."
     ],
     "sections": {
-     "THE CHART": "Last price 2,625.10. The 20-day average sits at 2,477.69 and the 50-day at 2,342.20, putting price +5.9% from its short-term mean. RSI(14) reads 64 and the MACD histogram is +14.78. Nearest resistance from the last 60 sessions is 2,640.30; the 20-session swing low is 2,317.00. Average true range is 73.72 (2.8% of price), which is what sets the stop distance below.",
+     "THE CHART": "Last price 2,501.10. The 20-day average sits at 2,478.82 and the 50-day at 2,356.77, putting price +0.9% from its short-term mean. RSI(14) reads 55 and the MACD histogram is +2.72. Nearest resistance from the last 60 sessions is 2,640.30; the 20-session swing low is 2,317.00. Average true range is 78.50 (3.1% of price), which is what sets the stop distance below.",
      "THE BUSINESS": "Tata Consultancy Services sits in the technology sector. Alladin's engine scores price behaviour, not company filings — fundamentals are not modelled here, so treat this as a technical read and pair it with your own view of the business.",
-     "THE MACRO": "Over the last 20 sessions the stock has moved +4.9% against its own trend, and +6.7% over the last five. Its 52-week range is 1,976.80 to 4,494.90, so price is currently 26% of the way up that range.",
+     "THE MACRO": "Over the last 20 sessions the stock has moved +0.1% against its own trend, and -5.3% over the last five. Its 52-week range is 1,976.80 to 4,494.90, so price is currently 21% of the way up that range.",
      "THE CATALYST": "Alladin does not model scheduled events. Check the headlines below and the company's own calendar before entering — an earnings date inside the holding window changes the risk materially.",
-     "THE RISKS": "The setup fails on a close below 2,312.37, which is 6.7% under the entry midpoint. That level is placed beneath the recent swing low and roughly 1.6 ATR away, so normal volatility should not trigger it — but a gap through it will fill worse than the stop price.",
+     "THE RISKS": "The setup fails on a close below 2,312.37, which is 7.6% under the entry midpoint. That level is placed beneath the recent swing low and roughly 1.6 ATR away, so normal volatility should not trigger it — but a gap through it will fill worse than the stop price.",
      "THE SIGNAL": "Composite score reflects trend, momentum, volume and entry location computed from real OHLCV. The plan below is arithmetic on those levels: stop from swing low and ATR, targets at 1.3, 2.2 and 3.4 times the risk distance."
     },
     "news": [
-     {
-      "h": "TCS Share Falls 4%; IT Stocks Slide as Nifty IT Declines 1.6% Amid Broader Market Sell-Off",
-      "src": "Equitypandit",
-      "time": "18h ago",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPOENlbHc3dVFHT3NrMm5QQTQzdEc5eDJ2clVNZWdNUVB2V0lxUVdxSVN4YnhsRi1pUGF2Ti1Ba2ktYXFCTHlGdHdtRXRDV3RNUG85YTVVTHJWS3hiSTg0UGU3WkdFYVM3cEs0Q19oMm9YeTMyLUZ4X1JQQkxYNmJBcnZSbmpvcUtGVDZ6QXZ1ZThtV1ZpbzZtbVZzZzd0ZXpjR2wzRGZQajFYeGlTOGNEYjNYSmJ0cjFo?oc=5",
-      "why": "Context only — Alladin's score is computed from price and volume, not from this headline. Read it before you act."
-     },
      {
       "h": "Tata Consultancy Services Limited (TCS.BO) stock price, news, quote and history",
       "src": "Yahoo Finance UK",
@@ -1041,32 +656,31 @@
       "why": "Context only — Alladin's score is computed from price and volume, not from this headline. Read it before you act."
      },
      {
-      "h": "Top Gainers & Losers Today, December 2, 2026 at 3:30 PM IST",
-      "src": "HDFC Sky",
-      "time": "13h ago",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBlNmpVWExkWGRJR0J0UWpwZW1BUXBZeUxWVDRzRVpxRjJfMjFlaS1nSWFhenJaRTM5M05KVUdaVXV4dFREZzR5TkFtdE9CekZnNXh4dUhtUFFPODVvd2dIR3dKTndBaE5OOFR0QzAxNEtUdl9xYXU5TXp3?oc=5",
+      "h": "TCS Share Falls 4%; IT Stocks Slide as Nifty IT Declines 1.6% Amid Broader Market Sell-Off",
+      "src": "Equitypandit",
+      "time": "1d ago",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPOENlbHc3dVFHT3NrMm5QQTQzdEc5eDJ2clVNZWdNUVB2V0lxUVdxSVN4YnhsRi1pUGF2Ti1Ba2ktYXFCTHlGdHdtRXRDV3RNUG85YTVVTHJWS3hiSTg0UGU3WkdFYVM3cEs0Q19oMm9YeTMyLUZ4X1JQQkxYNmJBcnZSbmpvcUtGVDZ6QXZ1ZThtV1ZpbzZtbVZzZzd0ZXpjR2wzRGZQajFYeGlTOGNEYjNYSmJ0cjFo?oc=5",
+      "why": "Context only — Alladin's score is computed from price and volume, not from this headline. Read it before you act."
+     },
+     {
+      "h": "Tata Consultancy Services (NSEI:TCS) Stock Forecast & Analyst Predictions",
+      "src": "Simply Wall St",
+      "time": "3d ago",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNWnV6ajlIQV9tZmRhblEwR0NvUkZ5emFFbnk4SlZDdzAwRVdtX1hmcDV6ZV9YaHZGMGhPSUxNaWpsR0RXYUZSaWhZLUlaMWVTb1dyWUdFS2ZrVFFnbkJaaUNOWVM1bmhvVkQ1YXRxSnpPdnpDaHJWWkZLUGlEdlI4ekZRaU93TTVIQU5pVlV4Uzh3dw?oc=5",
       "why": "Context only — Alladin's score is computed from price and volume, not from this headline. Read it before you act."
      }
     ],
     "workcase": [
      "Price is above both the 20- and 50-day averages, which are stacked bullishly.",
      "The long-term 200-day trend is still up.",
-     "RSI at 64 — strength with room left before exhaustion.",
+     "RSI at 55 — strength with room left before exhaustion.",
      "MACD sits above its signal line — the momentum cross is positive."
     ],
     "failcase": [
-     "Price is 5.9% extended above its 20-day average."
+     "No disqualifying signal, but no setup is certain."
     ],
     "invalidation": "A daily close below ₹2,312.37.",
     "chart": [
-     {
-      "d": "2026-08-19",
-      "c": 2289.0
-     },
-     {
-      "d": "2026-08-20",
-      "c": 2298.0
-     },
      {
       "d": "2026-08-21",
       "c": 2302.0
@@ -1338,6 +952,392 @@
      {
       "d": "2026-12-01",
       "c": 2625.1
+     },
+     {
+      "d": "2026-12-02",
+      "c": 2522.3
+     },
+     {
+      "d": "2026-12-03",
+      "c": 2501.1
+     }
+    ]
+   },
+   {
+    "id": "infy",
+    "symbol": "INFY.NS",
+    "ticker": "INFY",
+    "name": "Infosys",
+    "market": "INDIA",
+    "sector": "Technology",
+    "art": "tech",
+    "cur": "₹",
+    "action": "BUY",
+    "mode": "BUY NOW",
+    "conviction": "HIGH",
+    "score": 80,
+    "price": 1151.0,
+    "chg": -0.43,
+    "entry": [
+     1147.55,
+     1156.75
+    ],
+    "window": "First 60–90 minutes of the session",
+    "stop": 1070.45,
+    "targets": [
+     1258.35,
+     1331.88,
+     1429.91
+    ],
+    "rr": "1 : 2.2",
+    "risk_pct": 7.09,
+    "size": 5.0,
+    "scores": {
+     "Technical": 5,
+     "Momentum": 3,
+     "Volume": 3,
+     "Location": 5
+    },
+    "indicators": {
+     "rsi": 50.0,
+     "sma20": 1144.42,
+     "sma50": 1104.52,
+     "sma200": 1162.86,
+     "macd_hist": 1.015,
+     "atr": 32.62,
+     "vol_ratio": 1.04,
+     "resistance": 1198.8,
+     "support": 1072.6,
+     "hi52": 2006.45,
+     "lo52": 980.4
+    },
+    "thesis": [
+     "Price is above both the 20- and 50-day averages, which are stacked bullishly.",
+     "MACD sits above its signal line — the momentum cross is positive.",
+     "Volume is 1.04× its 20-day average — steady participation.",
+     "Price sits +0.6% from its 20-day average — a reasonable entry zone."
+    ],
+    "sections": {
+     "THE CHART": "Last price 1,151.00. The 20-day average sits at 1,144.42 and the 50-day at 1,104.52, putting price +0.6% from its short-term mean. RSI(14) reads 50 and the MACD histogram is +1.02. Nearest resistance from the last 60 sessions is 1,198.80; the 20-session swing low is 1,072.60. Average true range is 32.62 (2.8% of price), which is what sets the stop distance below.",
+     "THE BUSINESS": "Infosys sits in the technology sector. Alladin's engine scores price behaviour, not company filings — fundamentals are not modelled here, so treat this as a technical read and pair it with your own view of the business.",
+     "THE MACRO": "Over the last 20 sessions the stock has moved +0.3% against its own trend, and -2.7% over the last five. Its 52-week range is 980.40 to 2,006.45, so price is currently 17% of the way up that range.",
+     "THE CATALYST": "Alladin does not model scheduled events. Check the headlines below and the company's own calendar before entering — an earnings date inside the holding window changes the risk materially.",
+     "THE RISKS": "The setup fails on a close below 1,070.45, which is 7.1% under the entry midpoint. That level is placed beneath the recent swing low and roughly 1.6 ATR away, so normal volatility should not trigger it — but a gap through it will fill worse than the stop price.",
+     "THE SIGNAL": "Composite score reflects trend, momentum, volume and entry location computed from real OHLCV. The plan below is arithmetic on those levels: stop from swing low and ATR, targets at 1.3, 2.2 and 3.4 times the risk distance."
+    },
+    "news": [
+     {
+      "h": "Nifty IT Falls Over 1% as Tech Mahindra, Persistent Systems and Infosys Slide Despite Global AI Rally",
+      "src": "Kotak Neo",
+      "time": "1d ago",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPZFRZLUU1WktoRnhxN0Q4dlVET204U0xZY2ppOUNEVUZpdEhVWl90TTlncXdSVFFfMHI0WjFBMmw0d1NnWVk3S3VCOGRqRkdOalpwejBDeEFmS0phR3I2RXhuTzNld2RucHhaWWpKUVhQTTFHOWFpMy1ndVgtQjB5TUN4OTA1b3QwcWtYak9lZjNOUXlBeWVUbE5FaDcxN0pSZzJGU1R0UXdBZnM5cWZyeXpfU1BaSGRkTGF3QmhPN09XTnpiOW1yUnlURkUyVUVLTUpWREZZUUw0Z1BqcDhr?oc=5",
+      "why": "Context only — Alladin's score is computed from price and volume, not from this headline. Read it before you act."
+     },
+     {
+      "h": "Stock Market Today: Sensex Surges 1188 Points, Nifty Nears 26,000; Infosys and Adani Enterprises Lead Gains",
+      "src": "India Infoline",
+      "time": "3d ago",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNWnVhSUNvcl9tYmlmVU9VSDRzY0cxdFRHRFE2SnI4LUk1dEhsMm9UNHEyVlpra1VmQUZaWnFpQmJRREJfbGNGS0UxNWZqV296RC0wbmtzd0lseG01OFNHU3RHdXMxaEhXaWRseWJkN1Uzb3ZCeUFUd3BiTUhnY2JkdEEzaVRqVTRYUlpNLTRzNnNtaTh6ekRLbUVDRGZqSE53a05IVlYyRUktVHZtN243Q2g5cUZVVTBuc05uNGdvUEVnY1p6U1FkYzE3ZjJ1dXdmdERSdENxLWdlamxnaFc0?oc=5",
+      "why": "Context only — Alladin's score is computed from price and volume, not from this headline. Read it before you act."
+     },
+     {
+      "h": "Infosys Share Price News: Today’s Decline and Fundamentals",
+      "src": "Univest",
+      "time": "1d ago",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBQeGNqQmJ4VVBMcnMtUzVxdXNScVpWYVZRX243X0xnUkdRTGlQQVdWREtQejJDSHFuOWowZ1R5a3VXbUZ0ZzJXM1ZXNExJTm9qZXI2NTVvWndQRHpPcEVOMVpsOWt1cnBCNG9hcHJ2Q2RTZw?oc=5",
+      "why": "Context only — Alladin's score is computed from price and volume, not from this headline. Read it before you act."
+     }
+    ],
+    "workcase": [
+     "Price is above both the 20- and 50-day averages, which are stacked bullishly.",
+     "RSI at 50 — momentum is recovering from neutral.",
+     "MACD sits above its signal line — the momentum cross is positive.",
+     "Volume is 1.04× its 20-day average — steady participation."
+    ],
+    "failcase": [
+     "Price is below its 200-day average — the primary trend is not supportive."
+    ],
+    "invalidation": "A daily close below ₹1,070.45.",
+    "chart": [
+     {
+      "d": "2026-08-21",
+      "c": 1121.0
+     },
+     {
+      "d": "2026-08-24",
+      "c": 1130.0
+     },
+     {
+      "d": "2026-08-25",
+      "c": 1144.0
+     },
+     {
+      "d": "2026-08-26",
+      "c": 1120.0
+     },
+     {
+      "d": "2026-08-27",
+      "c": 1110.8
+     },
+     {
+      "d": "2026-08-28",
+      "c": 1144.0
+     },
+     {
+      "d": "2026-08-31",
+      "c": 1133.8
+     },
+     {
+      "d": "2026-09-01",
+      "c": 1156.0
+     },
+     {
+      "d": "2026-09-02",
+      "c": 1140.0
+     },
+     {
+      "d": "2026-09-03",
+      "c": 1130.3
+     },
+     {
+      "d": "2026-09-04",
+      "c": 1130.0
+     },
+     {
+      "d": "2026-09-07",
+      "c": 1087.5
+     },
+     {
+      "d": "2026-09-08",
+      "c": 1082.0
+     },
+     {
+      "d": "2026-09-09",
+      "c": 1035.0
+     },
+     {
+      "d": "2026-09-10",
+      "c": 1036.5
+     },
+     {
+      "d": "2026-09-11",
+      "c": 1037.7
+     },
+     {
+      "d": "2026-09-15",
+      "c": 1077.0
+     },
+     {
+      "d": "2026-09-16",
+      "c": 1060.0
+     },
+     {
+      "d": "2026-09-17",
+      "c": 1058.6
+     },
+     {
+      "d": "2026-09-18",
+      "c": 1051.4
+     },
+     {
+      "d": "2026-09-21",
+      "c": 1038.5
+     },
+     {
+      "d": "2026-09-22",
+      "c": 1029.4
+     },
+     {
+      "d": "2026-09-23",
+      "c": 1020.5
+     },
+     {
+      "d": "2026-09-24",
+      "c": 1014.5
+     },
+     {
+      "d": "2026-09-25",
+      "c": 1000.2
+     },
+     {
+      "d": "2026-09-28",
+      "c": 1003.2
+     },
+     {
+      "d": "2026-09-29",
+      "c": 1015.4
+     },
+     {
+      "d": "2026-09-30",
+      "c": 994.1
+     },
+     {
+      "d": "2026-10-01",
+      "c": 1035.0
+     },
+     {
+      "d": "2026-10-05",
+      "c": 1020.5
+     },
+     {
+      "d": "2026-10-06",
+      "c": 1013.85
+     },
+     {
+      "d": "2026-10-07",
+      "c": 992.0
+     },
+     {
+      "d": "2026-10-08",
+      "c": 997.0
+     },
+     {
+      "d": "2026-10-09",
+      "c": 1023.4
+     },
+     {
+      "d": "2026-10-12",
+      "c": 1020.0
+     },
+     {
+      "d": "2026-10-13",
+      "c": 1062.1
+     },
+     {
+      "d": "2026-10-14",
+      "c": 1088.0
+     },
+     {
+      "d": "2026-10-15",
+      "c": 1110.0
+     },
+     {
+      "d": "2026-10-16",
+      "c": 1161.2
+     },
+     {
+      "d": "2026-10-19",
+      "c": 1130.7
+     },
+     {
+      "d": "2026-10-21",
+      "c": 1168.0
+     },
+     {
+      "d": "2026-10-22",
+      "c": 1153.35
+     },
+     {
+      "d": "2026-10-23",
+      "c": 1153.8
+     },
+     {
+      "d": "2026-10-26",
+      "c": 1166.0
+     },
+     {
+      "d": "2026-10-27",
+      "c": 1163.0
+     },
+     {
+      "d": "2026-10-28",
+      "c": 1123.15
+     },
+     {
+      "d": "2026-10-29",
+      "c": 1146.5
+     },
+     {
+      "d": "2026-10-30",
+      "c": 1185.0
+     },
+     {
+      "d": "2026-11-02",
+      "c": 1161.0
+     },
+     {
+      "d": "2026-11-03",
+      "c": 1148.1
+     },
+     {
+      "d": "2026-11-04",
+      "c": 1128.2
+     },
+     {
+      "d": "2026-11-05",
+      "c": 1167.4
+     },
+     {
+      "d": "2026-11-06",
+      "c": 1181.4
+     },
+     {
+      "d": "2026-11-09",
+      "c": 1154.1
+     },
+     {
+      "d": "2026-11-11",
+      "c": 1155.0
+     },
+     {
+      "d": "2026-11-12",
+      "c": 1151.2
+     },
+     {
+      "d": "2026-11-13",
+      "c": 1141.5
+     },
+     {
+      "d": "2026-11-16",
+      "c": 1145.1
+     },
+     {
+      "d": "2026-11-17",
+      "c": 1130.0
+     },
+     {
+      "d": "2026-11-18",
+      "c": 1108.8
+     },
+     {
+      "d": "2026-11-19",
+      "c": 1091.9
+     },
+     {
+      "d": "2026-11-20",
+      "c": 1098.0
+     },
+     {
+      "d": "2026-11-23",
+      "c": 1103.4
+     },
+     {
+      "d": "2026-11-25",
+      "c": 1130.0
+     },
+     {
+      "d": "2026-11-26",
+      "c": 1183.0
+     },
+     {
+      "d": "2026-11-27",
+      "c": 1151.3
+     },
+     {
+      "d": "2026-11-30",
+      "c": 1184.4
+     },
+     {
+      "d": "2026-12-01",
+      "c": 1176.7
+     },
+     {
+      "d": "2026-12-02",
+      "c": 1156.0
+     },
+     {
+      "d": "2026-12-03",
+      "c": 1151.0
      }
     ]
    }
@@ -1407,24 +1407,24 @@
     },
     "news": [
      {
+      "h": "How Much Of Visa Stock Rides On Its Bank Deals?",
+      "src": "Trefis",
+      "time": "1d ago",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNV05NTjF6aFY0WEg3OXZHN0d6N1JJLTlqM1NHaS1YRTBINldyRFQxV19jNUdPVWRTdmpRcVF0YllNU1BXcXR3aDBNc3cyR0o4X0Q0Zmd6Uk05bGVnWVpobzBFalZxYUpiVTlacEY0MTVha1FES2xQSHRPUTZYRGRKbVFmUFhqbkNiLVIxdDhWdlZpWk5oeWxoSWZmWkprQVhCdjVwWW1TTQ?oc=5",
+      "why": "Context only — Alladin's score is computed from price and volume, not from this headline. Read it before you act."
+     },
+     {
       "h": "Mastercard Just Raised Its Dividend 15%. Here’s How It Stacks Up Against Visa",
       "src": "Yahoo Finance",
-      "time": "3h ago",
+      "time": "12h ago",
       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOc2VMRnRITzR6OS1IS0toQlRnS2NVOWVqaW5uYkFhemFsV01LZ19KY29kcWJzdkR3MGl4SnhSWTExYWI2emlpUUlZS2FyOVlBY21FSzhqc2NpVzZVZ2hkV0dtZFA3b2FnNTVheUNjQ3Vadk9pSER2aU9qSFA4QzFpb1FwN050SzFNSlBtRHVuS1ZxNzBxakVnS0VJVUtVeG1L?oc=5",
       "why": "Context only — Alladin's score is computed from price and volume, not from this headline. Read it before you act."
      },
      {
-      "h": "V Stock Quote Price and Forecast",
-      "src": "CNN",
-      "time": "1d ago",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBSZ2hnMDBRcHY1UXBpRkxCS3g0bUlzSzZ5QUV2Z1JaY1RDQUdIc2E1UFdkYk00M2hJakVMUkVpaEdVQUZSd1djUzNlUDE?oc=5",
-      "why": "Context only — Alladin's score is computed from price and volume, not from this headline. Read it before you act."
-     },
-     {
-      "h": "Visa Has Had 5 Declines of 20% or More Since Going Public in 2008. It Set a New High After Each One.",
+      "h": "Give Yourself a Raise in 2027 With These 3 Dividend Stocks That Increase Their Payouts Every Year",
       "src": "The Motley Fool",
-      "time": "13h ago",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOVE9Qbl9kUEktMDFmcDNsZkg5Tkh5eXBlalhhVENtZXhWWkZ2ZW52M3BaYnJwMVpJZ05wbmhpdHNOQVZSQnEyS1FnTHRURW9saC11T0w3aE5RaUg3Y1lrMkVCdlJrTktsRmFXdDN1S0lIdDR0Y09qQ0ljN2F2VU9mdU1mckc4SEVMWjNXX3pLVGViMEVJWlpmaDVkanQyU0t3YndfaXRVcGpFaUFPa1JZbmc2NlRaVFBDakRpWWZSN3REOFd0R205LWpuUFdZMWM4UWR1dnJpOA?oc=5",
+      "time": "7h ago",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOTkloMHRRSjJFSnpZSlgwc2VHa0IwUnR3RnlZa2dWdEJ6eG8wREFwc3pCdjAySTdhdlpjSC1Vd1owZVBFWmJNY3NrbDZjbVRWWDJRMDB1Q1c1WWl1WVMzQjUxSzJPcW1kSk8tNmd5N1FaM1o5NFZlczRjMk5LbktPT2NLZzBuZlRDTzR5ZHNwekp0NW5QZE1qaU5OaWZod0FEWVJ3N2oyRDFHRGpqTWRMWXFyRDEyUTd4dlpQdTV3OFRqdFF6cFJaS1B4LTBWQXo1M2p6N19BOA?oc=5",
       "why": "Context only — Alladin's score is computed from price and volume, not from this headline. Read it before you act."
      }
     ],
@@ -1770,52 +1770,52 @@
      "lo52": 161.38
     },
     "thesis": [
-     "Price at 262.47 sits above all key moving averages, with the 20-day (260.05), 50-day (255.51), and 200-day (246.95) properly stacked in a bullish…",
-     "Momentum is inflecting positively from neutral territory, evidenced by an RSI of 47.7 and a positive MACD histogram at 0.135.",
-     "The setup establishes a 7.0% defined risk against a 244.34 stop to target overhead resistance starting at 275.34 and moving toward 286.64."
+     "Price is above both the 20- and 50-day averages, which are stacked bullishly.",
+     "MACD sits above its signal line — the momentum cross is positive.",
+     "Price sits +0.9% from its 20-day average — a reasonable entry zone.",
+     "The long-term 200-day trend is still up."
     ],
     "sections": {
-     "THE CHART": "The structural trend remains intact with price holding above the 20-day SMA (260.05) and 50-day SMA (255.51). Momentum is resetting rather than overbought, as RSI sits at 47.7 and the MACD histogram has printed positive at 0.135. Volume is neutral at 0.99 of its 20-day average, indicating price consolidation beneath the 60-day resistance level of 275.34 rather than an aggressive breakout.",
+     "THE CHART": "Last price 262.47. The 20-day average sits at 260.05 and the 50-day at 255.51, putting price +0.9% from its short-term mean. RSI(14) reads 48 and the MACD histogram is +0.13. Nearest resistance from the last 60 sessions is 275.34; the 20-session swing low is 235.96. Average true range is 10.33 (3.9% of price), which is what sets the stop distance below.",
      "THE BUSINESS": "Amazon sits in the consumer sector. Alladin's engine scores price behaviour, not company filings — fundamentals are not modelled here, so treat this as a technical read and pair it with your own view of the business.",
-     "THE MACRO": "The stock trades in the upper half of its 52-week range (161.38 to 287.20) and maintains a clear long-term uptrend above its 200-day SMA of 246.95.",
-     "THE CATALYST": "Recent AWS announcements regarding new proprietary AI models and chips provide operational narrative, while the plan to borrow $13 billion highlights rising capital intensity.",
-     "THE RISKS": "Heavy AI infrastructure debt and restructuring costs represent fundamental headwind risks that the price engine cannot evaluate. A break below the 200-day SMA at 246.95 would dismantle the structural thesis.",
-     "THE SIGNAL": "The composite score of 80 captures moving average confluence and a fresh positive MACD cross. It does not measure the margin impact of increased borrowing or the market's reception to capital expenditure expansion."
+     "THE MACRO": "Over the last 20 sessions the stock has moved +4.7% against its own trend, and +4.0% over the last five. Its 52-week range is 161.38 to 287.20, so price is currently 80% of the way up that range.",
+     "THE CATALYST": "Alladin does not model scheduled events. Check the headlines below and the company's own calendar before entering — an earnings date inside the holding window changes the risk materially.",
+     "THE RISKS": "The setup fails on a close below 244.34, which is 7.0% under the entry midpoint. That level is placed beneath the recent swing low and roughly 1.6 ATR away, so normal volatility should not trigger it — but a gap through it will fill worse than the stop price.",
+     "THE SIGNAL": "Composite score reflects trend, momentum, volume and entry location computed from real OHLCV. The plan below is arithmetic on those levels: stop from swing low and ATR, targets at 1.3, 2.2 and 3.4 times the risk distance."
     },
     "news": [
      {
-      "h": "Amazon stock pares losses during AWS keynote as it unveils new AI model and chip",
+      "h": "‘We may never find out where it goes’: How billionaires Bezos, Musk, and Zuckerberg keep a grip on the stock they give away",
       "src": "Yahoo Finance",
       "time": "1d ago",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxONl9GamxoVDQxYlpYcDcwM2lEemFWRmFmZFRuVklHNEhsM2loZ08wSGo5WFBLZURtV2JPRnR1b1ptLUR2TEg5UFQ3X3FvdnFOcTd5dVBvcUZFOG43RFJaY1BKNERaSDFRSlhvcjlMNC1PaEdvUFhKOEttYUpJNklBVVVpSWVVQThYS2JXdkJjUnlnWUxaWkxfNVV2bTlqU1BnUG1YcWhFcWotbktKZ0dkZURKWUF2TWtuWXZLMXg5bEdjZUJlcW5XWTIzbkJiNEp3bDUxam11TQ?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNUi1oNVhYUndaSGtMNkV2OThjVDlYWElvNkx2eDM3aHR6SjhVUEl4ckpLZXIwd1lZUjBBaEFlVlVNRFA2dkVIdWF4Z0hVX3dkSGdSUkJhbVREMTZMRHBRQzloVU4yblVGYTc1blRBLUJlSDB1MEZpOG9xcUktNGdITldaalZMOUV1MUFmS1VwX1JEZGdHcHpIZl9XOWpNOFE?oc=5",
       "why": "Context only — Alladin's score is computed from price and volume, not from this headline. Read it before you act."
      },
      {
-      "h": "Amazon announces fresh layoffs as company hosts major Las Vegas event",
-      "src": "The American Bazaar",
-      "time": "7h ago",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOdkFsbERlck5DRFZ6Mjh5SzBhYVc5Uk5CNTRlcGtUdmFNSUNKSkZaUFV4TXdXNlRxRnVlQUFCOWQ4Z3I3UGpKbmRHYjB4T3R3SVBndUI2NWJVTUhxXzJBdjJmd1lXNlpzaXh1RVJ1S1ZUYWIycHo5MVBrQm9EM3pEb3FReDlOYWRYR21ORWZoVWtOaEctaU5sbkdtWW1aeTFmclVQdDEybTRjZHN6SGREdA?oc=5",
+      "h": "Amazon Stock Clears Key Level As Analysts Offer Bullish Views On AI Chips, Ergo Model",
+      "src": "Investor's Business Daily",
+      "time": "19h ago",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQMU0xaHIwY2xERWZjTXJtbm9FODhLQ0pndzM4UzlhblA1Vl9nVzgtWlRNbUN6cUdhN1puWFczMzB1cVItMmN3MExjWG01Vm9fMWFJVE1lRGhkSHBBSklGc0dIRXI2TEZIdWtIdXJEcWVDY3pDWTdmZ0xsVURKWXVpZWM3NFdzODN1U0hrYVlDUVRob3hC?oc=5",
       "why": "Context only — Alladin's score is computed from price and volume, not from this headline. Read it before you act."
      },
      {
-      "h": "Amazon Plans to Borrow $13 Billion as AI Spending Rises",
-      "src": "Barron's",
+      "h": "Amazon Founder Jeff Bezos Just Delivered Great News for Anthropic",
+      "src": "The Motley Fool",
       "time": "1d ago",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOVF9ZWEhfR0dEbU9qYTZPVUNEQ1g3Vk5wbElJN2wtd1E4QzhUQVIwSVFKMnJza0xza3l6TFAxbGJKd1JGSjU2WnFkMmhHWWFuTXd0eEZhM0YtV2kyckFaZDNhbTk3VFc5SU1CM2VoUkhGQlhSaW0xTkVreUFMVkFQcHpuUmNJS1k?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxON01LQ0dSclB6S0pnTHV0WlNnbGVPMzBDb3plQ2JKYWRPYUFCdDRHNzQwZWt6MTVHakZXakNxZ25Yc2lfU1BMWUNaUkpKOE1LY2lJOEdLdWhfUGU4WGM5M1oyUlZYcXhsbVl0dk9SSm1tZlB6dUNPNlpxMzNCMzkwY3RMNVdpbTdRclBsdmtpSWcwbXhsSEpoNVFSRFk5V1N2VHBZNDRfWHh1MURW?oc=5",
       "why": "Context only — Alladin's score is computed from price and volume, not from this headline. Read it before you act."
      }
     ],
     "workcase": [
-     "Moving averages remain stacked with price above the 20-day (260.05) and 50-day (255.51) SMAs.",
-     "Positive MACD histogram at 0.135 confirms momentum is turning upward from a non-overbought RSI of 47.7.",
-     "Clear path toward the first target at 286.64 if the 60-day resistance at 275.34 is cleared."
+     "Price is above both the 20- and 50-day averages, which are stacked bullishly.",
+     "The long-term 200-day trend is still up.",
+     "RSI at 48 — momentum is recovering from neutral.",
+     "MACD sits above its signal line — the momentum cross is positive."
     ],
     "failcase": [
-     "RSI below 50 indicates that buying pressure has not yet asserted full control.",
-     "Volume is completely flat at 0.99 relative to the 20-day average, showing no institutional accumulation surge.",
-     "Capital expenditure headwinds and debt issuance could cap multiple expansion near 275.34."
+     "No disqualifying signal, but no setup is certain."
     ],
-    "invalidation": "A sustained break and daily close below the 244.34 stop level, which also breaches the 200-day moving average at 246.95.",
+    "invalidation": "A daily close below $244.34.",
     "chart": [
      {
       "d": "2026-08-25",
@@ -2097,13 +2097,7 @@
       "d": "2026-12-02",
       "c": 262.47
      }
-    ],
-    "critique": "Momentum is indifferent with an RSI below 50 and volume at exactly normal levels, meaning this trade demands a 7.0% risk buffer before confirming any genuine buying conviction.",
-    "news_read": {
-     "verdict": "MIXED",
-     "detail": "Product advancements in AI hardware at AWS are counterbalanced by the announcement of a $13 billion debt raise and ongoing job cuts."
-    },
-    "analyst": "Google Gemini"
+    ]
    },
    {
     "id": "googl",
@@ -2176,17 +2170,17 @@
       "why": "Context only — Alladin's score is computed from price and volume, not from this headline. Read it before you act."
      },
      {
-      "h": "Why is Alphabet stock sliding today?",
-      "src": "Investing.com",
-      "time": "8h ago",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPbDEzaDRKM1NtOWVVdW1KRndJelMya1p2SU5na2g3RUlVODFOdl9aYWJHaEwyQTRSOUVSTmZWN0syQTEzNU44OUt1aDI4QnZoenIwUk51WGVYSnhjZ085ZWtpcFNTWjNIQkh1ZEJnMDNWSGdHUjBpcWlLMmxNdFBoNG1zdUxacXF2eGUtLVdENFNKbU5nUF95eVdQbHJDdw?oc=5",
+      "h": "Google Just Said It Expects More Partners to Sell Its AI Chips. Here's What I Think of Alphabet Stock Now.",
+      "src": "Yahoo Finance",
+      "time": "just now",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQelY3eW93Yl9NbXNPZmRxSWQxUUh5bU4wRHJjcmV0OVV4MDUtWEhubnhDZHEwcjNFUWI5T2RGazFGR3R0cFFPNEN5LXBHNEJjOHhLUlA4ODJhajQwTE1KcjVlLS1JWWRHSXpmM3N1aWg2TGJpQ2lLblpFeGsxZEVWb09FMUtWMkhfdkNoajkyN3NzaDhOemdPZQ?oc=5",
       "why": "Context only — Alladin's score is computed from price and volume, not from this headline. Read it before you act."
      },
      {
-      "h": "GOOGL: Alphabet Stock Soars 7.4% as Wall Street Bets the AI Selloff Is Over",
-      "src": "TradingView",
-      "time": "1d ago",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQLTdHeGhJRHhyS3AxYUw3X2EtQWFfdUw3Sm9zMkJvZXkwMnU5Rl94SDd6TGFxSE0wNWVzMmVkelBZR21FMWsySmlPX2xDNWI5VUUtMGQxVW1QZS15S2J0MC1FcWsxb0xlN2tlbDZSYTlON1l6MHhJZjhOSnV1dnJCcHJ2dFVXRkVBdXNGekNEMWJQZkJ5VVVnTGFVWTF6UmNzckJRSmZrb1B2RkxzRENGVTFKNHZKMUhFTmhBVTl5T1MwYXEwR2NUdm80TkkyLV82?oc=5",
+      "h": "Google Investing $17 Billion in New Georgia Data Center Campus",
+      "src": "Bloomberg.com",
+      "time": "16h ago",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNNXp6RGdoT2RmU3BoLVhHMnliMEkyYmR6RjZRSkZQQTQ4bjFfNTViQ3dYdGxRNUhPOXZPOW5GVWxlajR3bnl0Y0QyQnZBaXhPZ0JRa2NvTElScF84OEk4UHdBR3hkS3pSeWMyMk91V0dDakVBY25Zb2Zfd1FCeGpCeHBURHVtU1NYYXNRZ083M21nckk1MEZKVnVtMlpIOXd6Uklxb3pfcjZmamJxZXRUNVd3?oc=5",
       "why": "Context only — Alladin's score is computed from price and volume, not from this headline. Read it before you act."
      }
     ],
@@ -2487,12 +2481,20 @@
  },
  "watchlist": [
   {
-   "ticker": "INFY",
-   "name": "Infosys",
+   "ticker": "SUNPHARMA",
+   "name": "Sun Pharmaceutical",
    "cur": "₹",
-   "px": 1176.7,
-   "chg": -1.76,
-   "score": 10.0
+   "px": 1898.9,
+   "chg": 0.18,
+   "score": 9.3
+  },
+  {
+   "ticker": "TCS",
+   "name": "Tata Consultancy Services",
+   "cur": "₹",
+   "px": 2501.1,
+   "chg": -0.84,
+   "score": 8.7
   },
   {
    "ticker": "V",
@@ -2503,28 +2505,12 @@
    "score": 8.7
   },
   {
-   "ticker": "SUNPHARMA",
-   "name": "Sun Pharmaceutical",
+   "ticker": "INFY",
+   "name": "Infosys",
    "cur": "₹",
-   "px": 1913.4,
-   "chg": -0.94,
-   "score": 8.6
-  },
-  {
-   "ticker": "TCS",
-   "name": "Tata Consultancy Services",
-   "cur": "₹",
-   "px": 2625.1,
-   "chg": -3.92,
-   "score": 8.3
-  },
-  {
-   "ticker": "AXISBANK",
-   "name": "Axis Bank",
-   "cur": "₹",
-   "px": 1410.4,
-   "chg": -0.11,
-   "score": 8.3
+   "px": 1151.0,
+   "chg": -0.43,
+   "score": 8.0
   },
   {
    "ticker": "AMZN",
@@ -2538,50 +2524,56 @@
    "ticker": "ICICIBANK",
    "name": "ICICI Bank",
    "cur": "₹",
-   "px": 1646.0,
-   "chg": 0.24,
+   "px": 1638.7,
+   "chg": -0.69,
    "score": 7.7
   },
   {
-   "ticker": "RELIANCE",
-   "name": "Reliance Industries",
+   "ticker": "AXISBANK",
+   "name": "Axis Bank",
    "cur": "₹",
-   "px": 1369.1,
-   "chg": -1.46,
-   "score": 7.2
+   "px": 1405.9,
+   "chg": -0.21,
+   "score": 7.7
+  },
+  {
+   "ticker": "HINDUNILVR",
+   "name": "Hindustan Unilever",
+   "cur": "₹",
+   "px": 2158.2,
+   "chg": 0.37,
+   "score": 7.4
   }
  ],
  "analysis": {
-  "enabled": true,
-  "model": "Google Gemini",
-  "provider": "gemini",
-  "analysed": 1,
-  "failed": [
-   "INFY: ValueError: no JSON object in response",
-   "SUNPHARMA: RuntimeError: HTTP 429: { \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do",
-   "TCS: RuntimeError: HTTP 429: { \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do",
-   "V: RuntimeError: HTTP 429: { \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do",
-   "GOOGL: RuntimeError: HTTP 429: { \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do"
-  ],
-  "scope": "Google Gemini wrote the thesis, the analysis sections, the bull and bear cases, the news read and the critique. It never chose a stock and never set a price — every level on this page is arithmetic from the rule engine."
+  "enabled": false,
+  "reason": "Every analysis attempt failed; showing computed analysis instead.",
+  "errors": [
+   "SUNPHARMA: RuntimeError: HTTP 503: { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\", \"status\": \"UNAVAILABLE\" } }",
+   "TCS: RuntimeError: HTTP 503: { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\", \"status\": \"UNAVAILABLE\" } }",
+   "INFY: RuntimeError: HTTP 503: { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\", \"status\": \"UNAVAILABLE\" } }",
+   "V: RuntimeError: HTTP 503: { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\", \"status\": \"UNAVAILABLE\" } }",
+   "AMZN: RuntimeError: HTTP 503: { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\", \"status\": \"UNAVAILABLE\" } }",
+   "GOOGL: RuntimeError: HTTP 503: { \"error\": { \"code\": 503, \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\", \"status\": \"UNAVAILABLE\" } }"
+  ]
  },
  "live": {
   "started": "2026-09-04",
   "published": 584,
-  "settled": 227,
-  "open": 40,
-  "no_fill": 317,
+  "settled": 230,
+  "open": 34,
+  "no_fill": 320,
   "outcomes": {
    "TARGET_1": 22,
    "STOPPED": 19,
-   "CLOSED": 186,
-   "NO_FILL": 317,
-   "OPEN": 21,
-   "PENDING": 19
+   "CLOSED": 189,
+   "NO_FILL": 320,
+   "OPEN": 19,
+   "PENDING": 15
   },
-  "winRate": 51.1,
-  "avg": 0.38,
-  "total": 0.42,
+  "winRate": 50.4,
+  "avg": 0.35,
+  "total": 0.33,
   "days": [
    {
     "date": "2026-09-14",
@@ -3086,14 +3078,23 @@
     "usa": -0.46,
     "eq": 100418.96,
     "n": 6
+   },
+   {
+    "date": "2026-12-03",
+    "d": "2026-12-03",
+    "all": -0.085,
+    "ind": -2.137,
+    "usa": 0.0,
+    "eq": 100333.14,
+    "n": 3
    }
   ],
   "markets": {
    "india": {
-    "n": 94,
-    "win": 53.2,
-    "avg": 1.2,
-    "sum": 113.14
+    "n": 97,
+    "win": 51.5,
+    "avg": 1.1,
+    "sum": 106.73
    },
    "usa": {
     "n": 133,
@@ -3104,16 +3105,16 @@
   },
   "conviction": {
    "high": {
-    "n": 148,
-    "win": 53.4,
-    "avg": 0.17,
-    "sum": 25.65
+    "n": 150,
+    "win": 52.7,
+    "avg": 0.14,
+    "sum": 20.55
    },
    "medium": {
-    "n": 79,
-    "win": 46.8,
-    "avg": 0.76,
-    "sum": 60.2
+    "n": 80,
+    "win": 46.2,
+    "avg": 0.74,
+    "sum": 58.89
    }
   },
   "sectors": [
@@ -3123,7 +3124,7 @@
    ],
    [
     "Consumer",
-    0.62
+    0.54
    ],
    [
     "Financials",
@@ -3131,11 +3132,11 @@
    ],
    [
     "Technology",
-    0.32
+    0.26
    ],
    [
     "Industrials",
-    0.29
+    0.19
    ],
    [
     "Communication",
@@ -3563,17 +3564,17 @@
     ]
    },
    "result": {
-    "status": "PENDING",
-    "filled_on": null,
-    "fill_price": null,
+    "status": "OPEN",
+    "filled_on": "2026-12-03",
+    "fill_price": 1901.0,
     "exit_on": null,
     "exit_price": null,
-    "ret": null,
-    "mfe": null,
-    "mae": null,
-    "bars_held": 0,
+    "ret": -0.11,
+    "mfe": 0.23,
+    "mae": -0.81,
+    "bars_held": 1,
     "note": null,
-    "last_checked": "2026-12-02T13:38:23.620735+05:30"
+    "last_checked": "2026-12-03T15:06:06.482889+05:30"
    }
   },
   {
@@ -3721,19 +3722,11 @@
  "performance": {
   "days": [
    {
-    "date": "2025-09-19",
-    "ind": -1.904,
-    "usa": 0.0,
-    "all": -0.076,
-    "eq": 99923.86,
-    "n": 2
-   },
-   {
     "date": "2025-09-22",
     "ind": -0.907,
     "usa": 0.0,
     "all": -0.036,
-    "eq": 99887.62,
+    "eq": 99963.74,
     "n": 2
    },
    {
@@ -3741,7 +3734,7 @@
     "ind": -2.082,
     "usa": -0.193,
     "all": -0.04,
-    "eq": 99847.56,
+    "eq": 99923.65,
     "n": 7
    },
    {
@@ -3749,7 +3742,7 @@
     "ind": -1.995,
     "usa": 0.389,
     "all": -0.025,
-    "eq": 99822.28,
+    "eq": 99898.35,
     "n": 7
    },
    {
@@ -3757,7 +3750,7 @@
     "ind": 0.194,
     "usa": -0.411,
     "all": -0.012,
-    "eq": 99810.71,
+    "eq": 99886.76,
     "n": 5
    },
    {
@@ -3765,7 +3758,7 @@
     "ind": 0.901,
     "usa": 2.387,
     "all": 0.072,
-    "eq": 99882.29,
+    "eq": 99958.4,
     "n": 5
    },
    {
@@ -3773,7 +3766,7 @@
     "ind": 2.137,
     "usa": 1.94,
     "all": 0.081,
-    "eq": 99963.18,
+    "eq": 100039.35,
     "n": 7
    },
    {
@@ -3781,7 +3774,7 @@
     "ind": 1.951,
     "usa": 3.399,
     "all": 0.114,
-    "eq": 100077.38,
+    "eq": 100153.64,
     "n": 8
    },
    {
@@ -3789,7 +3782,7 @@
     "ind": 1.188,
     "usa": 0.269,
     "all": 0.029,
-    "eq": 100106.54,
+    "eq": 100182.82,
     "n": 8
    },
    {
@@ -3797,7 +3790,7 @@
     "ind": 0.0,
     "usa": -1.216,
     "all": -0.049,
-    "eq": 100057.83,
+    "eq": 100134.07,
     "n": 4
    },
    {
@@ -3805,7 +3798,7 @@
     "ind": 1.24,
     "usa": -2.746,
     "all": -0.057,
-    "eq": 100001.09,
+    "eq": 100077.3,
     "n": 6
    },
    {
@@ -3813,7 +3806,7 @@
     "ind": 0.606,
     "usa": -1.034,
     "all": -0.019,
-    "eq": 99981.6,
+    "eq": 100057.78,
     "n": 6
    },
    {
@@ -3821,7 +3814,7 @@
     "ind": 0.0,
     "usa": -1.987,
     "all": -0.079,
-    "eq": 99902.15,
+    "eq": 99978.28,
     "n": 2
    },
    {
@@ -3829,7 +3822,7 @@
     "ind": -0.269,
     "usa": -2.212,
     "all": -0.024,
-    "eq": 99878.45,
+    "eq": 99954.56,
     "n": 6
    },
    {
@@ -3837,7 +3830,7 @@
     "ind": -0.001,
     "usa": -5.426,
     "all": -0.031,
-    "eq": 99847.43,
+    "eq": 99923.51,
     "n": 7
    },
    {
@@ -3845,7 +3838,7 @@
     "ind": -1.695,
     "usa": 0.212,
     "all": -0.03,
-    "eq": 99817.8,
+    "eq": 99893.86,
     "n": 4
    },
    {
@@ -3853,7 +3846,7 @@
     "ind": -0.389,
     "usa": 0.977,
     "all": 0.012,
-    "eq": 99829.55,
+    "eq": 99905.62,
     "n": 4
    },
    {
@@ -3861,7 +3854,7 @@
     "ind": 2.268,
     "usa": 1.143,
     "all": 0.073,
-    "eq": 99902.14,
+    "eq": 99978.26,
     "n": 10
    },
    {
@@ -3869,7 +3862,7 @@
     "ind": 0.706,
     "usa": -0.261,
     "all": 0.015,
-    "eq": 99917.48,
+    "eq": 99993.62,
     "n": 12
    },
    {
@@ -3877,7 +3870,7 @@
     "ind": -0.457,
     "usa": -0.3,
     "all": -0.017,
-    "eq": 99900.79,
+    "eq": 99976.92,
     "n": 12
    },
    {
@@ -3885,7 +3878,7 @@
     "ind": 0.516,
     "usa": 1.415,
     "all": 0.033,
-    "eq": 99933.38,
+    "eq": 100009.53,
     "n": 12
    },
    {
@@ -3893,7 +3886,7 @@
     "ind": -0.773,
     "usa": 2.114,
     "all": 0.019,
-    "eq": 99951.94,
+    "eq": 100028.1,
     "n": 14
    },
    {
@@ -3901,7 +3894,7 @@
     "ind": -1.237,
     "usa": 3.96,
     "all": 0.02,
-    "eq": 99971.75,
+    "eq": 100047.93,
     "n": 12
    },
    {
@@ -3909,7 +3902,7 @@
     "ind": 0.0,
     "usa": 2.896,
     "all": 0.116,
-    "eq": 100087.55,
+    "eq": 100163.82,
     "n": 7
    },
    {
@@ -3917,7 +3910,7 @@
     "ind": 0.628,
     "usa": 1.032,
     "all": 0.037,
-    "eq": 100124.44,
+    "eq": 100200.74,
     "n": 11
    },
    {
@@ -3925,7 +3918,7 @@
     "ind": -1.354,
     "usa": -0.094,
     "all": -0.031,
-    "eq": 100093.51,
+    "eq": 100169.78,
     "n": 13
    },
    {
@@ -3933,7 +3926,7 @@
     "ind": -1.492,
     "usa": 0.741,
     "all": -0.009,
-    "eq": 100084.86,
+    "eq": 100161.13,
     "n": 14
    },
    {
@@ -3941,7 +3934,7 @@
     "ind": -2.349,
     "usa": 3.172,
     "all": -0.006,
-    "eq": 100079.24,
+    "eq": 100155.51,
     "n": 5
    },
    {
@@ -3949,7 +3942,7 @@
     "ind": -3.502,
     "usa": -0.588,
     "all": -0.117,
-    "eq": 99962.39,
+    "eq": 100038.57,
     "n": 5
    },
    {
@@ -3957,7 +3950,7 @@
     "ind": -2.64,
     "usa": -4.046,
     "all": -0.115,
-    "eq": 99847.46,
+    "eq": 99923.54,
     "n": 6
    },
    {
@@ -3965,7 +3958,7 @@
     "ind": -0.98,
     "usa": -3.05,
     "all": -0.056,
-    "eq": 99791.78,
+    "eq": 99867.82,
     "n": 5
    },
    {
@@ -3973,7 +3966,7 @@
     "ind": -1.265,
     "usa": 0.259,
     "all": -0.03,
-    "eq": 99761.58,
+    "eq": 99837.6,
     "n": 9
    },
    {
@@ -3981,7 +3974,7 @@
     "ind": 0.041,
     "usa": -0.646,
     "all": -0.011,
-    "eq": 99750.74,
+    "eq": 99826.75,
     "n": 11
    },
    {
@@ -3989,7 +3982,7 @@
     "ind": 0.0,
     "usa": 0.039,
     "all": 0.002,
-    "eq": 99752.28,
+    "eq": 99828.29,
     "n": 4
    },
    {
@@ -3997,7 +3990,7 @@
     "ind": 1.557,
     "usa": 0.453,
     "all": 0.036,
-    "eq": 99787.97,
+    "eq": 99864.01,
     "n": 5
    },
    {
@@ -4005,7 +3998,7 @@
     "ind": 3.13,
     "usa": 0.239,
     "all": 0.067,
-    "eq": 99855.21,
+    "eq": 99931.3,
     "n": 6
    },
    {
@@ -4013,7 +4006,7 @@
     "ind": 1.32,
     "usa": -1.709,
     "all": 0.009,
-    "eq": 99863.93,
+    "eq": 99940.03,
     "n": 11
    },
    {
@@ -4021,7 +4014,7 @@
     "ind": -0.263,
     "usa": -5.003,
     "all": -0.058,
-    "eq": 99806.1,
+    "eq": 99882.15,
     "n": 8
    },
    {
@@ -4029,7 +4022,7 @@
     "ind": 2.473,
     "usa": -3.571,
     "all": 0.038,
-    "eq": 99844.51,
+    "eq": 99920.59,
     "n": 4
    },
    {
@@ -4037,7 +4030,7 @@
     "ind": 0.465,
     "usa": -1.585,
     "all": -0.036,
-    "eq": 99808.51,
+    "eq": 99884.56,
     "n": 6
    },
    {
@@ -4045,7 +4038,7 @@
     "ind": 1.344,
     "usa": -3.875,
     "all": 0.002,
-    "eq": 99810.08,
+    "eq": 99886.14,
     "n": 8
    },
    {
@@ -4053,7 +4046,7 @@
     "ind": 0.44,
     "usa": 2.968,
     "all": 0.058,
-    "eq": 99868.03,
+    "eq": 99944.13,
     "n": 10
    },
    {
@@ -4061,7 +4054,7 @@
     "ind": -0.713,
     "usa": 0.0,
     "all": -0.029,
-    "eq": 99839.56,
+    "eq": 99915.64,
     "n": 7
    },
    {
@@ -4069,7 +4062,7 @@
     "ind": -0.034,
     "usa": -2.298,
     "all": -0.014,
-    "eq": 99825.28,
+    "eq": 99901.35,
     "n": 7
    },
    {
@@ -4077,7 +4070,7 @@
     "ind": -0.645,
     "usa": -1.041,
     "all": -0.028,
-    "eq": 99797.25,
+    "eq": 99873.29,
     "n": 7
    },
    {
@@ -4085,7 +4078,7 @@
     "ind": -0.661,
     "usa": 0.57,
     "all": -0.012,
-    "eq": 99784.9,
+    "eq": 99860.94,
     "n": 7
    },
    {
@@ -4093,7 +4086,7 @@
     "ind": -0.11,
     "usa": 2.037,
     "all": 0.028,
-    "eq": 99812.66,
+    "eq": 99888.71,
     "n": 8
    },
    {
@@ -4101,7 +4094,7 @@
     "ind": -0.808,
     "usa": 4.287,
     "all": -0.007,
-    "eq": 99805.84,
+    "eq": 99881.89,
     "n": 8
    },
    {
@@ -4109,7 +4102,7 @@
     "ind": -0.71,
     "usa": 1.257,
     "all": 0.008,
-    "eq": 99813.73,
+    "eq": 99889.79,
     "n": 13
    },
    {
@@ -4117,7 +4110,7 @@
     "ind": -0.941,
     "usa": 0.0,
     "all": -0.038,
-    "eq": 99776.16,
+    "eq": 99852.19,
     "n": 6
    },
    {
@@ -4125,7 +4118,7 @@
     "ind": -0.701,
     "usa": 0.048,
     "all": -0.013,
-    "eq": 99763.11,
+    "eq": 99839.13,
     "n": 8
    },
    {
@@ -4133,7 +4126,7 @@
     "ind": 0.155,
     "usa": 1.482,
     "all": 0.033,
-    "eq": 99795.77,
+    "eq": 99871.82,
     "n": 6
    },
    {
@@ -4141,7 +4134,7 @@
     "ind": -0.039,
     "usa": -0.722,
     "all": -0.008,
-    "eq": 99788.15,
+    "eq": 99864.19,
     "n": 9
    },
    {
@@ -4149,7 +4142,7 @@
     "ind": -0.585,
     "usa": 0.314,
     "all": -0.016,
-    "eq": 99771.97,
+    "eq": 99848.0,
     "n": 10
    },
    {
@@ -4157,7 +4150,7 @@
     "ind": -0.333,
     "usa": 0.447,
     "all": -0.006,
-    "eq": 99766.45,
+    "eq": 99842.47,
     "n": 8
    },
    {
@@ -4165,7 +4158,7 @@
     "ind": 0.86,
     "usa": 2.312,
     "all": 0.063,
-    "eq": 99829.74,
+    "eq": 99905.81,
     "n": 4
    },
    {
@@ -4173,7 +4166,7 @@
     "ind": 1.12,
     "usa": -3.272,
     "all": -0.043,
-    "eq": 99786.77,
+    "eq": 99862.81,
     "n": 4
    },
    {
@@ -4181,7 +4174,7 @@
     "ind": 0.701,
     "usa": -2.818,
     "all": -0.032,
-    "eq": 99754.54,
+    "eq": 99830.56,
     "n": 7
    },
    {
@@ -4189,7 +4182,7 @@
     "ind": 0.379,
     "usa": -1.213,
     "all": -0.013,
-    "eq": 99741.43,
+    "eq": 99817.43,
     "n": 9
    },
    {
@@ -4197,7 +4190,7 @@
     "ind": -0.503,
     "usa": -3.826,
     "all": -0.126,
-    "eq": 99615.31,
+    "eq": 99691.22,
     "n": 5
    },
    {
@@ -4205,7 +4198,7 @@
     "ind": -2.846,
     "usa": -1.916,
     "all": -0.084,
-    "eq": 99531.56,
+    "eq": 99607.4,
     "n": 5
    },
    {
@@ -4213,7 +4206,7 @@
     "ind": -2.913,
     "usa": -0.177,
     "all": -0.034,
-    "eq": 99497.27,
+    "eq": 99573.09,
     "n": 4
    },
    {
@@ -4221,7 +4214,7 @@
     "ind": 0.721,
     "usa": -1.677,
     "all": -0.043,
-    "eq": 99454.38,
+    "eq": 99530.16,
     "n": 4
    },
    {
@@ -4229,7 +4222,7 @@
     "ind": 0.374,
     "usa": 2.919,
     "all": 0.049,
-    "eq": 99503.0,
+    "eq": 99578.82,
     "n": 6
    },
    {
@@ -4237,7 +4230,7 @@
     "ind": 0.298,
     "usa": 1.878,
     "all": 0.044,
-    "eq": 99546.3,
+    "eq": 99622.16,
     "n": 8
    },
    {
@@ -4245,7 +4238,7 @@
     "ind": -1.195,
     "usa": 0.169,
     "all": -0.017,
-    "eq": 99528.9,
+    "eq": 99604.74,
     "n": 9
    },
    {
@@ -4253,7 +4246,7 @@
     "ind": -0.815,
     "usa": -0.367,
     "all": -0.022,
-    "eq": 99506.64,
+    "eq": 99582.47,
     "n": 7
    },
    {
@@ -4261,7 +4254,7 @@
     "ind": -0.041,
     "usa": -1.057,
     "all": -0.032,
-    "eq": 99474.68,
+    "eq": 99550.48,
     "n": 8
    },
    {
@@ -4269,7 +4262,7 @@
     "ind": 1.748,
     "usa": -0.439,
     "all": -0.008,
-    "eq": 99466.88,
+    "eq": 99542.67,
     "n": 9
    },
    {
@@ -4277,7 +4270,7 @@
     "ind": 0.53,
     "usa": 1.309,
     "all": 0.041,
-    "eq": 99507.33,
+    "eq": 99583.15,
     "n": 8
    },
    {
@@ -4285,7 +4278,7 @@
     "ind": 0.151,
     "usa": 0.851,
     "all": 0.022,
-    "eq": 99529.26,
+    "eq": 99605.1,
     "n": 7
    },
    {
@@ -4293,7 +4286,7 @@
     "ind": 0.079,
     "usa": 0.233,
     "all": 0.006,
-    "eq": 99534.95,
+    "eq": 99610.79,
     "n": 12
    },
    {
@@ -4301,7 +4294,7 @@
     "ind": -0.012,
     "usa": -0.42,
     "all": -0.007,
-    "eq": 99528.23,
+    "eq": 99604.08,
     "n": 13
    },
    {
@@ -4309,7 +4302,7 @@
     "ind": -1.813,
     "usa": 0.0,
     "all": -0.073,
-    "eq": 99456.07,
+    "eq": 99531.85,
     "n": 8
    },
    {
@@ -4317,7 +4310,7 @@
     "ind": -2.42,
     "usa": 0.452,
     "all": -0.044,
-    "eq": 99412.53,
+    "eq": 99488.28,
     "n": 13
    },
    {
@@ -4325,7 +4318,7 @@
     "ind": -0.265,
     "usa": -1.691,
     "all": -0.039,
-    "eq": 99373.63,
+    "eq": 99449.35,
     "n": 12
    },
    {
@@ -4333,7 +4326,7 @@
     "ind": -1.068,
     "usa": 1.961,
     "all": 0.027,
-    "eq": 99399.97,
+    "eq": 99475.72,
     "n": 7
    },
    {
@@ -4341,7 +4334,7 @@
     "ind": -3.247,
     "usa": 1.221,
     "all": -0.002,
-    "eq": 99397.76,
+    "eq": 99473.5,
     "n": 7
    },
    {
@@ -4349,7 +4342,7 @@
     "ind": -3.255,
     "usa": 3.304,
     "all": 0.001,
-    "eq": 99398.74,
+    "eq": 99474.49,
     "n": 4
    },
    {
@@ -4357,7 +4350,7 @@
     "ind": -0.232,
     "usa": 1.983,
     "all": 0.035,
-    "eq": 99433.56,
+    "eq": 99509.33,
     "n": 6
    },
    {
@@ -4365,7 +4358,7 @@
     "ind": -2.555,
     "usa": -1.365,
     "all": -0.078,
-    "eq": 99355.61,
+    "eq": 99431.32,
     "n": 8
    },
    {
@@ -4373,7 +4366,7 @@
     "ind": 1.037,
     "usa": 3.899,
     "all": 0.11,
-    "eq": 99465.06,
+    "eq": 99540.86,
     "n": 5
    },
    {
@@ -4381,7 +4374,7 @@
     "ind": 0.516,
     "usa": 2.233,
     "all": 0.066,
-    "eq": 99531.12,
+    "eq": 99606.97,
     "n": 3
    },
    {
@@ -4389,7 +4382,7 @@
     "ind": 0.011,
     "usa": 1.847,
     "all": 0.044,
-    "eq": 99575.41,
+    "eq": 99651.29,
     "n": 5
    },
    {
@@ -4397,7 +4390,7 @@
     "ind": -2.346,
     "usa": 3.222,
     "all": -0.02,
-    "eq": 99555.89,
+    "eq": 99631.75,
     "n": 6
    },
    {
@@ -4405,7 +4398,7 @@
     "ind": -2.91,
     "usa": 0.0,
     "all": -0.116,
-    "eq": 99440.01,
+    "eq": 99515.79,
     "n": 3
    },
    {
@@ -4413,7 +4406,7 @@
     "ind": -0.252,
     "usa": 0.009,
     "all": -0.005,
-    "eq": 99435.18,
+    "eq": 99510.95,
     "n": 6
    },
    {
@@ -4421,7 +4414,7 @@
     "ind": 0.199,
     "usa": -2.389,
     "all": -0.033,
-    "eq": 99401.93,
+    "eq": 99477.67,
     "n": 5
    },
    {
@@ -4429,7 +4422,7 @@
     "ind": 2.808,
     "usa": 5.067,
     "all": 0.18,
-    "eq": 99580.95,
+    "eq": 99656.83,
     "n": 4
    },
    {
@@ -4437,7 +4430,7 @@
     "ind": 0.0,
     "usa": 3.713,
     "all": 0.149,
-    "eq": 99728.86,
+    "eq": 99804.86,
     "n": 5
    },
    {
@@ -4445,7 +4438,7 @@
     "ind": 0.0,
     "usa": 4.721,
     "all": 0.189,
-    "eq": 99917.18,
+    "eq": 99993.32,
     "n": 4
    },
    {
@@ -4453,7 +4446,7 @@
     "ind": 1.269,
     "usa": 2.863,
     "all": 0.102,
-    "eq": 100018.88,
+    "eq": 100095.1,
     "n": 5
    },
    {
@@ -4461,7 +4454,7 @@
     "ind": 0.46,
     "usa": -5.747,
     "all": -0.106,
-    "eq": 99913.12,
+    "eq": 99989.25,
     "n": 4
    },
    {
@@ -4469,7 +4462,7 @@
     "ind": 0.0,
     "usa": -3.836,
     "all": -0.153,
-    "eq": 99759.8,
+    "eq": 99835.82,
     "n": 4
    },
    {
@@ -4477,7 +4470,7 @@
     "ind": 3.456,
     "usa": -0.841,
     "all": 0.031,
-    "eq": 99790.54,
+    "eq": 99866.58,
     "n": 8
    },
    {
@@ -4485,7 +4478,7 @@
     "ind": 0.0,
     "usa": -5.8,
     "all": -0.232,
-    "eq": 99559.03,
+    "eq": 99634.89,
     "n": 2
    },
    {
@@ -4493,7 +4486,7 @@
     "ind": 1.065,
     "usa": -4.236,
     "all": -0.021,
-    "eq": 99538.11,
+    "eq": 99613.96,
     "n": 10
    },
    {
@@ -4501,7 +4494,7 @@
     "ind": 0.487,
     "usa": -2.74,
     "all": -0.016,
-    "eq": 99522.45,
+    "eq": 99598.29,
     "n": 11
    },
    {
@@ -4509,7 +4502,7 @@
     "ind": 0.593,
     "usa": -4.976,
     "all": -0.032,
-    "eq": 99490.64,
+    "eq": 99566.45,
     "n": 8
    },
    {
@@ -4517,7 +4510,7 @@
     "ind": -1.754,
     "usa": -3.635,
     "all": -0.092,
-    "eq": 99399.46,
+    "eq": 99475.2,
     "n": 14
    },
    {
@@ -4525,7 +4518,7 @@
     "ind": -2.116,
     "usa": -7.0,
     "all": -0.117,
-    "eq": 99282.96,
+    "eq": 99358.61,
     "n": 6
    },
    {
@@ -4533,7 +4526,7 @@
     "ind": -2.4,
     "usa": -2.799,
     "all": -0.104,
-    "eq": 99179.72,
+    "eq": 99255.29,
     "n": 8
    },
    {
@@ -4541,7 +4534,7 @@
     "ind": -1.337,
     "usa": -2.728,
     "all": -0.077,
-    "eq": 99103.03,
+    "eq": 99178.55,
     "n": 7
    },
    {
@@ -4549,7 +4542,7 @@
     "ind": 1.138,
     "usa": 1.44,
     "all": 0.052,
-    "eq": 99154.13,
+    "eq": 99229.68,
     "n": 2
    },
    {
@@ -4557,7 +4550,7 @@
     "ind": 0.618,
     "usa": 0.0,
     "all": 0.025,
-    "eq": 99178.65,
+    "eq": 99254.22,
     "n": 4
    },
    {
@@ -4565,7 +4558,7 @@
     "ind": 2.039,
     "usa": 0.0,
     "all": 0.082,
-    "eq": 99259.53,
+    "eq": 99335.16,
     "n": 2
    },
    {
@@ -4573,7 +4566,7 @@
     "ind": 0.548,
     "usa": 4.156,
     "all": 0.058,
-    "eq": 99317.08,
+    "eq": 99392.76,
     "n": 4
    },
    {
@@ -4581,7 +4574,7 @@
     "ind": 0.921,
     "usa": 3.927,
     "all": 0.067,
-    "eq": 99383.54,
+    "eq": 99459.27,
     "n": 4
    },
    {
@@ -4589,7 +4582,7 @@
     "ind": 1.484,
     "usa": -1.701,
     "all": 0.038,
-    "eq": 99421.44,
+    "eq": 99497.2,
     "n": 6
    },
    {
@@ -4597,7 +4590,7 @@
     "ind": -0.202,
     "usa": 0.0,
     "all": -0.008,
-    "eq": 99413.41,
+    "eq": 99489.17,
     "n": 4
    },
    {
@@ -4605,7 +4598,7 @@
     "ind": -2.34,
     "usa": -2.403,
     "all": -0.094,
-    "eq": 99319.52,
+    "eq": 99395.2,
     "n": 6
    },
    {
@@ -4613,7 +4606,7 @@
     "ind": -3.593,
     "usa": -2.853,
     "all": -0.126,
-    "eq": 99194.42,
+    "eq": 99270.01,
     "n": 5
    },
    {
@@ -4621,7 +4614,7 @@
     "ind": -6.154,
     "usa": 0.409,
     "all": -0.181,
-    "eq": 99015.33,
+    "eq": 99090.78,
     "n": 4
    },
    {
@@ -4629,7 +4622,7 @@
     "ind": -5.903,
     "usa": -0.9,
     "all": -0.116,
-    "eq": 98900.42,
+    "eq": 98975.79,
     "n": 5
    },
    {
@@ -4637,7 +4630,7 @@
     "ind": 3.949,
     "usa": -3.972,
     "all": -0.053,
-    "eq": 98847.75,
+    "eq": 98923.08,
     "n": 3
    },
    {
@@ -4645,7 +4638,7 @@
     "ind": -0.289,
     "usa": -2.549,
     "all": -0.042,
-    "eq": 98806.54,
+    "eq": 98881.83,
     "n": 3
    },
    {
@@ -4653,7 +4646,7 @@
     "ind": 0.0,
     "usa": -2.533,
     "all": -0.101,
-    "eq": 98706.42,
+    "eq": 98781.64,
     "n": 1
    },
    {
@@ -4661,7 +4654,7 @@
     "ind": -1.074,
     "usa": -6.21,
     "all": -0.094,
-    "eq": 98613.31,
+    "eq": 98688.46,
     "n": 4
    },
    {
@@ -4669,7 +4662,7 @@
     "ind": -0.891,
     "usa": -0.255,
     "all": -0.023,
-    "eq": 98590.73,
+    "eq": 98665.85,
     "n": 4
    },
    {
@@ -4677,7 +4670,7 @@
     "ind": -2.59,
     "usa": -0.977,
     "all": -0.065,
-    "eq": 98526.76,
+    "eq": 98601.84,
     "n": 5
    },
    {
@@ -4685,7 +4678,7 @@
     "ind": -2.16,
     "usa": 0.36,
     "all": -0.026,
-    "eq": 98501.24,
+    "eq": 98576.3,
     "n": 5
    },
    {
@@ -4693,7 +4686,7 @@
     "ind": -2.825,
     "usa": -2.341,
     "all": -0.1,
-    "eq": 98402.66,
+    "eq": 98477.65,
     "n": 6
    },
    {
@@ -4701,7 +4694,7 @@
     "ind": 0.0,
     "usa": -1.519,
     "all": -0.061,
-    "eq": 98342.88,
+    "eq": 98417.82,
     "n": 5
    },
    {
@@ -4709,7 +4702,7 @@
     "ind": 0.0,
     "usa": -0.19,
     "all": -0.008,
-    "eq": 98335.42,
+    "eq": 98410.35,
     "n": 2
    },
    {
@@ -4717,7 +4710,7 @@
     "ind": 0.0,
     "usa": -0.412,
     "all": -0.016,
-    "eq": 98319.23,
+    "eq": 98394.15,
     "n": 1
    },
    {
@@ -4725,7 +4718,7 @@
     "ind": -1.489,
     "usa": 0.499,
     "all": -0.02,
-    "eq": 98299.75,
+    "eq": 98374.66,
     "n": 2
    },
    {
@@ -4733,7 +4726,7 @@
     "ind": -2.388,
     "usa": -5.767,
     "all": -0.163,
-    "eq": 98139.43,
+    "eq": 98214.21,
     "n": 2
    },
    {
@@ -4741,7 +4734,7 @@
     "ind": 0.861,
     "usa": 1.297,
     "all": 0.043,
-    "eq": 98181.77,
+    "eq": 98256.59,
     "n": 2
    },
    {
@@ -4749,7 +4742,7 @@
     "ind": 0.0,
     "usa": 0.907,
     "all": 0.036,
-    "eq": 98217.38,
+    "eq": 98292.22,
     "n": 2
    },
    {
@@ -4757,7 +4750,7 @@
     "ind": -1.219,
     "usa": 6.811,
     "all": 0.165,
-    "eq": 98379.81,
+    "eq": 98454.78,
     "n": 3
    },
    {
@@ -4765,7 +4758,7 @@
     "ind": -1.798,
     "usa": -3.371,
     "all": -0.103,
-    "eq": 98278.09,
+    "eq": 98352.98,
     "n": 2
    },
    {
@@ -4773,7 +4766,7 @@
     "ind": -3.249,
     "usa": -1.141,
     "all": -0.074,
-    "eq": 98205.61,
+    "eq": 98280.45,
     "n": 3
    },
    {
@@ -4781,7 +4774,7 @@
     "ind": -4.931,
     "usa": 0.677,
     "all": -0.048,
-    "eq": 98158.78,
+    "eq": 98233.57,
     "n": 3
    },
    {
@@ -4789,7 +4782,7 @@
     "ind": 0.0,
     "usa": 6.631,
     "all": 0.265,
-    "eq": 98419.12,
+    "eq": 98494.12,
     "n": 1
    },
    {
@@ -4797,7 +4790,7 @@
     "ind": -4.835,
     "usa": 9.224,
     "all": 0.088,
-    "eq": 98505.51,
+    "eq": 98580.57,
     "n": 2
    },
    {
@@ -4805,7 +4798,7 @@
     "ind": 0.0,
     "usa": 9.171,
     "all": 0.367,
-    "eq": 98866.85,
+    "eq": 98942.19,
     "n": 2
    },
    {
@@ -4813,7 +4806,7 @@
     "ind": 6.546,
     "usa": 3.665,
     "all": 0.17,
-    "eq": 99034.57,
+    "eq": 99110.04,
     "n": 5
    },
    {
@@ -4821,7 +4814,7 @@
     "ind": 3.955,
     "usa": 3.417,
     "all": 0.146,
-    "eq": 99179.08,
+    "eq": 99254.65,
     "n": 7
    },
    {
@@ -4829,7 +4822,7 @@
     "ind": 1.731,
     "usa": 3.222,
     "all": 0.095,
-    "eq": 99273.09,
+    "eq": 99348.74,
     "n": 7
    },
    {
@@ -4837,7 +4830,7 @@
     "ind": 4.648,
     "usa": 6.065,
     "all": 0.214,
-    "eq": 99485.78,
+    "eq": 99561.59,
     "n": 2
    },
    {
@@ -4845,7 +4838,7 @@
     "ind": -0.383,
     "usa": 9.102,
     "all": 0.111,
-    "eq": 99596.37,
+    "eq": 99672.26,
     "n": 3
    },
    {
@@ -4853,7 +4846,7 @@
     "ind": 1.343,
     "usa": 7.743,
     "all": 0.139,
-    "eq": 99734.87,
+    "eq": 99810.87,
     "n": 3
    },
    {
@@ -4861,7 +4854,7 @@
     "ind": 0.527,
     "usa": 0.0,
     "all": 0.021,
-    "eq": 99755.89,
+    "eq": 99831.91,
     "n": 3
    },
    {
@@ -4869,7 +4862,7 @@
     "ind": 3.291,
     "usa": 3.675,
     "all": 0.137,
-    "eq": 99892.33,
+    "eq": 99968.45,
     "n": 3
    },
    {
@@ -4877,7 +4870,7 @@
     "ind": 0.0,
     "usa": -0.13,
     "all": -0.005,
-    "eq": 99887.14,
+    "eq": 99963.26,
     "n": 2
    },
    {
@@ -4885,7 +4878,7 @@
     "ind": 2.317,
     "usa": 2.216,
     "all": 0.091,
-    "eq": 99978.37,
+    "eq": 100054.55,
     "n": 3
    },
    {
@@ -4893,7 +4886,7 @@
     "ind": 0.445,
     "usa": -0.898,
     "all": -0.009,
-    "eq": 99969.3,
+    "eq": 100045.48,
     "n": 6
    },
    {
@@ -4901,7 +4894,7 @@
     "ind": -4.992,
     "usa": 0.0,
     "all": -0.2,
-    "eq": 99769.67,
+    "eq": 99845.7,
     "n": 2
    },
    {
@@ -4909,7 +4902,7 @@
     "ind": -3.873,
     "usa": 0.0,
     "all": -0.155,
-    "eq": 99615.11,
+    "eq": 99691.01,
     "n": 3
    },
    {
@@ -4917,7 +4910,7 @@
     "ind": 0.0,
     "usa": 0.649,
     "all": 0.026,
-    "eq": 99640.97,
+    "eq": 99716.9,
     "n": 2
    },
    {
@@ -4925,7 +4918,7 @@
     "ind": 0.0,
     "usa": 7.636,
     "all": 0.305,
-    "eq": 99945.33,
+    "eq": 100021.49,
     "n": 1
    },
    {
@@ -4933,7 +4926,7 @@
     "ind": 0.0,
     "usa": 3.536,
     "all": 0.141,
-    "eq": 100086.68,
+    "eq": 100162.95,
     "n": 2
    },
    {
@@ -4941,7 +4934,7 @@
     "ind": 0.941,
     "usa": 4.077,
     "all": 0.1,
-    "eq": 100187.11,
+    "eq": 100263.46,
     "n": 4
    },
    {
@@ -4949,7 +4942,7 @@
     "ind": 0.117,
     "usa": 2.984,
     "all": 0.043,
-    "eq": 100230.11,
+    "eq": 100306.48,
     "n": 9
    },
    {
@@ -4957,7 +4950,7 @@
     "ind": 0.318,
     "usa": -0.759,
     "all": 0.007,
-    "eq": 100236.68,
+    "eq": 100313.06,
     "n": 7
    },
    {
@@ -4965,7 +4958,7 @@
     "ind": -3.695,
     "usa": 1.725,
     "all": -0.076,
-    "eq": 100160.96,
+    "eq": 100237.28,
     "n": 3
    },
    {
@@ -4973,7 +4966,7 @@
     "ind": -2.341,
     "usa": 1.477,
     "all": -0.002,
-    "eq": 100158.95,
+    "eq": 100235.27,
     "n": 5
    },
    {
@@ -4981,7 +4974,7 @@
     "ind": 0.0,
     "usa": 1.238,
     "all": 0.05,
-    "eq": 100208.56,
+    "eq": 100284.92,
     "n": 3
    },
    {
@@ -4989,7 +4982,7 @@
     "ind": -0.502,
     "usa": 1.819,
     "all": 0.046,
-    "eq": 100254.89,
+    "eq": 100331.28,
     "n": 7
    },
    {
@@ -4997,7 +4990,7 @@
     "ind": -1.99,
     "usa": -0.812,
     "all": -0.044,
-    "eq": 100210.51,
+    "eq": 100286.87,
     "n": 4
    },
    {
@@ -5005,7 +4998,7 @@
     "ind": -1.034,
     "usa": 2.421,
     "all": 0.042,
-    "eq": 100252.15,
+    "eq": 100328.54,
     "n": 5
    },
    {
@@ -5013,7 +5006,7 @@
     "ind": -0.649,
     "usa": 0.285,
     "all": -0.014,
-    "eq": 100238.59,
+    "eq": 100314.97,
     "n": 3
    },
    {
@@ -5021,7 +5014,7 @@
     "ind": -0.114,
     "usa": 2.082,
     "all": 0.025,
-    "eq": 100263.38,
+    "eq": 100339.78,
     "n": 3
    },
    {
@@ -5029,7 +5022,7 @@
     "ind": -2.128,
     "usa": 2.608,
     "all": -0.047,
-    "eq": 100216.01,
+    "eq": 100292.38,
     "n": 5
    },
    {
@@ -5037,7 +5030,7 @@
     "ind": 0.0,
     "usa": -2.535,
     "all": -0.101,
-    "eq": 100114.39,
+    "eq": 100190.68,
     "n": 1
    },
    {
@@ -5045,7 +5038,7 @@
     "ind": 0.0,
     "usa": 1.388,
     "all": 0.056,
-    "eq": 100169.99,
+    "eq": 100246.32,
     "n": 3
    },
    {
@@ -5053,7 +5046,7 @@
     "ind": -1.115,
     "usa": 0.74,
     "all": -0.007,
-    "eq": 100162.48,
+    "eq": 100238.81,
     "n": 6
    },
    {
@@ -5061,7 +5054,7 @@
     "ind": -2.858,
     "usa": -0.089,
     "all": -0.04,
-    "eq": 100121.94,
+    "eq": 100198.23,
     "n": 6
    },
    {
@@ -5069,7 +5062,7 @@
     "ind": 0.0,
     "usa": 1.057,
     "all": 0.042,
-    "eq": 100164.26,
+    "eq": 100240.59,
     "n": 3
    },
    {
@@ -5077,7 +5070,7 @@
     "ind": -0.442,
     "usa": -1.4,
     "all": -0.045,
-    "eq": 100119.13,
+    "eq": 100195.42,
     "n": 7
    },
    {
@@ -5085,7 +5078,7 @@
     "ind": -1.486,
     "usa": -0.843,
     "all": -0.042,
-    "eq": 100076.78,
+    "eq": 100153.04,
     "n": 9
    },
    {
@@ -5093,7 +5086,7 @@
     "ind": -1.374,
     "usa": -0.748,
     "all": -0.037,
-    "eq": 100039.99,
+    "eq": 100116.23,
     "n": 11
    },
    {
@@ -5101,7 +5094,7 @@
     "ind": -1.816,
     "usa": -0.235,
     "all": -0.036,
-    "eq": 100004.22,
+    "eq": 100080.43,
     "n": 12
    },
    {
@@ -5109,7 +5102,7 @@
     "ind": -0.693,
     "usa": 0.0,
     "all": -0.028,
-    "eq": 99976.5,
+    "eq": 100052.69,
     "n": 5
    },
    {
@@ -5117,7 +5110,7 @@
     "ind": -3.421,
     "usa": -0.294,
     "all": -0.04,
-    "eq": 99936.96,
+    "eq": 100013.11,
     "n": 9
    },
    {
@@ -5125,7 +5118,7 @@
     "ind": -3.377,
     "usa": -1.707,
     "all": -0.091,
-    "eq": 99846.47,
+    "eq": 99922.56,
     "n": 6
    },
    {
@@ -5133,7 +5126,7 @@
     "ind": 0.0,
     "usa": 1.505,
     "all": 0.06,
-    "eq": 99906.57,
+    "eq": 99982.7,
     "n": 5
    },
    {
@@ -5141,7 +5134,7 @@
     "ind": -1.271,
     "usa": 0.759,
     "all": -0.01,
-    "eq": 99896.36,
+    "eq": 99972.48,
     "n": 4
    },
    {
@@ -5149,7 +5142,7 @@
     "ind": -2.345,
     "usa": -1.177,
     "all": -0.067,
-    "eq": 99829.34,
+    "eq": 99905.41,
     "n": 7
    },
    {
@@ -5157,7 +5150,7 @@
     "ind": 0.397,
     "usa": -4.613,
     "all": -0.064,
-    "eq": 99765.17,
+    "eq": 99841.19,
     "n": 5
    },
    {
@@ -5165,7 +5158,7 @@
     "ind": -0.292,
     "usa": -6.212,
     "all": -0.113,
-    "eq": 99652.28,
+    "eq": 99728.21,
     "n": 7
    },
    {
@@ -5173,7 +5166,7 @@
     "ind": -3.055,
     "usa": -3.546,
     "all": -0.132,
-    "eq": 99520.71,
+    "eq": 99596.54,
     "n": 8
    },
    {
@@ -5181,7 +5174,7 @@
     "ind": 1.288,
     "usa": -1.486,
     "all": -0.022,
-    "eq": 99498.35,
+    "eq": 99574.16,
     "n": 9
    },
    {
@@ -5189,7 +5182,7 @@
     "ind": -1.557,
     "usa": -3.048,
     "all": -0.092,
-    "eq": 99406.7,
+    "eq": 99482.45,
     "n": 6
    },
    {
@@ -5197,7 +5190,7 @@
     "ind": 2.635,
     "usa": 9.1,
     "all": 0.192,
-    "eq": 99597.17,
+    "eq": 99673.07,
     "n": 3
    },
    {
@@ -5205,7 +5198,7 @@
     "ind": 1.73,
     "usa": 4.913,
     "all": 0.101,
-    "eq": 99697.79,
+    "eq": 99773.76,
     "n": 4
    },
    {
@@ -5213,7 +5206,7 @@
     "ind": 1.934,
     "usa": 3.17,
     "all": 0.102,
-    "eq": 99799.57,
+    "eq": 99875.61,
     "n": 6
    },
    {
@@ -5221,7 +5214,7 @@
     "ind": -0.535,
     "usa": 0.0,
     "all": -0.021,
-    "eq": 99778.21,
+    "eq": 99854.24,
     "n": 3
    },
    {
@@ -5229,7 +5222,7 @@
     "ind": -0.019,
     "usa": 2.774,
     "all": 0.055,
-    "eq": 99833.19,
+    "eq": 99909.26,
     "n": 4
    },
    {
@@ -5237,7 +5230,7 @@
     "ind": -2.813,
     "usa": 3.889,
     "all": 0.066,
-    "eq": 99899.28,
+    "eq": 99975.41,
     "n": 3
    },
    {
@@ -5245,7 +5238,7 @@
     "ind": -1.504,
     "usa": 3.901,
     "all": 0.012,
-    "eq": 99911.17,
+    "eq": 99987.3,
     "n": 3
    },
    {
@@ -5253,7 +5246,7 @@
     "ind": -0.211,
     "usa": 0.937,
     "all": 0.011,
-    "eq": 99922.39,
+    "eq": 99998.53,
     "n": 7
    },
    {
@@ -5261,7 +5254,7 @@
     "ind": 0.805,
     "usa": 0.0,
     "all": 0.032,
-    "eq": 99954.56,
+    "eq": 100030.72,
     "n": 4
    },
    {
@@ -5269,7 +5262,7 @@
     "ind": -0.437,
     "usa": 4.504,
     "all": 0.022,
-    "eq": 99976.58,
+    "eq": 100052.76,
     "n": 5
    },
    {
@@ -5277,7 +5270,7 @@
     "ind": 1.648,
     "usa": 6.722,
     "all": 0.124,
-    "eq": 100100.46,
+    "eq": 100176.74,
     "n": 7
    },
    {
@@ -5285,7 +5278,7 @@
     "ind": 0.281,
     "usa": 5.957,
     "all": 0.109,
-    "eq": 100209.11,
+    "eq": 100285.47,
     "n": 7
    },
    {
@@ -5293,7 +5286,7 @@
     "ind": 3.139,
     "usa": 1.078,
     "all": 0.084,
-    "eq": 100293.62,
+    "eq": 100370.05,
     "n": 6
    },
    {
@@ -5301,7 +5294,7 @@
     "ind": 0.0,
     "usa": 5.418,
     "all": 0.217,
-    "eq": 100510.98,
+    "eq": 100587.57,
     "n": 3
    },
    {
@@ -5309,7 +5302,7 @@
     "ind": 0.22,
     "usa": 2.881,
     "all": 0.027,
-    "eq": 100537.64,
+    "eq": 100614.25,
     "n": 6
    },
    {
@@ -5317,7 +5310,7 @@
     "ind": -0.777,
     "usa": 1.6,
     "all": 0.001,
-    "eq": 100538.27,
+    "eq": 100614.88,
     "n": 6
    },
    {
@@ -5325,7 +5318,7 @@
     "ind": -2.72,
     "usa": -0.834,
     "all": -0.074,
-    "eq": 100463.89,
+    "eq": 100540.44,
     "n": 13
    },
    {
@@ -5333,7 +5326,7 @@
     "ind": -2.815,
     "usa": 2.414,
     "all": -0.008,
-    "eq": 100455.82,
+    "eq": 100532.37,
     "n": 14
    },
    {
@@ -5341,7 +5334,7 @@
     "ind": 0.433,
     "usa": 0.0,
     "all": 0.017,
-    "eq": 100473.24,
+    "eq": 100549.8,
     "n": 4
    },
    {
@@ -5349,7 +5342,7 @@
     "ind": -0.352,
     "usa": -1.357,
     "all": -0.03,
-    "eq": 100442.94,
+    "eq": 100519.48,
     "n": 5
    },
    {
@@ -5357,7 +5350,7 @@
     "ind": -0.504,
     "usa": 3.264,
     "all": 0.07,
-    "eq": 100513.51,
+    "eq": 100590.11,
     "n": 5
    },
    {
@@ -5365,7 +5358,7 @@
     "ind": 0.241,
     "usa": 3.346,
     "all": 0.079,
-    "eq": 100592.56,
+    "eq": 100669.21,
     "n": 9
    },
    {
@@ -5373,7 +5366,7 @@
     "ind": 0.78,
     "usa": -0.021,
     "all": 0.017,
-    "eq": 100610.12,
+    "eq": 100686.79,
     "n": 7
    },
    {
@@ -5381,7 +5374,7 @@
     "ind": -0.468,
     "usa": -1.129,
     "all": -0.032,
-    "eq": 100578.0,
+    "eq": 100654.64,
     "n": 2
    },
    {
@@ -5389,7 +5382,7 @@
     "ind": -1.214,
     "usa": -1.722,
     "all": -0.059,
-    "eq": 100518.93,
+    "eq": 100595.53,
     "n": 8
    },
    {
@@ -5397,7 +5390,7 @@
     "ind": -2.251,
     "usa": -2.529,
     "all": -0.097,
-    "eq": 100421.45,
+    "eq": 100497.97,
     "n": 8
    },
    {
@@ -5405,7 +5398,7 @@
     "ind": -2.316,
     "usa": 6.561,
     "all": -0.022,
-    "eq": 100399.72,
+    "eq": 100476.23,
     "n": 5
    },
    {
@@ -5413,7 +5406,7 @@
     "ind": -2.792,
     "usa": 0.248,
     "all": -0.063,
-    "eq": 100336.42,
+    "eq": 100412.88,
     "n": 5
    },
    {
@@ -5421,7 +5414,7 @@
     "ind": -1.168,
     "usa": -0.558,
     "all": -0.035,
-    "eq": 100301.78,
+    "eq": 100378.22,
     "n": 8
    },
    {
@@ -5429,7 +5422,7 @@
     "ind": 0.472,
     "usa": 0.411,
     "all": 0.017,
-    "eq": 100319.26,
+    "eq": 100395.71,
     "n": 5
    },
    {
@@ -5437,7 +5430,7 @@
     "ind": 2.905,
     "usa": -3.593,
     "all": -0.1,
-    "eq": 100218.55,
+    "eq": 100294.92,
     "n": 6
    },
    {
@@ -5445,7 +5438,7 @@
     "ind": -0.294,
     "usa": -1.915,
     "all": -0.064,
-    "eq": 100154.79,
+    "eq": 100231.11,
     "n": 5
    },
    {
@@ -5453,7 +5446,7 @@
     "ind": 1.056,
     "usa": -2.319,
     "all": -0.042,
-    "eq": 100112.58,
+    "eq": 100188.87,
     "n": 8
    },
    {
@@ -5461,7 +5454,7 @@
     "ind": 1.128,
     "usa": -1.846,
     "all": -0.014,
-    "eq": 100098.2,
+    "eq": 100174.48,
     "n": 6
    },
    {
@@ -5469,7 +5462,7 @@
     "ind": -1.128,
     "usa": -0.304,
     "all": -0.029,
-    "eq": 100069.54,
+    "eq": 100145.79,
     "n": 2
    },
    {
@@ -5477,7 +5470,7 @@
     "ind": -0.167,
     "usa": 1.009,
     "all": 0.022,
-    "eq": 100091.1,
+    "eq": 100167.37,
     "n": 5
    },
    {
@@ -5485,7 +5478,7 @@
     "ind": 0.824,
     "usa": 4.111,
     "all": 0.052,
-    "eq": 100142.9,
+    "eq": 100219.21,
     "n": 7
    },
    {
@@ -5493,7 +5486,7 @@
     "ind": -0.505,
     "usa": -5.313,
     "all": -0.044,
-    "eq": 100098.58,
+    "eq": 100174.86,
     "n": 8
    },
    {
@@ -5501,7 +5494,7 @@
     "ind": -0.634,
     "usa": -0.941,
     "all": -0.027,
-    "eq": 100071.64,
+    "eq": 100147.9,
     "n": 8
    },
    {
@@ -5509,7 +5502,7 @@
     "ind": -1.406,
     "usa": 1.318,
     "all": -0.013,
-    "eq": 100058.98,
+    "eq": 100135.22,
     "n": 5
    },
    {
@@ -5517,7 +5510,7 @@
     "ind": -1.952,
     "usa": 3.689,
     "all": -0.022,
-    "eq": 100037.31,
+    "eq": 100113.54,
     "n": 4
    },
    {
@@ -5525,7 +5518,7 @@
     "ind": 0.815,
     "usa": -0.029,
     "all": 0.016,
-    "eq": 100053.02,
+    "eq": 100129.26,
     "n": 4
    },
    {
@@ -5533,7 +5526,7 @@
     "ind": -0.747,
     "usa": -0.474,
     "all": -0.026,
-    "eq": 100026.77,
+    "eq": 100102.99,
     "n": 6
    },
    {
@@ -5541,7 +5534,7 @@
     "ind": -0.076,
     "usa": -1.057,
     "all": -0.016,
-    "eq": 100010.66,
+    "eq": 100086.87,
     "n": 6
    },
    {
@@ -5549,7 +5542,7 @@
     "ind": -1.74,
     "usa": -1.89,
     "all": -0.073,
-    "eq": 99937.44,
+    "eq": 100013.59,
     "n": 5
    },
    {
@@ -5557,7 +5550,7 @@
     "ind": -2.147,
     "usa": -0.058,
     "all": -0.052,
-    "eq": 99885.02,
+    "eq": 99961.13,
     "n": 5
    },
    {
@@ -5565,7 +5558,7 @@
     "ind": -2.167,
     "usa": -0.624,
     "all": -0.062,
-    "eq": 99823.09,
+    "eq": 99899.16,
     "n": 5
    },
    {
@@ -5573,7 +5566,7 @@
     "ind": -1.365,
     "usa": 0.16,
     "all": -0.03,
-    "eq": 99792.96,
+    "eq": 99869.0,
     "n": 5
    },
    {
@@ -5581,7 +5574,7 @@
     "ind": -0.79,
     "usa": -1.292,
     "all": -0.043,
-    "eq": 99749.98,
+    "eq": 99825.99,
     "n": 7
    },
    {
@@ -5589,7 +5582,7 @@
     "ind": 0.0,
     "usa": 0.343,
     "all": 0.014,
-    "eq": 99763.66,
+    "eq": 99839.68,
     "n": 2
    },
    {
@@ -5597,7 +5590,7 @@
     "ind": 0.561,
     "usa": 0.911,
     "all": 0.033,
-    "eq": 99796.52,
+    "eq": 99872.57,
     "n": 4
    },
    {
@@ -5605,7 +5598,7 @@
     "ind": -1.632,
     "usa": -2.021,
     "all": -0.076,
-    "eq": 99721.03,
+    "eq": 99797.02,
     "n": 3
    },
    {
@@ -5613,7 +5606,7 @@
     "ind": 1.836,
     "usa": 2.978,
     "all": 0.104,
-    "eq": 99824.63,
+    "eq": 99900.7,
     "n": 6
    },
    {
@@ -5621,7 +5614,7 @@
     "ind": -1.764,
     "usa": 2.987,
     "all": 0.072,
-    "eq": 99896.49,
+    "eq": 99972.61,
     "n": 4
    },
    {
@@ -5629,7 +5622,7 @@
     "ind": 0.441,
     "usa": 0.763,
     "all": 0.025,
-    "eq": 99921.83,
+    "eq": 99997.97,
     "n": 5
    },
    {
@@ -5637,7 +5630,7 @@
     "ind": 4.21,
     "usa": 1.179,
     "all": 0.077,
-    "eq": 99999.25,
+    "eq": 100075.45,
     "n": 4
    },
    {
@@ -5645,7 +5638,7 @@
     "ind": -2.259,
     "usa": 1.761,
     "all": 0.038,
-    "eq": 100037.53,
+    "eq": 100113.76,
     "n": 5
    },
    {
@@ -5653,7 +5646,7 @@
     "ind": -0.839,
     "usa": 0.994,
     "all": 0.021,
-    "eq": 100058.95,
+    "eq": 100135.2,
     "n": 4
    },
    {
@@ -5661,7 +5654,7 @@
     "ind": -0.221,
     "usa": 2.296,
     "all": 0.042,
-    "eq": 100100.49,
+    "eq": 100176.76,
     "n": 4
    },
    {
@@ -5669,7 +5662,7 @@
     "ind": 0.0,
     "usa": -0.103,
     "all": -0.004,
-    "eq": 100096.35,
+    "eq": 100172.62,
     "n": 2
    },
    {
@@ -5677,7 +5670,7 @@
     "ind": -2.786,
     "usa": 3.154,
     "all": 0.024,
-    "eq": 100120.7,
+    "eq": 100196.99,
     "n": 7
    },
    {
@@ -5685,7 +5678,7 @@
     "ind": -4.137,
     "usa": -1.872,
     "all": -0.105,
-    "eq": 100015.48,
+    "eq": 100091.69,
     "n": 6
    },
    {
@@ -5693,7 +5686,7 @@
     "ind": -2.753,
     "usa": -2.678,
     "all": -0.108,
-    "eq": 99907.14,
+    "eq": 99983.27,
     "n": 5
    },
    {
@@ -5701,7 +5694,7 @@
     "ind": 0.0,
     "usa": 0.701,
     "all": 0.028,
-    "eq": 99935.16,
+    "eq": 100011.31,
     "n": 4
    },
    {
@@ -5709,7 +5702,7 @@
     "ind": -3.501,
     "usa": 0.0,
     "all": -0.14,
-    "eq": 99795.22,
+    "eq": 99871.26,
     "n": 1
    },
    {
@@ -5717,7 +5710,7 @@
     "ind": 0.0,
     "usa": -0.724,
     "all": -0.029,
-    "eq": 99766.31,
+    "eq": 99842.34,
     "n": 5
    },
    {
@@ -5725,7 +5718,7 @@
     "ind": 0.503,
     "usa": -0.257,
     "all": -0.005,
-    "eq": 99761.1,
+    "eq": 99837.12,
     "n": 6
    },
    {
@@ -5733,7 +5726,7 @@
     "ind": -1.071,
     "usa": -0.682,
     "all": -0.03,
-    "eq": 99731.29,
+    "eq": 99807.28,
     "n": 6
    },
    {
@@ -5741,7 +5734,7 @@
     "ind": 0.0,
     "usa": -2.15,
     "all": -0.086,
-    "eq": 99645.53,
+    "eq": 99721.46,
     "n": 3
    },
    {
@@ -5749,7 +5742,7 @@
     "ind": 0.0,
     "usa": -4.203,
     "all": -0.168,
-    "eq": 99478.01,
+    "eq": 99553.82,
     "n": 1
    },
    {
@@ -5757,7 +5750,7 @@
     "ind": 1.785,
     "usa": -1.501,
     "all": -0.016,
-    "eq": 99461.87,
+    "eq": 99537.67,
     "n": 6
    },
    {
@@ -5765,7 +5758,7 @@
     "ind": 0.78,
     "usa": 1.628,
     "all": 0.054,
-    "eq": 99515.41,
+    "eq": 99591.24,
     "n": 6
    },
    {
@@ -5773,7 +5766,7 @@
     "ind": -2.858,
     "usa": -1.307,
     "all": -0.068,
-    "eq": 99447.95,
+    "eq": 99523.73,
     "n": 4
    },
    {
@@ -5781,7 +5774,7 @@
     "ind": -2.138,
     "usa": 0.305,
     "all": -0.02,
-    "eq": 99427.68,
+    "eq": 99503.45,
     "n": 6
    },
    {
@@ -5789,7 +5782,7 @@
     "ind": -2.896,
     "usa": -2.062,
     "all": -0.095,
-    "eq": 99333.23,
+    "eq": 99408.93,
     "n": 8
    },
    {
@@ -5797,7 +5790,7 @@
     "ind": 0.0,
     "usa": 1.16,
     "all": 0.046,
-    "eq": 99379.31,
+    "eq": 99455.03,
     "n": 3
    },
    {
@@ -5805,7 +5798,7 @@
     "ind": 0.0,
     "usa": 1.029,
     "all": 0.041,
-    "eq": 99420.22,
+    "eq": 99495.98,
     "n": 4
    },
    {
@@ -5813,7 +5806,7 @@
     "ind": -1.155,
     "usa": 0.094,
     "all": -0.003,
-    "eq": 99416.87,
+    "eq": 99492.63,
     "n": 7
    },
    {
@@ -5821,7 +5814,7 @@
     "ind": 0.0,
     "usa": 0.903,
     "all": 0.036,
-    "eq": 99452.78,
+    "eq": 99528.56,
     "n": 2
    },
    {
@@ -5829,7 +5822,7 @@
     "ind": -1.156,
     "usa": 1.937,
     "all": 0.053,
-    "eq": 99505.22,
+    "eq": 99581.05,
     "n": 5
    },
    {
@@ -5837,7 +5830,7 @@
     "ind": -2.857,
     "usa": 2.83,
     "all": 0.068,
-    "eq": 99572.6,
+    "eq": 99648.47,
     "n": 5
    },
    {
@@ -5845,7 +5838,7 @@
     "ind": 1.44,
     "usa": 2.58,
     "all": 0.097,
-    "eq": 99668.85,
+    "eq": 99744.8,
     "n": 7
    },
    {
@@ -5853,7 +5846,7 @@
     "ind": 1.638,
     "usa": -0.393,
     "all": 0.007,
-    "eq": 99676.32,
+    "eq": 99752.27,
     "n": 7
    },
    {
@@ -5861,7 +5854,7 @@
     "ind": 0.0,
     "usa": 1.855,
     "all": 0.074,
-    "eq": 99750.27,
+    "eq": 99826.28,
     "n": 3
    },
    {
@@ -5869,7 +5862,7 @@
     "ind": 0.0,
     "usa": 2.383,
     "all": 0.095,
-    "eq": 99845.34,
+    "eq": 99921.43,
     "n": 6
    },
    {
@@ -5877,7 +5870,7 @@
     "ind": 0.329,
     "usa": 2.734,
     "all": 0.096,
-    "eq": 99940.81,
+    "eq": 100016.97,
     "n": 7
    },
    {
@@ -5885,7 +5878,7 @@
     "ind": -1.866,
     "usa": 0.461,
     "all": -0.002,
-    "eq": 99938.58,
+    "eq": 100014.74,
     "n": 9
    },
    {
@@ -5893,7 +5886,7 @@
     "ind": 2.369,
     "usa": -0.035,
     "all": 0.026,
-    "eq": 99964.64,
+    "eq": 100040.81,
     "n": 7
    },
    {
@@ -5901,7 +5894,7 @@
     "ind": 4.085,
     "usa": -0.977,
     "all": 0.028,
-    "eq": 99993.05,
+    "eq": 100069.25,
     "n": 9
    },
    {
@@ -5909,7 +5902,7 @@
     "ind": 1.161,
     "usa": -1.69,
     "all": -0.035,
-    "eq": 99958.03,
+    "eq": 100034.2,
     "n": 7
    },
    {
@@ -5917,7 +5910,7 @@
     "ind": 0.299,
     "usa": -3.912,
     "all": -0.044,
-    "eq": 99913.86,
+    "eq": 99989.99,
     "n": 3
    },
    {
@@ -5925,7 +5918,7 @@
     "ind": -3.871,
     "usa": -1.965,
     "all": -0.104,
-    "eq": 99809.95,
+    "eq": 99886.0,
     "n": 6
    },
    {
@@ -5933,7 +5926,7 @@
     "ind": -1.768,
     "usa": -4.344,
     "all": -0.122,
-    "eq": 99687.94,
+    "eq": 99763.9,
     "n": 6
    },
    {
@@ -5941,7 +5934,7 @@
     "ind": -2.762,
     "usa": -1.726,
     "all": -0.097,
-    "eq": 99591.57,
+    "eq": 99667.46,
     "n": 6
    },
    {
@@ -5949,7 +5942,7 @@
     "ind": 0.763,
     "usa": -3.121,
     "all": -0.032,
-    "eq": 99560.07,
+    "eq": 99635.94,
     "n": 5
    },
    {
@@ -5957,7 +5950,7 @@
     "ind": 0.0,
     "usa": 0.664,
     "all": 0.027,
-    "eq": 99586.53,
+    "eq": 99662.42,
     "n": 3
    },
    {
@@ -5965,7 +5958,7 @@
     "ind": -1.956,
     "usa": -0.341,
     "all": -0.039,
-    "eq": 99547.22,
+    "eq": 99623.08,
     "n": 5
    },
    {
@@ -5973,7 +5966,7 @@
     "ind": 4.93,
     "usa": 0.672,
     "all": 0.084,
-    "eq": 99630.5,
+    "eq": 99706.42,
     "n": 3
    },
    {
@@ -5981,7 +5974,7 @@
     "ind": 0.0,
     "usa": -0.595,
     "all": -0.024,
-    "eq": 99606.78,
+    "eq": 99682.69,
     "n": 1
    },
    {
@@ -5989,7 +5982,7 @@
     "ind": 4.814,
     "usa": 0.718,
     "all": 0.094,
-    "eq": 99700.67,
+    "eq": 99776.65,
     "n": 5
    },
    {
@@ -5997,7 +5990,7 @@
     "ind": 2.091,
     "usa": -0.16,
     "all": 0.012,
-    "eq": 99712.26,
+    "eq": 99788.24,
     "n": 5
    },
    {
@@ -6005,7 +5998,7 @@
     "ind": 3.897,
     "usa": -1.028,
     "all": 0.057,
-    "eq": 99769.47,
+    "eq": 99845.49,
     "n": 4
    },
    {
@@ -6013,7 +6006,7 @@
     "ind": 6.574,
     "usa": -0.964,
     "all": 0.142,
-    "eq": 99911.5,
+    "eq": 99987.63,
     "n": 5
    },
    {
@@ -6021,7 +6014,7 @@
     "ind": 6.938,
     "usa": 0.883,
     "all": 0.187,
-    "eq": 100098.03,
+    "eq": 100174.3,
     "n": 8
    },
    {
@@ -6029,7 +6022,7 @@
     "ind": 6.406,
     "usa": -3.103,
     "all": 0.129,
-    "eq": 100227.61,
+    "eq": 100303.99,
     "n": 9
    },
    {
@@ -6037,7 +6030,7 @@
     "ind": 6.107,
     "usa": -0.72,
     "all": 0.153,
-    "eq": 100381.22,
+    "eq": 100457.71,
     "n": 6
    },
    {
@@ -6045,7 +6038,7 @@
     "ind": 6.671,
     "usa": -0.901,
     "all": 0.146,
-    "eq": 100527.46,
+    "eq": 100604.06,
     "n": 5
    },
    {
@@ -6053,7 +6046,7 @@
     "ind": -1.684,
     "usa": 0.812,
     "all": -0.005,
-    "eq": 100522.46,
+    "eq": 100599.06,
     "n": 8
    },
    {
@@ -6061,7 +6054,7 @@
     "ind": -3.838,
     "usa": -0.366,
     "all": -0.061,
-    "eq": 100461.22,
+    "eq": 100537.77,
     "n": 3
    },
    {
@@ -6069,7 +6062,7 @@
     "ind": -2.531,
     "usa": -1.643,
     "all": -0.078,
-    "eq": 100383.31,
+    "eq": 100459.8,
     "n": 6
    },
    {
@@ -6077,7 +6070,7 @@
     "ind": 0.0,
     "usa": -3.05,
     "all": -0.122,
-    "eq": 100260.84,
+    "eq": 100337.24,
     "n": 4
    },
    {
@@ -6085,7 +6078,7 @@
     "ind": -4.096,
     "usa": -1.881,
     "all": -0.093,
-    "eq": 100167.64,
+    "eq": 100243.97,
     "n": 5
    },
    {
@@ -6093,7 +6086,7 @@
     "ind": -5.246,
     "usa": -3.963,
     "all": -0.169,
-    "eq": 99998.57,
+    "eq": 100074.77,
     "n": 5
    },
    {
@@ -6101,7 +6094,7 @@
     "ind": 0.0,
     "usa": -5.594,
     "all": -0.224,
-    "eq": 99774.82,
+    "eq": 99850.84,
     "n": 5
    },
    {
@@ -6109,7 +6102,7 @@
     "ind": 0.0,
     "usa": -2.556,
     "all": -0.102,
-    "eq": 99672.82,
+    "eq": 99748.77,
     "n": 2
    },
    {
@@ -6117,7 +6110,7 @@
     "ind": 0.0,
     "usa": -0.618,
     "all": -0.025,
-    "eq": 99648.19,
+    "eq": 99724.12,
     "n": 3
    },
    {
@@ -6125,7 +6118,7 @@
     "ind": -0.465,
     "usa": -7.0,
     "all": -0.149,
-    "eq": 99499.41,
+    "eq": 99575.23,
     "n": 2
    },
    {
@@ -6133,7 +6126,7 @@
     "ind": -0.625,
     "usa": -2.215,
     "all": -0.067,
-    "eq": 99432.36,
+    "eq": 99508.13,
     "n": 3
    },
    {
@@ -6141,7 +6134,7 @@
     "ind": 4.41,
     "usa": 0.0,
     "all": 0.176,
-    "eq": 99607.77,
+    "eq": 99683.68,
     "n": 1
    },
    {
@@ -6149,23 +6142,39 @@
     "ind": 2.58,
     "usa": -3.248,
     "all": 0.037,
-    "eq": 99644.24,
+    "eq": 99720.17,
     "n": 7
+   },
+   {
+    "date": "2026-11-25",
+    "ind": -2.44,
+    "usa": 0.0,
+    "all": -0.098,
+    "eq": 99622.83,
+    "n": 3
+   },
+   {
+    "date": "2026-11-26",
+    "ind": -2.002,
+    "usa": 0.0,
+    "all": -0.08,
+    "eq": 99543.05,
+    "n": 3
    }
   ],
-  "total": -0.36,
-  "annualized": -0.3,
+  "total": -0.46,
+  "annualized": -0.4,
   "maxdd": -2.0,
-  "winRate": 46.2,
-  "tips": 1717,
-  "avg": -0.09,
+  "winRate": 46.1,
+  "tips": 1721,
+  "avg": -0.1,
   "rr": null,
   "markets": {
    "india": {
-    "tips": 837,
-    "win": 43.4,
-    "avg": -0.28,
-    "ret": -9.43
+    "tips": 841,
+    "win": 43.2,
+    "avg": -0.29,
+    "ret": -9.81
    },
    "usa": {
     "tips": 880,
@@ -6185,33 +6194,33 @@
    ],
    [
     "Financials",
-    -0.09
+    0.01
    ],
    [
     "Healthcare",
-    -0.62
+    -0.73
    ],
    [
     "Consumer",
-    -2.47
+    -2.49
    ],
    [
     "Communication",
-    -3.22
+    -3.48
    ]
   ],
   "conviction": {
    "high": {
-    "tips": 846,
-    "win": 46.0,
-    "avg": -0.14,
-    "ret": -4.81
+    "tips": 849,
+    "win": 45.8,
+    "avg": -0.15,
+    "ret": -5.06
    },
    "medium": {
-    "tips": 871,
-    "win": 46.4,
+    "tips": 872,
+    "win": 46.3,
     "avg": -0.04,
-    "ret": -1.39
+    "ret": -1.51
    }
   },
   "best": {
@@ -6224,12 +6233,12 @@
    "ret": -8.87,
    "d": "2026-01-28"
   },
-  "assumptions": "Backtest, not a live track record. The same rule engine was replayed over 304 sessions of real Yahoo Finance history across a 26-name universe. A setup counts only if price actually traded into the entry zone within two sessions; it exits on the real low breaching the stop, the real high reaching Target 1, or the close after 5 sessions. Sizing assumes ~4% of capital per call. No costs, slippage, taxes or borrowing are modelled, and the universe is fixed today, so it carries survivorship bias. Past behaviour does not predict future results.",
+  "assumptions": "Backtest, not a live track record. The same rule engine was replayed over 305 sessions of real Yahoo Finance history across a 26-name universe. A setup counts only if price actually traded into the entry zone within two sessions; it exits on the real low breaching the stop, the real high reaching Target 1, or the close after 5 sessions. Sizing assumes ~4% of capital per call. No costs, slippage, taxes or borrowing are modelled, and the universe is fixed today, so it carries survivorship bias. Past behaviour does not predict future results.",
   "hold": 5,
   "outcomes": {
    "TARGET HIT": 107,
    "STOPPED": 173,
-   "CLOSED": 1437
+   "CLOSED": 1441
   }
  },
  "universe_size": 26
