@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-12T06:28:19.487411+05:30",
- "generated_utc": "2026-12-12T01:01:41.875677+00:00",
+ "generated": "2026-12-12T09:03:53.800604+05:30",
+ "generated_utc": "2026-12-12T03:35:16.254473+00:00",
  "sources": {
   "prices": "Yahoo Finance chart API (public)",
   "news": "Google News RSS (public)",
   "engine": "Deterministic rule engine over computed indicators — selection and every price level",
-  "analysis": "Written by Google Gemini"
+  "analysis": "Computed from the indicators (no model available this build)"
  },
  "indices": [
   {
@@ -15,7 +15,6 @@
    "price": 25921.8,
    "chg": 0.79,
    "spark": [
-    22721.95,
     22622.7,
     22997.35,
     23146.15,
@@ -54,7 +53,8 @@
     25921.2,
     25935.35,
     25963.35,
-    25719.45
+    25719.45,
+    25921.8
    ]
   },
   {
@@ -64,7 +64,6 @@
    "price": 64552.9,
    "chg": 1.07,
    "spark": [
-    55481.05,
     55316.0,
     55810.5,
     55844.0,
@@ -103,7 +102,8 @@
     64265.6,
     64155.65,
     64295.95,
-    63869.55
+    63869.55,
+    64552.9
    ]
   },
   {
@@ -273,14 +273,14 @@
      {
       "h": "Kalyan Jewellers, Titan Company, PC Jeweller, among others tumble up to 8% as gold extends losses",
       "src": "The Economic Times",
-      "time": "16h ago",
+      "time": "19h ago",
       "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNclBUZjBqa01OZTlIQmUyeDZUSTdNY1o1LS1fNllYWm9hY1NfamU0WkNFZ1ZKV3NLSXRhZVlOdDVMTDhROGpwSU9YbWlkXzNBeC0xWGFUOHVXVHRJV3BBQnRMSXplaGttYnlMOUZwSkItazJpZFdTdVpNRklFMWFBbmFaaTNjU1FETk5lLXpTTHBZOHhNYVhtanRlNUE4UGUzeVFKb3BjMS1URXYycG9TQmV5cjJpWGtFX1NXSUs1S3hjLUtqV2Q4YmN5SS1iZWdQcVFCWGR5QmhoVlZ3dm9uWWlsWkhZYlpSM0ZwSTZCcFVuaEl5QS1MenFvTU52NTNPTXJiU1cxZ9IBgAJBVV95cUxOYWtRUlpMSWdsMDJlN3dCWXA0X1dCdUFmeUdleU5SU3ZrcXc1OXR5WURzU01Edjkxb0dxZTNZOVYwMXdGU2lFd2k1WmhqQnBCNHRLaWpJVU5PQWtHSUxDczIzLXNrV0J6OVplYXJVWnRMeE1za1pKUWtNTGp0bWo5RWM2WDhHME1jMk95XzU4eHQxMWd4ampCaHpMQm9TQ1pwakRTRlQzeFY0TVZoendRMnZiV25pQkE3ekNWYjlESkhFcHdQR1QwWnQ0bDVkOVhrWTVtWkwwYU1CV2h3X2dSaW9ka0lNOGhBQ1gwYUpwRXltZTA4eVJfVlZlSWsweGtQ?oc=5",
       "why": "Context only — Alladin's score is computed from price and volume, not from this headline. Read it before you act."
      },
      {
       "h": "PC Jeweller Share Price Falls Over 8%, Kalyan Jewellers and Titan Slide. Check Reasons Behind the Fall",
       "src": "Kotak Neo",
-      "time": "18h ago",
+      "time": "21h ago",
       "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxONHNjOFpBUWVnRGxiOEtBZ3lwa1V2eGdHdHo5MW12N3lqV2JILVBmUF9tcHJNcHMxY2dJRndGSUthcURiaVpNQnVBcmpYYTRZRzVuTThoSmRhUXVMbWVnWTgxNHQ1eUNtZUFxejZzallDRHFOZmxwYVl4UXkxSHdIUzlvYThzSGItSldZM09zNGJaQnZrYmNCc09mTm5vWEo2cWR6QnRFMGl5S1NYQW5OT3dhckh3UUZsTjA3SkJjS21JZXN0X1VGRzJfOXFTMHd5VFMyTS1ZQWxrSmY1MGc?oc=5",
       "why": "Context only — Alladin's score is computed from price and volume, not from this headline. Read it before you act."
      },
@@ -634,31 +634,25 @@
      "lo52": 1758.2
     },
     "thesis": [
-     "Price at ₹2220.0 trades above the rising 20-day average of ₹2114.4 and 50-day average of ₹1975.97, confirming aligned intermediate momentum.",
-     "RSI at 67.2 and a positive MACD histogram of 7.566 reflect active upward momentum without an overbought reading.",
-     "At 5.0% above the 20-day SMA and approaching 60-day resistance at ₹2272.0, the current extension requires waiting for a pullback to the…"
+     "Price is above both the 20- and 50-day averages, which are stacked bullishly.",
+     "MACD sits above its signal line — the momentum cross is positive.",
+     "Volume is 1.23× its 20-day average — steady participation.",
+     "The long-term 200-day trend is still up."
     ],
     "sections": {
-     "THE CHART": "The moving averages are stacked bullishly with the 20-day SMA (₹2114.4), 200-day SMA (₹2101.62), and 50-day SMA (₹1975.97) aligned beneath the current price of ₹2220.0. Recent volume runs 1.23 times the 20-day average, showing institutional participation, while MACD histogram remains positive at 7.566. Nearest resistance sits overhead at ₹2272.0, while key support rests at ₹1961.0.",
+     "THE CHART": "Last price 2,220.00. The 20-day average sits at 2,114.40 and the 50-day at 1,975.97, putting price +5.0% from its short-term mean. RSI(14) reads 67 and the MACD histogram is +7.57. Nearest resistance from the last 60 sessions is 2,272.00; the 20-session swing low is 1,961.00. Average true range is 53.75 (2.4% of price), which is what sets the stop distance below.",
      "THE BUSINESS": "Hindustan Unilever sits in the consumer sector. Alladin's engine scores price behaviour, not company filings — fundamentals are not modelled here, so treat this as a technical read and pair it with your own view of the business.",
-     "THE MACRO": "The stock trades in the upper half of its 52-week range between ₹1758.2 and ₹2750.0, having cleared its 200-day average at ₹2101.62 to re-establish a broader recovery trend.",
-     "THE CATALYST": "A three-day-old corporate announcement targeting 22-24% EBITDA margins under a new growth strategy provides fundamental context, but short-term price action reflects routine daily market fluctuations.",
-     "THE RISKS": "Buying at ₹2220.0 incurs immediate exposure to overhead resistance at ₹2272.0. The engine is blind to consumer demand slowdowns, raw material price shifts, and upcoming quarterly earnings releases.",
-     "THE SIGNAL": "The composite score of 83 reflects strong trend alignment and momentum across multiple timeframes. It cannot account for valuation pushback or near-term consolidation after a run-up."
+     "THE MACRO": "Over the last 20 sessions the stock has moved +9.8% against its own trend, and +2.4% over the last five. Its 52-week range is 1,758.20 to 2,750.00, so price is currently 47% of the way up that range.",
+     "THE CATALYST": "Alladin does not model scheduled events. Check the headlines below and the company's own calendar before entering — an earnings date inside the holding window changes the risk materially.",
+     "THE RISKS": "The setup fails on a close below 1,957.08, which is 7.4% under the entry midpoint. That level is placed beneath the recent swing low and roughly 1.6 ATR away, so normal volatility should not trigger it — but a gap through it will fill worse than the stop price.",
+     "THE SIGNAL": "Composite score reflects trend, momentum, volume and entry location computed from real OHLCV. The plan below is arithmetic on those levels: stop from swing low and ATR, targets at 1.3, 2.2 and 3.4 times the risk distance."
     },
     "news": [
      {
       "h": "Hindustan Unilever slips Friday, underperforms market",
       "src": "MarketWatch",
-      "time": "14h ago",
+      "time": "17h ago",
       "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPaWFWYnBheEE4bl9lbGRidmJsVjF2eHJPZDJGUU4yTVlteWM2ZzM5NzB4MjMzSmRNTFJiZGw0SHdpN0lucDNCREx3bEJBWjRnOFVLZWFOZGdsOHFyeEtqZ1IyRkhsNzZyZDJSZWg5aXI1VGx4TFNIenlNSmpXUW1DTHJkOWZ3LXF4dWhHV0NGWkxiZzZEUkxKR24tVng4WGF1LUlzZnEwdlpYX2c3aDhOSktkd2tmMWEtdERuYTZrVEdxdE9wdWNLbEFR?oc=5",
-      "why": "Context only — Alladin's score is computed from price and volume, not from this headline. Read it before you act."
-     },
-     {
-      "h": "Hindustan Unilever unveils New India growth strategy, targets 22-24% EBITDA margin",
-      "src": "scanx.trade",
-      "time": "3d ago",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNZkdicFEzUkxJTzdaUUdYa1MwaWNUQXhtSmw1RF9RbllqMzZBb2xLVl91Q2o3RnlXRUhYdWFDbGlkaDJFakVCUWI4UGhOQTVaQ1VYb2RpN0V3R2VyeG0yV3dDYS1SY2tRYU9TUjIyRlM3UV84X3hURjV0bXg5STM5SWFYMk1GTVpmUnZrMVRJemo4Zy1UdERzc25VbDEzOTlKZEw4MEduR19rcDNtTHBOclA5MnhIRlNhQnJqWjQ2Mkk?oc=5",
       "why": "Context only — Alladin's score is computed from price and volume, not from this headline. Read it before you act."
      },
      {
@@ -667,17 +661,25 @@
       "time": "137d ago",
       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNa1JhNVozV3p6Ymt3SjExU3lneDJRX0Y2SllHdDVNVFgzVzNVMnJadmhhZEl5aWUzemJGdnhpZThhNS1SaVNSYUFfbVFTTE1IWl9lRXVrTEJOMURVVUNCSUZjN2lpd19ucE1tS0dGeFo3N2NDRl96cHBUY0dyRGFSSEhDVVo3Tm0yanI1MDk0QURWN2VRd1E?oc=5",
       "why": "Context only — Alladin's score is computed from price and volume, not from this headline. Read it before you act."
+     },
+     {
+      "h": "Hindustan Unilever slips 3%, hits over 6-year low ahead of Q2 results",
+      "src": "Business Standard",
+      "time": "45d ago",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQaFVidWxrb2Y0VWNJNnhXUHBjbUZ2Q2hGbFRjeXZta3d1cThkdEdvMkFGTjh5SjB2d1JBLURhbU5LcHF3SFlIVXZ5Qk5fVDVGWV9TTC1rNGxxUHdvVm1rclNjUDZyaktkN1ZCUjNBRV9TVWRWeU9seFE1U2VZNGt6TTM4S241NnVoVmZfdGlBNUtkZXVKYnJzVmZteHI5bHBNTkJnUFZfbEw5Ql9Rb0JxdG14cE44ZUk0dTVWazFPTUxzN1NiYXVFV0tScTB6OXfSAdQBQVVfeXFMTkdYeWs2SGhVcHlHclZoZVM5ZW1TdVJjbFJGUEJ0V19tZE5VSVpqTUFqTjFReVVObkY1UTNlUXNYTGwtczMzLUl5UkNfbHl5WmNFQmFQQWVQNHhDS1U4OTBEdDVWenpwWE5ZNzZRTkt6Z2Zjb1RCSUFVTUVkZDhiVndPdW0zbmgxODItOUt0ZDRsaXJnTGx2LW5DLXo2eW9GbGFhX1BVVVVrRVFWR21ocHFWVG9YOGxuQ3oyVE1mNXBQRlJKM2ktZE93bjF5ZGZIUkZadlE?oc=5",
+      "why": "Context only — Alladin's score is computed from price and volume, not from this headline. Read it before you act."
      }
     ],
     "workcase": [
-     "Price pulls back to test the 20-day SMA within the ₹2103.82–₹2124.97 zone and finds buyer absorption.",
-     "Volume expansion past 1.23 times average pushes price through the ₹2272.0 resistance level toward the ₹2318.91 and ₹2460.49 targets."
+     "Price is above both the 20- and 50-day averages, which are stacked bullishly.",
+     "The long-term 200-day trend is still up.",
+     "RSI at 67 — strength with room left before exhaustion.",
+     "MACD sits above its signal line — the momentum cross is positive."
     ],
     "failcase": [
-     "Overhead resistance at ₹2272.0 caps price and prompts mean reversion through the 20-day moving average.",
-     "Selling accelerates below the 200-day SMA at ₹2101.62, triggering a drop toward the ₹1957.08 stop level."
+     "Price is 5.0% extended above its 20-day average."
     ],
-    "invalidation": "A decisive break and close below ₹1957.08 breaches 60-day support at ₹1961.0 and violates the 50-day SMA, invalidating the bullish structure.",
+    "invalidation": "A daily close below ₹1,957.08.",
     "chart": [
      {
       "d": "2026-08-28",
@@ -959,13 +961,7 @@
       "d": "2026-12-10",
       "c": 2220.0
      }
-    ],
-    "critique": "With the price already up 5.0% above its 20-day average and within ₹52 of defined 60-day resistance, entering here offers unfavorable immediate risk-reward unless the planned pullback materializes.",
-    "news_read": {
-     "verdict": "MIXED",
-     "detail": "Long-term strategy headlines outline margin targets of 22-24%, while immediate coverage simply notes a single-session underperformance of 0.95%."
-    },
-    "analyst": "Google Gemini"
+    ]
    },
    {
     "id": "icicibank",
@@ -1016,17 +1012,18 @@
      "lo52": 1186.0
     },
     "thesis": [
-     "The stock is trading at ₹1660.0, within 1.5% of its 52-week high and resistance level at ₹1685.1.",
-     "Moving averages remain stacked in a clean bullish structure, with price holding above the 20-day SMA at ₹1628.42 and 50-day SMA at ₹1486.7.",
-     "Momentum carries negative divergence in the short term, highlighted by a MACD histogram of -4.718 and 5-day volume running at 0.83 of its 20-day…"
+     "Price is above both the 20- and 50-day averages, which are stacked bullishly.",
+     "RSI at 57 — strength with room left before exhaustion.",
+     "Price sits +1.9% from its 20-day average — a reasonable entry zone.",
+     "The long-term 200-day trend is still up."
     ],
     "sections": {
-     "THE CHART": "The daily trend is upward with price above the 20-day SMA of ₹1628.42, 50-day SMA of ₹1486.7, and 200-day SMA of ₹1381.97. RSI sits at an unextended 56.7. However, the MACD histogram remains negative at -4.718, and 5-day volume stands at 83% of the 20-day baseline, indicating waning participation as price approaches the ₹1685.1 resistance.",
+     "THE CHART": "Last price 1,660.00. The 20-day average sits at 1,628.42 and the 50-day at 1,486.70, putting price +1.9% from its short-term mean. RSI(14) reads 57 and the MACD histogram is -4.72. Nearest resistance from the last 60 sessions is 1,685.10; the 20-session swing low is 1,566.10. Average true range is 40.89 (2.5% of price), which is what sets the stop distance below.",
      "THE BUSINESS": "ICICI Bank sits in the financials sector. Alladin's engine scores price behaviour, not company filings — fundamentals are not modelled here, so treat this as a technical read and pair it with your own view of the business.",
-     "THE MACRO": "The stock trades near the very top of its 52-week range of ₹1186.0 to ₹1685.1, maintaining an intact primary uptrend well above its long-term baseline.",
-     "THE CATALYST": "Recent inclusion among the top 10 MSCI Emerging Markets Index constituents reflects institutional weighting support, but no immediate scheduled operational catalyst or earnings date is accounted for.",
-     "THE RISKS": "A breakout attempt above ₹1685.1 on sub-par volume risks a bull trap. The quantitative model does not monitor asset quality developments, credit growth updates, or central bank regulatory shifts.",
-     "THE SIGNAL": "The composite score of 77 reflects robust trend alignment across moving averages and a moderate RSI, but it fails to penalize the weakening volume profile and negative MACD histogram."
+     "THE MACRO": "Over the last 20 sessions the stock has moved +5.6% against its own trend, and +1.0% over the last five. Its 52-week range is 1,186.00 to 1,685.10, so price is currently 95% of the way up that range.",
+     "THE CATALYST": "Alladin does not model scheduled events. Check the headlines below and the company's own calendar before entering — an earnings date inside the holding window changes the risk materially.",
+     "THE RISKS": "The setup fails on a close below 1,562.97, which is 7.7% under the entry midpoint. That level is placed beneath the recent swing low and roughly 1.6 ATR away, so normal volatility should not trigger it — but a gap through it will fill worse than the stop price.",
+     "THE SIGNAL": "Composite score reflects trend, momentum, volume and entry location computed from real OHLCV. The plan below is arithmetic on those levels: stop from swing low and ATR, targets at 1.3, 2.2 and 3.4 times the risk distance."
     },
     "news": [
      {
@@ -1046,22 +1043,21 @@
      {
       "h": "Not SBI, Not ICICI Bank: YES Securities Picks 4 Bank Stocks With Up To 37% Upside",
       "src": "NDTV Profit",
-      "time": "2d ago",
+      "time": "3d ago",
       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPbmdvbXlCTGxrQWw4cDhNRXpTN1JVNXhFLVRHci1lYTg3N1dZOUpkSEt5OThuQ3VHcy1OaFMzZXZNZ0U0M29KYndxTWM4MlYyTjYtdGdhN2k5cFM2WEZiSDNpY2YxdENrcVoxSXBnUlJuaExxdGFEbGZQQjJ2WWMyc1AwM29KekFQRUVXelJ4RXdoeTZDeGNJWjRVZlR2dmppZDFtZ25jTWVDSk15c0R1MVpjWGlIYzFDS3BYTzEwb9IBxwFBVV95cUxPa2R4NFdjdjJuSmF3TlVMc05SN2xNVktTLUsxTlZKZVpoeUR0UnlzcUhTLTliTlh6bkdTcjE1RTlfYS1ROXR3OGpXV29oYWY3T0xJM0RPeEZmcVpuaDVVOE90ZTV2a0JBVkhFeTFidDA5WkozdnBZNGc0R3BWNjR3XzJGMkxQM2ZXUHMwWk41U19IcFFNNTZFeEZHNVlGYlo3WEYtNF9lNjhMOWpIY2NZYUt2ejNQdmJjUXVsMHdBM0o4R3BZOXlr?oc=5",
       "why": "Context only — Alladin's score is computed from price and volume, not from this headline. Read it before you act."
      }
     ],
     "workcase": [
-     "A daily close above resistance at ₹1685.1 validates the breakout into the ₹1686.79 to ₹1698.58 entry zone.",
-     "Moving averages are aligned constructively with the 20-day SMA at ₹1628.42 above the 50-day SMA at ₹1486.7.",
-     "RSI at 56.7 leaves headroom before hitting overbought territory."
+     "Price is above both the 20- and 50-day averages, which are stacked bullishly.",
+     "The long-term 200-day trend is still up.",
+     "RSI at 57 — strength with room left before exhaustion.",
+     "Price sits +1.9% from its 20-day average — a reasonable entry zone."
     ],
     "failcase": [
-     "Volume is tracking low at 0.83 of the 20-day average, signaling weak breakout confirmation.",
-     "MACD histogram sits at -4.718, indicating underlying short-term momentum loss.",
-     "Failure to breach ₹1685.1 risks a rotation back toward the nearest 60-day support at ₹1566.1."
+     "MACD remains below its signal line."
     ],
-    "invalidation": "The setup is invalidated if price fails to close above ₹1685.1, or if a triggered entry falls back through the stop at ₹1562.97.",
+    "invalidation": "A daily close below ₹1,562.97.",
     "chart": [
      {
       "d": "2026-08-28",
@@ -1343,13 +1339,7 @@
       "d": "2026-12-10",
       "c": 1660.0
      }
-    ],
-    "critique": "Buying an all-time high breakout while volume is contracting and the MACD histogram is negative demands exceptional confirmation that current momentum does not support.",
-    "news_read": {
-     "verdict": "CORROBORATES",
-     "detail": "Coverage highlights index constituent gains and recent 52-week highs, aligning with price testing key resistance, though broker rotation away from large caps suggests potential relative performance drag."
-    },
-    "analyst": "Google Gemini"
+    ]
    }
   ],
   "usa": []
@@ -1421,14 +1411,13 @@
   }
  ],
  "analysis": {
-  "enabled": true,
-  "model": "Google Gemini",
-  "provider": "gemini",
-  "analysed": 2,
-  "failed": [
-   "TITAN: ValueError: no JSON object in response"
-  ],
-  "scope": "Google Gemini wrote the thesis, the analysis sections, the bull and bear cases, the news read and the critique. It never chose a stock and never set a price — every level on this page is arithmetic from the rule engine."
+  "enabled": false,
+  "reason": "Every analysis attempt failed; showing computed analysis instead.",
+  "errors": [
+   "TITAN: RuntimeError: HTTP 400: { \"error\": { \"code\": 400, \"message\": \"Developer instruction is not enabled for this model\", \"status\": \"INVALID_ARGUMENT\" } }",
+   "HINDUNILVR: RuntimeError: HTTP 400: { \"error\": { \"code\": 400, \"message\": \"Developer instruction is not enabled for this model\", \"status\": \"INVALID_ARGUMENT\" } }",
+   "ICICIBANK: RuntimeError: HTTP 400: { \"error\": { \"code\": 400, \"message\": \"Developer instruction is not enabled for this model\", \"status\": \"INVALID_ARGUMENT\" } }"
+  ]
  },
  "live": {
   "started": "2026-09-04",
