@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-25T20:50:29.387359+05:30",
- "generated_utc": "2026-12-25T15:21:59.700582+00:00",
+ "generated": "2026-12-25T22:47:44.791464+05:30",
+ "generated_utc": "2026-12-25T17:28:22.863407+00:00",
  "sources": {
   "prices": "Yahoo Finance chart API (public)",
   "news": "Google News RSS (public)",
   "engine": "Deterministic rule engine over computed indicators — selection and every price level",
-  "analysis": "Computed from the indicators (no model available this build)"
+  "analysis": "Written by Google Gemini"
  },
  "indices": [
   {
@@ -256,20 +256,26 @@
      "lo52": 2925.0
     },
     "thesis": [
-     "Price is above both the 20- and 50-day averages, which are stacked bullishly.",
-     "MACD sits above its signal line — the momentum cross is positive.",
-     "Price sits +1.0% from its 20-day average — a reasonable entry zone.",
-     "The long-term 200-day trend is still up."
+     "Price at ₹4776.0 trades above aligned moving averages, with the 20-day SMA at ₹4729.24, 50-day SMA at ₹4658.43, and 200-day SMA at ₹4552.45…",
+     "Momentum indicators remain constructive, with RSI at 62.6 leaving room before overbought levels and a positive MACD histogram at 4.51.",
+     "The current pullback of 1.42% places the stock directly inside the engine's entry zone of ₹4761.67 to ₹4799.88, maintaining a 1 : 2.2 risk-to-reward…"
     ],
     "sections": {
-     "THE CHART": "Last price 4,776.00. The 20-day average sits at 4,729.24 and the 50-day at 4,658.43, putting price +1.0% from its short-term mean. RSI(14) reads 63 and the MACD histogram is +4.51. Nearest resistance from the last 60 sessions is 4,929.90; the 20-session swing low is 4,538.00. Average true range is 114.66 (2.4% of price), which is what sets the stop distance below.",
+     "THE CHART": "The technical structure is cleanly bullish across multiple timeframes. The moving averages are stacked in order, with price above the 20-day SMA (₹4729.24), 50-day SMA (₹4658.43), and 200-day SMA (₹4552.45). RSI at 62.6 reflects healthy upside momentum without extreme extension. The MACD histogram at 4.51 shows continued positive divergence. Overhead resistance sits at ₹4929.9, while nearby support is established at ₹4538.0. Five-day volume at 0.91 times the 20-day average indicates slightly muted participation on recent advances.",
      "THE BUSINESS": "Titan Company sits in the consumer sector. Alladin's engine scores price behaviour, not company filings — fundamentals are not modelled here, so treat this as a technical read and pair it with your own view of the business.",
-     "THE MACRO": "Over the last 20 sessions the stock has moved +3.1% against its own trend, and +1.7% over the last five. Its 52-week range is 2,925.00 to 5,186.70, so price is currently 82% of the way up that range.",
-     "THE CATALYST": "Alladin does not model scheduled events. Check the headlines below and the company's own calendar before entering — an earnings date inside the holding window changes the risk materially.",
-     "THE RISKS": "The setup fails on a close below 4,528.92, which is 5.3% under the entry midpoint. That level is placed beneath the recent swing low and roughly 1.6 ATR away, so normal volatility should not trigger it — but a gap through it will fill worse than the stop price.",
-     "THE SIGNAL": "Composite score reflects trend, momentum, volume and entry location computed from real OHLCV. The plan below is arithmetic on those levels: stop from swing low and ATR, targets at 1.3, 2.2 and 3.4 times the risk distance."
+     "THE MACRO": "The stock trades in the upper half of its 52-week range of ₹2925.0 to ₹5186.7. At ₹4776.0, it trades approximately 7.9% below its 52-week peak, sustaining an established multi-month primary uptrend.",
+     "THE CATALYST": "Recent headlines note outperformance against broader market weakness and media buy recommendations, but they contain no fundamental catalysts, quarterly updates, or scheduled corporate actions.",
+     "THE RISKS": "A breach below nearest support at ₹4538.0 invalidates the intermediate base. The engine relies solely on price and volume; it cannot anticipate regulatory adjustments on gold import duties, consumer discretionary spending shifts, or upcoming earnings releases.",
+     "THE SIGNAL": "The composite score of 87 captures strong trend alignment across moving averages and positive momentum indicators. It does not measure market-wide liquidity conditions, headline risk, or sector-level valuation multiples."
     },
     "news": [
+     {
+      "h": "Titan Company shares gain in weak market; Tata Group stock rallies over 9% in six months",
+      "src": "Upstox",
+      "time": "3d ago",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNbjkwR2gxMElEeGloaEdaVThlYTZNT1RIc0I2VzhNVERadzY0V2dCM0VyVTZUbzlYRVZONk9XS195Ym1rMTVBb3RkZzRDTkxoaVViLW1OS0NJc2JNMzZoOXdxTTN5aDJqN3pKLV9DOEdacUkzcUtqR0dWWU93YXBDdzBFdzFPNkVkbUpUdFNNZHNsUUlwXzZLZ0dKcDFEbFhyekJKY2NvNlNUR0NodHJZRlZjYXdFc29DV29KcHh1Y0EzQnhtOFUwdXRPTWxxS3BYVVN6cU1CdlhzV0MwUHc?oc=5",
+      "why": "Context only — Alladin's score is computed from price and volume, not from this headline. Read it before you act."
+     },
      {
       "h": "Six Stocks To Buy Today, Dec 24: Titan Company, Physicswallah, Siemens, And More",
       "src": "NDTV Profit",
@@ -280,28 +286,22 @@
      {
       "h": "Titan Company - Top Nifty stocks of 2026: Eternal, Adani Ports, 8 others defy weakness as Nifty dips almost 4%",
       "src": "The Economic Times",
-      "time": "6h ago",
+      "time": "8h ago",
       "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPM1ZpbE4xZ2ZiUUVkVTd0ak80TzNDbWxibmhaU3UzSUVjTFJaVF9WdWZnTHg0TWFub05fLWZPdnh2ZU53YVBaVEo3YkJ2eVZkbHJHOWdqMDdWdUplMkc1aVRDTFNJV2l4Qmh1NjlQRG1LNnRDOEthaGRoNjZDZWtueHF2ck9jb0RiRjZreEdwQnRyeURPU2RyYU53SjVpbHRudDFHVkRkd1RkQ0dfSjZqSkdPWmRIc3BBSTktVEk2enJnTnlvcWRIWXQ1OVFqOGZjQmJwVXN0UEhJMzRSYXE4MS0xZzhGcGhNRi1Fd1NOUU1SMk0tYmstR3MxS1IwUmdMSlgwSmpldw?oc=5",
-      "why": "Context only — Alladin's score is computed from price and volume, not from this headline. Read it before you act."
-     },
-     {
-      "h": "Three stock picks for December 23 as Mehul Kothari flags Titan, Infosys and Avanti Feeds",
-      "src": "rajasthan.economictimes.indiatimes.com",
-      "time": "2d ago",
-      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQWkhST1FGNjFNMjFDRjMyT2hDNjAxdFlkajkxRkJlVUxnREhVNjJxNjBlLUNKaWRKekEtakxBTEV5MjFmQmZZbC1DY3BJNGZ5SnN1cW01d1hxTC05VHg2QmFSNEdoN0JBcUY2VWMyX1R6a3l3NGFJcGNSRzJsc2MzajNiZDJ6V05TejdXRWZVNjdzU0tuRlNFT3JJWl9mdUFJN2FnY1F3bGtIdVl4LXJidmZfaG01em4xbXZiZDFZcTgtRnRFS29ncEliZ1YzVjFFb21uYjU4TkN1X0FsQWFtM0VaM3dVTDJDQ0JuTTE5Y1Z0dzBGRC14bjlR0gH_AUFVX3lxTE5WMjZjYWo2YUVDUThtQXdnVnM2TXVmQkd3QXJQeUV0NkY0ekhKZ3R0LW9UTXNoUEJIdktKTHRyX0lKVEIwOU5YZGlZSS1RRnNYNUZzRnc0Tjl2Zm1NNWhPMWt0Mm53NFVnd1JCVkg0UnJWUXN0amtxNGpSVlJIREM1aWQydEZobHBUS0tMbDhJd3NPRVFaNGZWNTF6bnJOMnpZQTk2WUhhT2JweGdudmpRZS1SQzBKOXJiTXl4QnpOQk5Ra0dFZE1adWNia0M3QXIwcVlTajlTY080TEVWM0hWUXp0dzlLT2NRWmVkM1ZMWE9UYmZLbmU4R0p0bFIzbw?oc=5",
       "why": "Context only — Alladin's score is computed from price and volume, not from this headline. Read it before you act."
      }
     ],
     "workcase": [
-     "Price is above both the 20- and 50-day averages, which are stacked bullishly.",
-     "The long-term 200-day trend is still up.",
-     "RSI at 63 — strength with room left before exhaustion.",
-     "MACD sits above its signal line — the momentum cross is positive."
+     "Stacked SMAs (20-day at ₹4729.24, 50-day at ₹4658.43, 200-day at ₹4552.45) provide layered trailing support.",
+     "RSI at 62.6 provides expansion potential toward resistance at ₹4929.9 and target 1 at ₹5108.18.",
+     "Positive MACD histogram of 4.51 signals intact upward momentum."
     ],
     "failcase": [
-     "No disqualifying signal, but no setup is certain."
+     "A drop of 1.42% today alongside below-average volume (0.91x) signals waning immediate buying interest.",
+     "Immediate overhead resistance at ₹4929.9 caps upside potential before target 1 at ₹5108.18 is reached.",
+     "A decline through the 50-day SMA at ₹4658.43 threatens trend continuation."
     ],
-    "invalidation": "A daily close below ₹4,528.92.",
+    "invalidation": "A sustained close below the fixed stop at ₹4528.92, which coincides with a breakdown through 60-day support at ₹4538.0 and the 200-day SMA at ₹4552.45.",
     "chart": [
      {
       "d": "2026-09-11",
@@ -583,7 +583,13 @@
       "d": "2026-12-24",
       "c": 4776.0
      }
-    ]
+    ],
+    "critique": "With overhead resistance at ₹4929.9 sitting well below the first target of ₹5108.18, price must overcome a key supply level before any targets can be reached, while 5-day volume at 0.91 does not confirm strong institutional accumulation.",
+    "news_read": {
+     "verdict": "CORROBORATES",
+     "detail": "Headlines highlight relative strength and positive broker sentiment, aligning with the bullish price structure, though they provide no concrete fundamental catalysts."
+    },
+    "analyst": "Google Gemini"
    },
    {
     "id": "lt",
@@ -1036,7 +1042,7 @@
      {
       "h": "Sun Pharmaceutical - Top Nifty stocks of 2026: Eternal, Adani Ports, 8 others defy weakness as Nifty dips almost 4%",
       "src": "The Economic Times",
-      "time": "6h ago",
+      "time": "8h ago",
       "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPeXpCNmRXdDF6N1BnVFBFbmtSQ1AxVm9lQzVWY3ZMN3AtYVM3cVBDcUpiaUJaN0ZNQy1wSVd5cTk1SFAyUGd0NDVRa2tqWG0xd21SR1VsVGxMWWZPaGptSG9kRGNuVnk2Qmc3TTVoMVJKOTFhcFhNRC1hRXRYel9qQ3BqOFQ4MVFuc1NpVENoZmpTV0dzR3R2Wml3YldiR0dibjBaU2JrS21yRkpQTTRCQWFKYko2MTM1Mnlya3h5TE9fT0VMWFZwRjRoQThtSzRSS1d1UFFUUUhQT1VqTGh5dUY5VmpqVjhaRU9vUDM5cG1xZ2VLcGhoeWVnYVQxZkRnWEtRdF9mT09pQTl2bHc?oc=5",
       "why": "Context only — Alladin's score is computed from price and volume, not from this headline. Read it before you act."
      },
@@ -1409,21 +1415,21 @@
      {
       "h": "Visa and Mastercard Stocks Just Hit Records in a Quarter When the S&P 500 Is Down",
       "src": "Yahoo Finance",
-      "time": "2h ago",
+      "time": "4h ago",
       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQaTNRbEdISS1fZlFQbGxUUklvQ1lHblYzN2p5OThEQmRZM0hCVWttdUZpZlg4UENqRGlfQXQ0WmRHWnZsOVkzbUVWS2psLXpiTzI4QTBINGliei10QnRwV2ZzM0xLUW5ZaE5lRUFacUNDeTBnUnBTT3hSZk1MRGtmejU0aWc4UWRoSkVGam1nYVZwN3pQMUZfcUV2Ul8?oc=5",
       "why": "Context only — Alladin's score is computed from price and volume, not from this headline. Read it before you act."
      },
      {
       "h": "Visa and Mastercard Stocks Just Hit Records in a Quarter When the S&P 500 Is Down",
       "src": "24/7 Wall St.",
-      "time": "2h ago",
+      "time": "4h ago",
       "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPUWQxR0Zuc0ZlYXVhSURMRlNieGhVTWRFNVQyOVMyanM1Z1RzY25halhZdmFHLWRtTW5icjgxZGxkRElEYWNITV9MaHZyYWtzdF9uenlVb0JDUHE1ZGtoa1Q2RS10SHR5UTRZb1Y5RWNJLXR2MmUwT1prZzdxUlM2eGoyNXJaTnQxNy0xSkxGTGtkbXFURzlVY1NaelhsR0xEdTVLZkdUcTl6Mk5pWTRrY3ROYlZmZDJqTGh3MDlkaFVwUQ?oc=5",
       "why": "Context only — Alladin's score is computed from price and volume, not from this headline. Read it before you act."
      },
      {
       "h": "Visa, Shopify Hit New Highs As Holiday Spending Picks Up",
       "src": "Investor's Business Daily",
-      "time": "18h ago",
+      "time": "20h ago",
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNdWVhY0VIVGcwbG0wVEdBS09pejk3MDM3Y1ZzRkZUZXlFbXZ3Sm1yb0didE5qa2pVNGxFM05iOW81V0prVHFuZktIdXlqQndKaHFFbVM2bkl1X09Ra1VrakZrVDBURGd3TzBIUXUzUkhMREFrTEFIV2ZrNERVQkZjV3NUeFlJSEVxcE5jeG1jeno5Z0dybDRJSXBzS013eWk2SHRBOEFoa1pCbVU?oc=5",
       "why": "Context only — Alladin's score is computed from price and volume, not from this headline. Read it before you act."
      }
@@ -1787,22 +1793,22 @@
      {
       "h": "This Magnificent Seven Stock Could Surprise Wall Street in 2027",
       "src": "24/7 Wall St.",
-      "time": "23h ago",
+      "time": "1d ago",
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPTWhHVUc5YUtLU3B4Yktmb1pZTFdlMDgtZUtNQkhQT2lNSFVTZllVc0UxMHYySVlkcFo0YVNDOFl1dnM1MWQ4cUhmWktjZElKNEUzaDJzZU96QlZWTmNDeTZSNk9uVm1CN04yaDJ2b3pYcTNrUjB0OHFHNEwtVFF3U1RiWXhiQkR1TmVjSDU4OVdfUFdCRDRLRDJ1T1FXWDZlcUVwWXh4OEtqbDg?oc=5",
-      "why": "Context only — Alladin's score is computed from price and volume, not from this headline. Read it before you act."
-     },
-     {
-      "h": "Opinion: OpenAI May “Have to Accept the Valuation of $700 Billion” Instead of $1.25 Trillion. Microsoft’s Stake Shrinks With It",
-      "src": "Yahoo Finance",
-      "time": "3h ago",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPeHk0NGhxeDRBZUF6a09mREFxRHkwSUt2ejUtakh2U0tYNVQtdC1ZYjV1SzRxbGd6eXVUS0pyUTBlRV9LQ25ST0l0dlgxWEVkVm5KWTNmbFpoZTFjTjdrSGd4bVVsTzBGakpqMC0xN0VrenVtX01YQjBDNjdEWXB2QnJMQ1I4RGlJR29pVDJNRldTSWhWUEZaa0NHRWtQT2JHN0E?oc=5",
       "why": "Context only — Alladin's score is computed from price and volume, not from this headline. Read it before you act."
      },
      {
       "h": "Azure Acceleration Strengthens Microsoft Corp.’s (MSFT) Performance",
       "src": "Yahoo Finance",
-      "time": "just now",
+      "time": "2h ago",
       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPd1dac29hcmppRk11QU5lVVk5dXVKVWluVnZUdXlEdVZzemdIV3F6eWt2eHJkUmx0WVNnaEJoM3RKdmh2U0ZnWkdwNkFkR202NkxxUjNTdjlrUTVNak9KOUNpMGZqT3VDMzhvRmVxNk9aTGRaNzU4ZUV4alExUkw4a3F3RjVlNUU2SWJXTE94OVduUkdSdnZjSklKcE5hVmxYSGRBSzJ0SnI0UkZLQTZN?oc=5",
+      "why": "Context only — Alladin's score is computed from price and volume, not from this headline. Read it before you act."
+     },
+     {
+      "h": "1 Unstoppable Stock to Buy Before It Joins Apple, Nvidia, Alphabet, and Microsoft in the $3 Trillion Club",
+      "src": "The Motley Fool",
+      "time": "2d ago",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQNkp2cEs3RVlvMkhQeTM3TzhWcW1leXh0OWRxUkJ0VTNVZ3B1QlZZV0F5SHdYMWpOWHh5aURSY0J5ZU1nUExCNHNENGJUNFpNQTVqbmt3d3hfcUFUcmFzaUVvVDVOQzJ2RVZ5X2toRnN2bXF1VnVabmN2Mm1ZQkZtTkdRa1JwTk5NSjVkZnhELXBkMnFvT0JWWGZhSU55M3NqZjhnbjg3eVktRDJFNGpBQTRzRTluMk9sZUhCLTRiTGlNUQ?oc=5",
       "why": "Context only — Alladin's score is computed from price and volume, not from this headline. Read it before you act."
      }
     ],
@@ -2172,7 +2178,7 @@
      {
       "h": "If You Invest $1,000 in Amazon Stock Right Now, Here's What It Could Be Worth in 2036.",
       "src": "Yahoo Finance",
-      "time": "20h ago",
+      "time": "22h ago",
       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOZEJRUHBwdXBtTlV5bDhMazFUYk8xRmJMbVlaOFNhbHZpMU5Rdy1wUC1KSWVNU3NuaXdCaGVBcDVsbHJPRDhDcXRHQWJNRGc5Y25JbGJPNGNCNlplUnNGa2VxSWZocktPcTVrNFEtbVF4aDRIaTJRMGpjb0t0R2o0VlZnMm83NTFHRUZfZDhsbEtsa1k1?oc=5",
       "why": "Context only — Alladin's score is computed from price and volume, not from this headline. Read it before you act."
      },
@@ -2547,16 +2553,18 @@
   }
  ],
  "analysis": {
-  "enabled": false,
-  "reason": "Every analysis attempt failed; showing computed analysis instead.",
-  "errors": [
-   "TITAN: RuntimeError: HTTP 400: { \"error\": { \"code\": 400, \"message\": \"Developer instruction is not enabled for this model\", \"status\": \"INVALID_ARGUMENT\" } }",
-   "LT: RuntimeError: HTTP 400: { \"error\": { \"code\": 400, \"message\": \"Developer instruction is not enabled for this model\", \"status\": \"INVALID_ARGUMENT\" } }",
-   "SUNPHARMA: RuntimeError: HTTP 400: { \"error\": { \"code\": 400, \"message\": \"Developer instruction is not enabled for this model\", \"status\": \"INVALID_ARGUMENT\" } }",
-   "V: RuntimeError: HTTP 400: { \"error\": { \"code\": 400, \"message\": \"Developer instruction is not enabled for this model\", \"status\": \"INVALID_ARGUMENT\" } }",
-   "MSFT: RuntimeError: HTTP 400: { \"error\": { \"code\": 400, \"message\": \"Developer instruction is not enabled for this model\", \"status\": \"INVALID_ARGUMENT\" } }",
-   "AMZN: RuntimeError: HTTP 400: { \"error\": { \"code\": 400, \"message\": \"Developer instruction is not enabled for this model\", \"status\": \"INVALID_ARGUMENT\" } }"
-  ]
+  "enabled": true,
+  "model": "Google Gemini",
+  "provider": "gemini",
+  "analysed": 1,
+  "failed": [
+   "LT: RuntimeError: The read operation timed out",
+   "SUNPHARMA: RuntimeError: HTTP 429: { \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do",
+   "V: RuntimeError: HTTP 429: { \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do",
+   "MSFT: RuntimeError: HTTP 429: { \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do",
+   "AMZN: RuntimeError: HTTP 429: { \"error\": { \"code\": 429, \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do"
+  ],
+  "scope": "Google Gemini wrote the thesis, the analysis sections, the bull and bear cases, the news read and the critique. It never chose a stock and never set a price — every level on this page is arithmetic from the rule engine."
  },
  "live": {
   "started": "2026-09-04",
