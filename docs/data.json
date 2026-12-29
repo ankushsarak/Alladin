@@ -1,19 +1,19 @@
 {
- "generated": "2026-12-29T14:46:08.888708+05:30",
- "generated_utc": "2026-12-29T09:23:00.685660+00:00",
+ "generated": "2026-12-29T21:34:54.896723+05:30",
+ "generated_utc": "2026-12-29T16:06:25.720454+00:00",
  "sources": {
   "prices": "Yahoo Finance chart API (public)",
   "news": "Google News RSS (public)",
   "engine": "Deterministic rule engine over computed indicators — selection and every price level",
-  "analysis": "Written by Google Gemini"
+  "analysis": "Computed from the indicators (no model available this build)"
  },
  "indices": [
   {
    "symbol": "^NSEI",
    "label": "NIFTY 50",
    "market": "INDIA",
-   "price": 25168.0,
-   "chg": -0.88,
+   "price": 25274.85,
+   "chg": -0.46,
    "spark": [
     23053.1,
     23440.8,
@@ -54,15 +54,15 @@
     25526.0,
     25280.4,
     25390.65,
-    25168.0
+    25274.85
    ]
   },
   {
    "symbol": "^NSEBANK",
    "label": "BANK NIFTY",
    "market": "INDIA",
-   "price": 62650.45,
-   "chg": -1.17,
+   "price": 62849.75,
+   "chg": -0.85,
    "spark": [
     54686.95,
     55002.2,
@@ -103,17 +103,16 @@
     62990.5,
     62977.1,
     63391.75,
-    62650.45
+    62849.75
    ]
   },
   {
    "symbol": "^GSPC",
    "label": "S&P 500",
    "market": "USA",
-   "price": 7418.97,
-   "chg": -0.16,
+   "price": 7396.14,
+   "chg": -0.31,
    "spark": [
-    7580.07,
     7541.4,
     7568.92,
     7688.62,
@@ -152,17 +151,17 @@
     7318.07,
     7378.44,
     7430.93,
-    7418.97
+    7418.97,
+    7396.14
    ]
   },
   {
    "symbol": "^IXIC",
    "label": "NASDAQ",
    "market": "USA",
-   "price": 25090.63,
-   "chg": -0.38,
+   "price": 25031.16,
+   "chg": -0.24,
    "spark": [
-    25437.0,
     25164.31,
     25372.01,
     25736.51,
@@ -201,7 +200,8 @@
     24745.98,
     25028.96,
     25187.15,
-    25090.63
+    25090.63,
+    25031.16
    ]
   }
  ],
@@ -218,55 +218,56 @@
     "cur": "₹",
     "action": "BUY",
     "mode": "BUY NOW",
-    "conviction": "MEDIUM",
-    "score": 66,
-    "price": 4750.0,
-    "chg": -0.88,
+    "conviction": "HIGH",
+    "score": 75,
+    "price": 4772.0,
+    "chg": -0.41,
     "entry": [
-     4735.75,
-     4773.75
+     4757.68,
+     4795.86
     ],
     "window": "First 60–90 minutes of the session",
     "stop": 4528.92,
     "targets": [
-     5048.32,
-     5251.57,
-     5522.56
+     5098.97,
+     5322.03,
+     5619.45
     ],
     "rr": "1 : 2.2",
-    "risk_pct": 4.75,
+    "risk_pct": 5.19,
     "size": 5.0,
     "scores": {
      "Technical": 5,
      "Momentum": 3,
      "Volume": 2,
-     "Location": 5
+     "Location": 4
     },
     "indicators": {
-     "rsi": 43.5,
-     "sma20": 4736.82,
-     "sma50": 4670.64,
-     "sma200": 4557.77,
-     "macd_hist": 1.086,
+     "rsi": 45.1,
+     "sma20": 4737.92,
+     "sma50": 4671.08,
+     "sma200": 4557.88,
+     "macd_hist": 2.49,
      "atr": 101.18,
-     "vol_ratio": 0.69,
+     "vol_ratio": 0.72,
      "resistance": 4929.9,
      "support": 4538.0,
      "hi52": 5186.7,
      "lo52": 2925.0
     },
     "thesis": [
-     "Price at ₹4750.0 sits above the stacked moving average sequence of ₹4736.82 (20-day), ₹4670.64 (50-day), and ₹4557.77 (200-day).",
-     "MACD histogram prints positive at 1.086, indicating short-term momentum alignment with the broader trend.",
-     "RSI stands at 43.5 alongside 5-day volume at 0.69× the 20-day average, showing participation is absent on the current pullback."
+     "Price is above both the 20- and 50-day averages, which are stacked bullishly.",
+     "MACD sits above its signal line — the momentum cross is positive.",
+     "Price sits +0.7% from its 20-day average — a reasonable entry zone.",
+     "The long-term 200-day trend is still up."
     ],
     "sections": {
-     "THE CHART": "The moving average alignment reflects a structurally intact trend, with price resting just above the 20-day SMA of ₹4736.82 and the 50-day SMA of ₹4670.64. The MACD histogram at 1.086 confirms positive momentum separation. However, RSI at 43.5 sits in neutral-to-weak territory, and trading volume at 0.69× normal confirms that buyers have not stepped in with aggression. Nearest resistance is ₹4929.9 and nearest support is ₹4538.0.",
+     "THE CHART": "Last price 4,772.00. The 20-day average sits at 4,737.92 and the 50-day at 4,671.08, putting price +0.7% from its short-term mean. RSI(14) reads 45 and the MACD histogram is +2.49. Nearest resistance from the last 60 sessions is 4,929.90; the 20-session swing low is 4,538.00. Average true range is 101.18 (2.1% of price), which is what sets the stop distance below.",
      "THE BUSINESS": "Titan Company sits in the consumer sector. Alladin's engine scores price behaviour, not company filings — fundamentals are not modelled here, so treat this as a technical read and pair it with your own view of the business.",
-     "THE MACRO": "The stock trades inside its 52-week band of ₹2925.0 to ₹5186.7, sitting closer to the upper quartile. Long-term trend structure remains upward relative to the 200-day average at ₹4557.77.",
-     "THE CATALYST": "The recent headlines contain generic broker picks and dated commentary on gold movements from 20 days ago. No immediate material company-specific catalyst or fresh filing is visible in the provided news.",
-     "THE RISKS": "Weak volume leaves the stock vulnerable to a breakdown below the 20-day moving average. The price-only engine does not track gold price volatility, import duties, wedding season demand trends, or quarterly updates.",
-     "THE SIGNAL": "The composite score of 66 captures the alignment of price above rising moving averages and a positive MACD histogram. It is limited by low volume and sub-50 RSI, reflecting a trend-following setup lacking momentum confirmation."
+     "THE MACRO": "Over the last 20 sessions the stock has moved +1.2% against its own trend, and +0.6% over the last five. Its 52-week range is 2,925.00 to 5,186.70, so price is currently 82% of the way up that range.",
+     "THE CATALYST": "Alladin does not model scheduled events. Check the headlines below and the company's own calendar before entering — an earnings date inside the holding window changes the risk materially.",
+     "THE RISKS": "The setup fails on a close below 4,528.92, which is 5.2% under the entry midpoint. That level is placed beneath the recent swing low and roughly 1.6 ATR away, so normal volatility should not trigger it — but a gap through it will fill worse than the stop price.",
+     "THE SIGNAL": "Composite score reflects trend, momentum, volume and entry location computed from real OHLCV. The plan below is arithmetic on those levels: stop from swing low and ATR, targets at 1.3, 2.2 and 3.4 times the risk distance."
     },
     "news": [
      {
@@ -279,27 +280,28 @@
      {
       "h": "Titan Company shares gain in weak market; Tata Group stock rallies over 9% in six months",
       "src": "Upstox",
-      "time": "6d ago",
+      "time": "7d ago",
       "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNbjkwR2gxMElEeGloaEdaVThlYTZNT1RIc0I2VzhNVERadzY0V2dCM0VyVTZUbzlYRVZONk9XS195Ym1rMTVBb3RkZzRDTkxoaVViLW1OS0NJc2JNMzZoOXdxTTN5aDJqN3pKLV9DOEdacUkzcUtqR0dWWU93YXBDdzBFdzFPNkVkbUpUdFNNZHNsUUlwXzZLZ0dKcDFEbFhyekJKY2NvNlNUR0NodHJZRlZjYXdFc29DV29KcHh1Y0EzQnhtOFUwdXRPTWxxS3BYVVN6cU1CdlhzV0MwUHc?oc=5",
       "why": "Context only — Alladin's score is computed from price and volume, not from this headline. Read it before you act."
      },
      {
-      "h": "Titan shares slip as gold price eases ahead of Fed rate decision",
-      "src": "BusinessLine",
-      "time": "20d ago",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNR2YwYzJTWC13RXVwWXVVUHFtdHU4RnNzZDRyTWtHTTBMbU53U3drZnBMTTJsWWNOMTBOQmJHenRkMk5NZzVQSmVKZjZKUWQxN0pCdVpzRUxkd29rYjlER1F4dHo4RDE0NmFzNXJaWDItSGdEbTV1c1RZb19oRjlyeEV0TVpkMjkwQ2gyUDZQTWpfRHd1YWFuVTBzNUc0SWlaQk9QaTRVY0ZuRzJybGpFbzhZb3JOeG9nRUNJMG9aSWY3UnBEbV9wYk82bG9xeDk1djhORy1lUDRqOUXSAeIBQVVfeXFMUDNwenhSUFliZWtqM0RYcTE4Ti1ORFdlU0dFbzlTQzhuQkFWZEhnY3F2STZ3RDZEanFCNkVLQVJQdk1OdWVlRnZSQnZ0SnFhY0VvMU5raHBVM2VEY204ZmhfRWdaZEJadllLbWNHa0hVNERnN005a0I1UktOUVk1Y0ZWRnJmS3cxU3Bocmp3U2ExdTlZQ0NiZmhZU0dHNER6R0tjV1BtYVRDWUlaRmh5TlVCR05oTG1sYWstUk1zSDhZNTZLWC00bTZYbV9VNDBFdDB6SFhBSXRncEQ5TVVmaElrUQ?oc=5",
+      "h": "Three stock picks for December 23 as Mehul Kothari flags Titan, Infosys and Avanti Feeds",
+      "src": "rajasthan.economictimes.indiatimes.com",
+      "time": "6d ago",
+      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQWkhST1FGNjFNMjFDRjMyT2hDNjAxdFlkajkxRkJlVUxnREhVNjJxNjBlLUNKaWRKekEtakxBTEV5MjFmQmZZbC1DY3BJNGZ5SnN1cW01d1hxTC05VHg2QmFSNEdoN0JBcUY2VWMyX1R6a3l3NGFJcGNSRzJsc2MzajNiZDJ6V05TejdXRWZVNjdzU0tuRlNFT3JJWl9mdUFJN2FnY1F3bGtIdVl4LXJidmZfaG01em4xbXZiZDFZcTgtRnRFS29ncEliZ1YzVjFFb21uYjU4TkN1X0FsQWFtM0VaM3dVTDJDQ0JuTTE5Y1Z0dzBGRC14bjlR0gH_AUFVX3lxTE5WMjZjYWo2YUVDUThtQXdnVnM2TXVmQkd3QXJQeUV0NkY0ekhKZ3R0LW9UTXNoUEJIdktKTHRyX0lKVEIwOU5YZGlZSS1RRnNYNUZzRnc0Tjl2Zm1NNWhPMWt0Mm53NFVnd1JCVkg0UnJWUXN0amtxNGpSVlJIREM1aWQydEZobHBUS0tMbDhJd3NPRVFaNGZWNTF6bnJOMnpZQTk2WUhhT2JweGdudmpRZS1SQzBKOXJiTXl4QnpOQk5Ra0dFZE1adWNia0M3QXIwcVlTajlTY080TEVWM0hWUXp0dzlLT2NRWmVkM1ZMWE9UYmZLbmU4R0p0bFIzbw?oc=5",
       "why": "Context only — Alladin's score is computed from price and volume, not from this headline. Read it before you act."
      }
     ],
     "workcase": [
-     "Price holds the 20-day moving average at ₹4736.82 and tests nearest resistance at ₹4929.9.",
-     "Positive MACD histogram at 1.086 expands as volume normalizes from 0.69×."
+     "Price is above both the 20- and 50-day averages, which are stacked bullishly.",
+     "The long-term 200-day trend is still up.",
+     "RSI at 45 — momentum is recovering from neutral.",
+     "MACD sits above its signal line — the momentum cross is positive."
     ],
     "failcase": [
-     "RSI at 43.5 weakens further, dragging price below the 50-day SMA at ₹4670.64.",
-     "Sustained low volume fails to absorb selling, leading to a test of the 60-day support at ₹4538.0."
+     "Volume is only 0.72× average — conviction behind the move is thin."
     ],
-    "invalidation": "A sustained breach below the fixed stop at ₹4528.92 invalidates the setup and breaks below nearest support at ₹4538.0.",
+    "invalidation": "A daily close below ₹4,528.92.",
     "chart": [
      {
       "d": "2026-09-16",
@@ -579,15 +581,388 @@
      },
      {
       "d": "2026-12-29",
-      "c": 4750.0
+      "c": 4772.0
+     }
+    ]
+   },
+   {
+    "id": "lt",
+    "symbol": "LT.NS",
+    "ticker": "LT",
+    "name": "Larsen & Toubro",
+    "market": "INDIA",
+    "sector": "Industrials",
+    "art": "finance",
+    "cur": "₹",
+    "action": "BUY",
+    "mode": "BUY NOW",
+    "conviction": "MEDIUM",
+    "score": 60,
+    "price": 4187.0,
+    "chg": -0.78,
+    "entry": [
+     4174.44,
+     4207.93
+    ],
+    "window": "First 60–90 minutes of the session",
+    "stop": 4071.84,
+    "targets": [
+     4346.33,
+     4453.74,
+     4596.96
+    ],
+    "rr": "1 : 2.2",
+    "risk_pct": 2.85,
+    "size": 5.0,
+    "scores": {
+     "Technical": 3,
+     "Momentum": 2,
+     "Volume": 2,
+     "Location": 5
+    },
+    "indicators": {
+     "rsi": 53.0,
+     "sma20": 4200.49,
+     "sma50": 4059.57,
+     "sma200": 3953.39,
+     "macd_hist": -11.789,
+     "atr": 73.54,
+     "vol_ratio": 0.74,
+     "resistance": 4363.7,
+     "support": 4080.0,
+     "hi52": 4440.0,
+     "lo52": 2965.3
+    },
+    "thesis": [
+     "Price holds above the 50-day average, though the short-term average has not confirmed.",
+     "RSI at 53 — strength with room left before exhaustion.",
+     "Price sits -0.3% from its 20-day average — a reasonable entry zone.",
+     "The long-term 200-day trend is still up."
+    ],
+    "sections": {
+     "THE CHART": "Last price 4,187.00. The 20-day average sits at 4,200.49 and the 50-day at 4,059.57, putting price -0.3% from its short-term mean. RSI(14) reads 53 and the MACD histogram is -11.79. Nearest resistance from the last 60 sessions is 4,363.70; the 20-session swing low is 4,080.00. Average true range is 73.54 (1.8% of price), which is what sets the stop distance below.",
+     "THE BUSINESS": "Larsen & Toubro sits in the industrials sector. Alladin's engine scores price behaviour, not company filings — fundamentals are not modelled here, so treat this as a technical read and pair it with your own view of the business.",
+     "THE MACRO": "Over the last 20 sessions the stock has moved -0.3% against its own trend, and -2.4% over the last five. Its 52-week range is 2,965.30 to 4,440.00, so price is currently 83% of the way up that range.",
+     "THE CATALYST": "Alladin does not model scheduled events. Check the headlines below and the company's own calendar before entering — an earnings date inside the holding window changes the risk materially.",
+     "THE RISKS": "The setup fails on a close below 4,071.84, which is 2.9% under the entry midpoint. That level is placed beneath the recent swing low and roughly 1.6 ATR away, so normal volatility should not trigger it — but a gap through it will fill worse than the stop price.",
+     "THE SIGNAL": "Composite score reflects trend, momentum, volume and entry location computed from real OHLCV. The plan below is arithmetic on those levels: stop from swing low and ATR, targets at 1.3, 2.2 and 3.4 times the risk distance."
+    },
+    "news": [
+     {
+      "h": "Larsen & Toubro slips Tuesday, underperforms market",
+      "src": "MarketWatch",
+      "time": "5h ago",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPZHc1YTFDdGtVMTBWaFNib1dTQ0dJV1MxRmI1cUFXSnBrQXNmRVg5NFVHN1pGVFBoWEdEUmpHMkpjUVdJY2pLbTlGVllEVE9NTVIwdXVOamllOHF2aVF4LVc0a0pPUEZZeEZ2dUFEaWhFSDZZZmoxZEVCa1FwaHUzQThhQkgtdXZRbGNfMDgyaUVJeDl4c0xkSkRzWGFCTF94UE5pc3djVQ?oc=5",
+      "why": "Context only — Alladin's score is computed from price and volume, not from this headline. Read it before you act."
+     },
+     {
+      "h": "Larsen & Toubro gains 2%; stock nears record high after 20% rally in 2 mths",
+      "src": "Business Standard",
+      "time": "13d ago",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNMFViTENPcmp3cWVyelpKZ0w5MUl2LTM5WTFCUWtGWVlvTlQyZlNjbDRlU2VHaFM0c1NRaDgySTY2X25kQ2ZiNlJ4S3dBNlYwQ2g3ckRpaGx1aGIzcWFFSkRzVjNxS3lIOVpNMFBjWGY3UGE0VE96RUQ0c2hfZWV3WnotblNtUFVZSk1FZVN6dVhyN0JyVXIzNFQ3V09qSGotRVpHYWs4MjN1Zl9iYnN6aEhzWnlqaHd0SWVuM1JFcjZVLTMydHBndzdjMTZ6OHZmX3RKeGpn0gHbAUFVX3lxTE5fNlNkYWx1UkxHdFFOUEh2Zzd3UE1uMHhuMHdfT0JJZzVGUU5HVVhyWjZDQXExMFJHbkpmNDdrY0ZZdzBLZHhSUzd4bURMalRrMjREd3dCX21ic2xrbmR6cm45RmgxN1FneFh6UU1HVmpQcFU3d1V2WXN1TFc3QkR2VjZKTjk0cjBOSjdsVndIN3JaYjNhX0hKbUtPUXVsSm5hUnZkekRkc1RDaDl0dWFFQ2w3ZXlrSjN3U3IyYTRsRGx5bXptZWQzeGpEZE5FRXUxOWdvQXNHVTEtWQ?oc=5",
+      "why": "Context only — Alladin's score is computed from price and volume, not from this headline. Read it before you act."
+     },
+     {
+      "h": "Buy, Sell Or Hold: Reliance Industries, Cupid, L&T, Hitachi Energy And Dixon Tech — Ask Profit",
+      "src": "NDTV Profit",
+      "time": "1h ago",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQdENDSmJrV3dQLUZQN3NPODNxaktSZUxoMHZXaTFKakUxeUdlSW0zYW5hYzcxT1BrRWhGOFFkdUFhTFJUNW9TczB0eXViWjBsZS1vZGM0SDlQbnJFSGVkaWV1MGp6eXpoaFEzTVJxY2xQeTFlZUJNVk9hTG15MHNBX3B3TE4xbkJhdFcyUTU3bVZLMlR6UDN4emI4bnJjQjBSNjlTenprZXNoWlhwd3pkbnFIX3BkTXRhOHpNRExhUENneDMyNVhLT05HONIB0wFBVV95cUxONHlSUGFiY3JQYWV2NS1zeXRPX1g2akZ0b05fRVJPcXV5a2xyR1c1Z2lIQzRzekNaTzdadlBvMFVFbUMzQWNMUFFjRV9weURLa2JIMWIzanZRRFo5VU9vTEg0eE5sWVl2bm4wWUJ1b2M5V01rbFpfZHR2QUdZZy1GbldCdEVoczZ5MC1wWEFjUl9rUGQtc2FuQ2plZHMtV1lyNU5ZbVpLMW5JS0JrSTc4bkZwWldtdUV4OHlZQXRYbm9mZmY2c3JWSXNTTWJqRi04RC1r?oc=5",
+      "why": "Context only — Alladin's score is computed from price and volume, not from this headline. Read it before you act."
      }
     ],
-    "critique": "Buying a momentum breakout setup when volume is down at 0.69× and RSI is below 44 requires accepting that institutional participation is currently absent.",
-    "news_read": {
-     "verdict": "IRRELEVANT",
-     "detail": "The available headlines are routine broker roundups and backward-looking market commentary that offer no forward operational insight."
-    },
-    "analyst": "Google Gemini"
+    "workcase": [
+     "Price holds above the 50-day average, though the short-term average has not confirmed.",
+     "The long-term 200-day trend is still up.",
+     "RSI at 53 — strength with room left before exhaustion.",
+     "Price sits -0.3% from its 20-day average — a reasonable entry zone."
+    ],
+    "failcase": [
+     "MACD remains below its signal line.",
+     "Volume is only 0.74× average — conviction behind the move is thin."
+    ],
+    "invalidation": "A daily close below ₹4,071.84.",
+    "chart": [
+     {
+      "d": "2026-09-16",
+      "c": 3807.7
+     },
+     {
+      "d": "2026-09-17",
+      "c": 3836.2
+     },
+     {
+      "d": "2026-09-18",
+      "c": 3885.0
+     },
+     {
+      "d": "2026-09-21",
+      "c": 3904.8
+     },
+     {
+      "d": "2026-09-22",
+      "c": 3866.4
+     },
+     {
+      "d": "2026-09-23",
+      "c": 3929.9
+     },
+     {
+      "d": "2026-09-24",
+      "c": 3858.4
+     },
+     {
+      "d": "2026-09-25",
+      "c": 3876.2
+     },
+     {
+      "d": "2026-09-28",
+      "c": 3766.4
+     },
+     {
+      "d": "2026-09-29",
+      "c": 3749.1
+     },
+     {
+      "d": "2026-09-30",
+      "c": 3760.0
+     },
+     {
+      "d": "2026-10-01",
+      "c": 3693.4
+     },
+     {
+      "d": "2026-10-05",
+      "c": 3750.0
+     },
+     {
+      "d": "2026-10-06",
+      "c": 3770.0
+     },
+     {
+      "d": "2026-10-07",
+      "c": 3701.5
+     },
+     {
+      "d": "2026-10-08",
+      "c": 3625.1
+     },
+     {
+      "d": "2026-10-09",
+      "c": 3703.3
+     },
+     {
+      "d": "2026-10-12",
+      "c": 3627.5
+     },
+     {
+      "d": "2026-10-13",
+      "c": 3675.0
+     },
+     {
+      "d": "2026-10-14",
+      "c": 3642.0
+     },
+     {
+      "d": "2026-10-15",
+      "c": 3632.0
+     },
+     {
+      "d": "2026-10-16",
+      "c": 3627.1
+     },
+     {
+      "d": "2026-10-19",
+      "c": 3661.9
+     },
+     {
+      "d": "2026-10-21",
+      "c": 3636.0
+     },
+     {
+      "d": "2026-10-22",
+      "c": 3638.3
+     },
+     {
+      "d": "2026-10-23",
+      "c": 3647.0
+     },
+     {
+      "d": "2026-10-26",
+      "c": 3680.0
+     },
+     {
+      "d": "2026-10-27",
+      "c": 3665.1
+     },
+     {
+      "d": "2026-10-28",
+      "c": 3801.3
+     },
+     {
+      "d": "2026-10-29",
+      "c": 3837.1
+     },
+     {
+      "d": "2026-10-30",
+      "c": 3871.7
+     },
+     {
+      "d": "2026-11-02",
+      "c": 3939.9
+     },
+     {
+      "d": "2026-11-03",
+      "c": 3948.2
+     },
+     {
+      "d": "2026-11-04",
+      "c": 3944.4
+     },
+     {
+      "d": "2026-11-05",
+      "c": 4050.0
+     },
+     {
+      "d": "2026-11-06",
+      "c": 4117.7
+     },
+     {
+      "d": "2026-11-09",
+      "c": 4185.0
+     },
+     {
+      "d": "2026-11-11",
+      "c": 4212.0
+     },
+     {
+      "d": "2026-11-12",
+      "c": 4159.2
+     },
+     {
+      "d": "2026-11-13",
+      "c": 4143.8
+     },
+     {
+      "d": "2026-11-16",
+      "c": 4140.0
+     },
+     {
+      "d": "2026-11-17",
+      "c": 4155.5
+     },
+     {
+      "d": "2026-11-18",
+      "c": 4159.0
+     },
+     {
+      "d": "2026-11-19",
+      "c": 4211.0
+     },
+     {
+      "d": "2026-11-20",
+      "c": 4209.1
+     },
+     {
+      "d": "2026-11-23",
+      "c": 4099.9
+     },
+     {
+      "d": "2026-11-25",
+      "c": 4156.0
+     },
+     {
+      "d": "2026-11-26",
+      "c": 4132.1
+     },
+     {
+      "d": "2026-11-27",
+      "c": 4108.5
+     },
+     {
+      "d": "2026-11-30",
+      "c": 4200.0
+     },
+     {
+      "d": "2026-12-01",
+      "c": 4132.4
+     },
+     {
+      "d": "2026-12-02",
+      "c": 4110.0
+     },
+     {
+      "d": "2026-12-03",
+      "c": 4130.0
+     },
+     {
+      "d": "2026-12-04",
+      "c": 4110.7
+     },
+     {
+      "d": "2026-12-07",
+      "c": 4150.0
+     },
+     {
+      "d": "2026-12-08",
+      "c": 4160.0
+     },
+     {
+      "d": "2026-12-09",
+      "c": 4137.5
+     },
+     {
+      "d": "2026-12-10",
+      "c": 4113.0
+     },
+     {
+      "d": "2026-12-11",
+      "c": 4163.5
+     },
+     {
+      "d": "2026-12-14",
+      "c": 4175.5
+     },
+     {
+      "d": "2026-12-15",
+      "c": 4261.0
+     },
+     {
+      "d": "2026-12-16",
+      "c": 4290.0
+     },
+     {
+      "d": "2026-12-17",
+      "c": 4290.0
+     },
+     {
+      "d": "2026-12-18",
+      "c": 4324.8
+     },
+     {
+      "d": "2026-12-21",
+      "c": 4290.0
+     },
+     {
+      "d": "2026-12-22",
+      "c": 4259.0
+     },
+     {
+      "d": "2026-12-23",
+      "c": 4285.4
+     },
+     {
+      "d": "2026-12-24",
+      "c": 4220.0
+     },
+     {
+      "d": "2026-12-28",
+      "c": 4220.0
+     },
+     {
+      "d": "2026-12-29",
+      "c": 4187.0
+     }
+    ]
    },
    {
     "id": "kotakbank",
@@ -602,60 +977,60 @@
     "mode": "BUY NOW",
     "conviction": "MEDIUM",
     "score": 58,
-    "price": 513.55,
-    "chg": -0.62,
+    "price": 516.0,
+    "chg": -0.14,
     "entry": [
-     512.01,
-     516.12
+     514.45,
+     518.58
     ],
     "window": "First 60–90 minutes of the session",
-    "stop": 498.01,
+    "stop": 500.46,
     "targets": [
-     534.94,
-     549.39,
-     568.66
+     537.39,
+     551.84,
+     571.11
     ],
     "rr": "1 : 2.2",
-    "risk_pct": 3.12,
+    "risk_pct": 3.11,
     "size": 5.0,
     "scores": {
      "Technical": 3,
      "Momentum": 2,
      "Volume": 3,
-     "Location": 4
+     "Location": 5
     },
     "indicators": {
-     "rsi": 45.2,
-     "sma20": 517.96,
-     "sma50": 491.2,
-     "sma200": 417.02,
-     "macd_hist": -2.867,
+     "rsi": 47.3,
+     "sma20": 518.09,
+     "sma50": 491.25,
+     "sma200": 417.04,
+     "macd_hist": -2.711,
      "atr": 10.04,
-     "vol_ratio": 0.82,
+     "vol_ratio": 0.85,
      "resistance": 537.05,
      "support": 504.5,
      "hi52": 537.05,
      "lo52": 344.75
     },
     "thesis": [
-     "Price at 513.55 sits inside the designated entry zone of 512.01 to 516.12, maintaining an intermediate posture above the 50-day average of 491.20.",
-     "The broader uptrend remains intact with price positioned well above the 200-day moving average of 417.02.",
-     "Momentum is subdued, evidenced by an RSI of 45.20 and a negative MACD histogram of -2.867.",
-     "The proposed trade risks 3.12% to the fixed stop at 498.01 against a target of 549.39 at a 1:2.2 reward-to-risk ratio."
+     "Price holds above the 50-day average, though the short-term average has not confirmed.",
+     "RSI at 47 — momentum is recovering from neutral.",
+     "Price sits -0.4% from its 20-day average — a reasonable entry zone.",
+     "The long-term 200-day trend is still up."
     ],
     "sections": {
-     "THE CHART": "The stock trades below its declining 20-day average of 517.96 but holds comfortably above its 50-day average of 491.20 and 200-day average of 417.02. Negative momentum persists with the MACD histogram printing -2.867 and the RSI sitting below the midpoint at 45.20. Five-day volume is muted at 0.82 times the 20-day baseline. Overhead resistance sits at the 60-day and 52-week peak of 537.05, while immediate support is marked at 504.50.",
+     "THE CHART": "Last price 516.00. The 20-day average sits at 518.09 and the 50-day at 491.25, putting price -0.4% from its short-term mean. RSI(14) reads 47 and the MACD histogram is -2.71. Nearest resistance from the last 60 sessions is 537.05; the 20-session swing low is 504.50. Average true range is 10.04 (1.9% of price), which is what sets the stop distance below.",
      "THE BUSINESS": "Kotak Mahindra Bank sits in the financials sector. Alladin's engine scores price behaviour, not company filings — fundamentals are not modelled here, so treat this as a technical read and pair it with your own view of the business.",
-     "THE MACRO": "The asset trades near the upper quadrant of its 52-week range of 344.75 to 537.05, consolidating 4.38% below its annual high. The primary structural trend is upward relative to the 200-day average.",
-     "THE CATALYST": "Recent headlines note sector-wide pressure from reported cyberattacks on banking infrastructure and older regulatory approvals, but offer no company-specific earnings or operational catalyst capable of driving immediate price discovery.",
-     "THE RISKS": "A breach of the 504.50 support level threatens trend continuation down to the 498.01 stop. The quantitative engine is blind to systemic cybersecurity developments, regulatory directives, and quarterly results.",
-     "THE SIGNAL": "A composite score of 58 reflects a moderate score anchored entirely on long-term trend alignment above the 50-day and 200-day averages, offset by softening short-term momentum and below-average volume."
+     "THE MACRO": "Over the last 20 sessions the stock has moved +0.9% against its own trend, and -1.1% over the last five. Its 52-week range is 344.75 to 537.05, so price is currently 89% of the way up that range.",
+     "THE CATALYST": "Alladin does not model scheduled events. Check the headlines below and the company's own calendar before entering — an earnings date inside the holding window changes the risk materially.",
+     "THE RISKS": "The setup fails on a close below 500.46, which is 3.1% under the entry midpoint. That level is placed beneath the recent swing low and roughly 1.6 ATR away, so normal volatility should not trigger it — but a gap through it will fill worse than the stop price.",
+     "THE SIGNAL": "Composite score reflects trend, momentum, volume and entry location computed from real OHLCV. The plan below is arithmetic on those levels: stop from swing low and ATR, targets at 1.3, 2.2 and 3.4 times the risk distance."
     },
     "news": [
      {
       "h": "Trade Spotlight: How should you trade Kotak Mahindra Bank, Allied Blenders, Bajaj Healthcare, PNB Housing...",
       "src": "Moneycontrol.com",
-      "time": "6h ago",
+      "time": "12h ago",
       "url": "https://news.google.com/rss/articles/CBMiswJBVV95cUxOc0h3TElTamxwS1VUTUtxMEtqbTM2SDBYeER0N3lFT0lDZ2pBajd3aDg0a2FKUmpYUjVkT3hOMXB4UXp1Vkk3Ty1fYnRrV2VncmpQWXFPblhRM3lCWUh0b0tVV0JwRGF6ZS1Ib0Y5ejRBVzljbXJFMVVqdy1BSTBHOXZaa3N5MXFTMFltUmxVLXM1OGpZU2t5QXIxSlNfdWdiU2t0UkhZZFVLZDhxSTBIaE5jWTRZV0xDVXRtSHpfSTFvUEJyc2dGZDdzNm54eUFDbWZzaDFOTmRGRXIzeG1OaGFwQVdBWkJqeTVVZ3pzbGRYeTZqR0FtQUlMVm5TTW1Yd3RvOE1VcERfdXh0S1VVWGNPVE5ESmExNXNuRDhqVFFXSlRCYlpUOE9tWXlFMjZVQmRF0gG4AkFVX3lxTE95VjVLdWJ6aE1LemN5bDJyNzdjdnE3VDZjeXQ5MHB5dWhvMGZrUHdOdU44NVhibzd3YWdOdy1PMTNUaDJJRXVzSjBTWjJzaXkydXpucC1yZTdqeTVuVFMyYWZ2YTcybFEyTmY0a0NYY01UdVN1WHBib3V0bmI3TlpaX3dtbFlWV00wY3dTWmpmcUpZalFmZW5UWndiYm1Zd1g5dElMMjgxQU9NTTE4ZVA1UEphVWVYZnBhbW4wa2N1NVhtVUtoY3U4ZkUzTlV4UjYzaDJoWmtKMXVhMFZNNEEzei1tamlPODZlSTVfR2tERU1jcXdoa0dlSUhiU3Jud0Y0YTlwbGJtY3B2TTZtbk1Wc3Q5SHVrN1NhWHptMzJtQTFyRERtS1ZIbkFGcElDM2x3QTRVUDkwdA?oc=5",
       "why": "Context only — Alladin's score is computed from price and volume, not from this headline. Read it before you act."
      },
@@ -667,22 +1042,23 @@
       "why": "Context only — Alladin's score is computed from price and volume, not from this headline. Read it before you act."
      },
      {
-      "h": "Cyberattacks spook D-Street! These 7 bank stocks tumble up to 16% in just 2 weeks",
-      "src": "The Economic Times",
-      "time": "3h ago",
-      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPenB6UE9IYi1IcGRQWnJkMFdZcGZacjR6ZENpZ1Utc1daMWVMTnViQWtZTTU1UE90UG5qSmNnbExGbDltQ0o0cXhLYjlhVW5ieHBQVjdHWV94YmtCS0syVXJFTFVIak9Rd292dzI5YVlaZ0xPWDNTaFF4R1dSMVZYOHFHbFk4S3BMTzVVYXgybUdXZW1hcmNMek1TUDlZbWJsZU8ta3p2UjNObUVob19RaEd1OTZQenp6d3NpX3ZhSVNzeFU5UGlPZ2N1YlhtNGtkeDdIVWpGYnc0cHMyNXBWb2p4YW5zTFJJ0gHuAUFVX3lxTFBqdHY4WHN6TTNWRTBScXY3cE9paFkyalB4cUlDa0dyWlZ4cjBNWjV0SUFkRGpHZDRMRGhxX3picXM4RU9TWFRyUW5KenM2Mk5idnZzTDIyTzRKbUY4Q3hyaWFBRjNER0IxeGdzQl96c2lTQ3NGVGJOSF81VHRxWjNuaXhERndoUG5MQWdIVnloR3VtTlR6dlFPbTAxbVo5cURkRzVHeHhXRHdwZHpNTVR5THpfQkg2aUttVHgtYlU3Uk0zT0VqOWhhUURGTHhTWGNyYmZLSXZnUndnRldIM285WTFESDJUSE53czhwbEE?oc=5",
+      "h": "Kotak Mahindra Bank climbs Tuesday, outperforms competitors",
+      "src": "MarketWatch",
+      "time": "5h ago",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNNHFEOG9oalhNRkszc0VRbmpFYUd6MG5kM0NmTEpkM1JvVEpHblJNRndMbnRnc1I0ZFNhSzFnWmp4a2g4b1BLWkR3Z1BxdDBIeTRWcXhvSkV3NVpCd2o1VTVUaEQ3Mm13MnY1bjVhXzNtaS12UU1JRGg4a2lMOE1tM3J5QWx4cFNkek9ZVm5kS2hMNEYtTGRpcldLU2RDdUxBRWJhR1kxNHdmUEVaaUkxQm8tZUk?oc=5",
       "why": "Context only — Alladin's score is computed from price and volume, not from this headline. Read it before you act."
      }
     ],
     "workcase": [
-     "Price respects support at 504.50 and holds above the 50-day moving average of 491.20.",
-     "A reclaim of the 20-day average at 517.96 opens a path toward 60-day resistance at 537.05 and the initial target of 534.94."
+     "Price holds above the 50-day average, though the short-term average has not confirmed.",
+     "The long-term 200-day trend is still up.",
+     "RSI at 47 — momentum is recovering from neutral.",
+     "Price sits -0.4% from its 20-day average — a reasonable entry zone."
     ],
     "failcase": [
-     "The negative MACD histogram of -2.867 accelerates downside momentum below the entry band.",
-     "Price drops through the 504.50 support floor, triggering the stop loss at 498.01."
+     "MACD remains below its signal line."
     ],
-    "invalidation": "A print at or below 498.01 invalidates the setup and terminates the position.",
+    "invalidation": "A daily close below ₹500.46.",
     "chart": [
      {
       "d": "2026-09-16",
@@ -962,18 +1338,390 @@
      },
      {
       "d": "2026-12-29",
-      "c": 513.55
+      "c": 516.0
      }
-    ],
-    "critique": "The trade buys into active short-term deceleration, entering against a negative MACD histogram, sub-50 RSI, and declining relative volume before any technical reversal has printed.",
-    "news_read": {
-     "verdict": "MIXED",
-     "detail": "General sector headlines highlight cyberattack concerns across bank stocks, which conflicts with entering long positions, while stock-specific commentary is largely routine trade chatter."
-    },
-    "analyst": "Google Gemini"
+    ]
    }
   ],
   "usa": [
+   {
+    "id": "amzn",
+    "symbol": "AMZN",
+    "ticker": "AMZN",
+    "name": "Amazon",
+    "market": "USA",
+    "sector": "Consumer",
+    "art": "tech",
+    "cur": "$",
+    "action": "BUY",
+    "mode": "BUY ON BREAKOUT",
+    "conviction": "HIGH",
+    "score": 72,
+    "price": 272.49,
+    "chg": -0.57,
+    "entry": [
+     275.88,
+     277.8
+    ],
+    "window": "On a close above 275.60",
+    "stop": 257.46,
+    "targets": [
+     302.03,
+     319.47,
+     342.73
+    ],
+    "rr": "1 : 2.2",
+    "risk_pct": 7.0,
+    "size": 5.0,
+    "scores": {
+     "Technical": 5,
+     "Momentum": 4,
+     "Volume": 2,
+     "Location": 2
+    },
+    "indicators": {
+     "rsi": 65.7,
+     "sma20": 261.37,
+     "sma50": 258.53,
+     "sma200": 251.53,
+     "macd_hist": 1.985,
+     "atr": 5.79,
+     "vol_ratio": 0.55,
+     "resistance": 275.6,
+     "support": 245.56,
+     "hi52": 287.2,
+     "lo52": 161.38
+    },
+    "thesis": [
+     "Price is above both the 20- and 50-day averages, which are stacked bullishly.",
+     "MACD sits above its signal line — the momentum cross is positive.",
+     "The long-term 200-day trend is still up."
+    ],
+    "sections": {
+     "THE CHART": "Last price 272.49. The 20-day average sits at 261.37 and the 50-day at 258.53, putting price +4.3% from its short-term mean. RSI(14) reads 66 and the MACD histogram is +1.98. Nearest resistance from the last 60 sessions is 275.60; the 20-session swing low is 245.56. Average true range is 5.79 (2.1% of price), which is what sets the stop distance below.",
+     "THE BUSINESS": "Amazon sits in the consumer sector. Alladin's engine scores price behaviour, not company filings — fundamentals are not modelled here, so treat this as a technical read and pair it with your own view of the business.",
+     "THE MACRO": "Over the last 20 sessions the stock has moved +5.3% against its own trend, and +1.1% over the last five. Its 52-week range is 161.38 to 287.20, so price is currently 88% of the way up that range.",
+     "THE CATALYST": "Alladin does not model scheduled events. Check the headlines below and the company's own calendar before entering — an earnings date inside the holding window changes the risk materially.",
+     "THE RISKS": "The setup fails on a close below 257.46, which is 7.0% under the entry midpoint. That level is placed beneath the recent swing low and roughly 1.6 ATR away, so normal volatility should not trigger it — but a gap through it will fill worse than the stop price.",
+     "THE SIGNAL": "Composite score reflects trend, momentum, volume and entry location computed from real OHLCV. The plan below is arithmetic on those levels: stop from swing low and ATR, targets at 1.3, 2.2 and 3.4 times the risk distance."
+    },
+    "news": [
+     {
+      "h": "Amazon’s Black Box",
+      "src": "The Information",
+      "time": "1d ago",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFB3TlcwbXBaeVIwbE90R3ZkNVlmTDMwYW91LURtNjRvSnpKZURRdG84WTFxZmhUdHZ2QkE0MzdGZHphbm02WHRyRG5UQ0NOVV9EX1RVMlpEajNlcEctOG9rMGtKNF9INnJqdWpoV1NsazVmODVBelVLbklxMkt1UQ?oc=5",
+      "why": "Context only — Alladin's score is computed from price and volume, not from this headline. Read it before you act."
+     },
+     {
+      "h": "Amazon Looks Like a Deal—Even With $220 Billion in AI Spending",
+      "src": "Barron's",
+      "time": "1d ago",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBuNGdQSHU4YkY2b1Y3UDhPTEo4bHdabDdPVUVOR3hCNzRZZ2ZQTXhBMlpORmxlemQzckREZWhqeVZpMXY0OE5IRFE5WXVrWDhHUklwTHBRWFE4YThGQ0x0ZXJzSEtqMmx6T3lSTkZ6V1BsWVJH?oc=5",
+      "why": "Context only — Alladin's score is computed from price and volume, not from this headline. Read it before you act."
+     },
+     {
+      "h": "Amazon Stock Dips: What's Going On?",
+      "src": "Benzinga",
+      "time": "21h ago",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOOVZkZDVaSDJZTFlNOEpPTmhJSTM2VnVEcFJtSzJ4bW1pREpwNFlCTG5hajR4V0NfUFIzeHFocDg5Ti05eXZrZGtZU0NfQjdyUFlTbHJwNzM0aHQ3c002NXc3dEplaF9XTzNBX3JYOFZnOFduNDZCZThLN05EaHdRNXhxWXRtZHlRWHljY1llT2NLWEhMS0xCQkk4TQ?oc=5",
+      "why": "Context only — Alladin's score is computed from price and volume, not from this headline. Read it before you act."
+     }
+    ],
+    "workcase": [
+     "Price is above both the 20- and 50-day averages, which are stacked bullishly.",
+     "The long-term 200-day trend is still up.",
+     "RSI at 66 — strength with room left before exhaustion.",
+     "MACD sits above its signal line — the momentum cross is positive."
+    ],
+    "failcase": [
+     "Volume is only 0.55× average — conviction behind the move is thin.",
+     "Price is 4.3% extended above its 20-day average."
+    ],
+    "invalidation": "A daily close below $257.46.",
+    "chart": [
+     {
+      "d": "2026-09-21",
+      "c": 258.45
+     },
+     {
+      "d": "2026-09-22",
+      "c": 254.98
+     },
+     {
+      "d": "2026-09-23",
+      "c": 249.27
+     },
+     {
+      "d": "2026-09-24",
+      "c": 249.38
+     },
+     {
+      "d": "2026-09-25",
+      "c": 249.67
+     },
+     {
+      "d": "2026-09-28",
+      "c": 246.15
+     },
+     {
+      "d": "2026-09-29",
+      "c": 246.67
+     },
+     {
+      "d": "2026-09-30",
+      "c": 249.15
+     },
+     {
+      "d": "2026-10-01",
+      "c": 248.23
+     },
+     {
+      "d": "2026-10-02",
+      "c": 251.52
+     },
+     {
+      "d": "2026-10-05",
+      "c": 251.4
+     },
+     {
+      "d": "2026-10-06",
+      "c": 256.29
+     },
+     {
+      "d": "2026-10-07",
+      "c": 259.92
+     },
+     {
+      "d": "2026-10-08",
+      "c": 254.06
+     },
+     {
+      "d": "2026-10-09",
+      "c": 262.43
+     },
+     {
+      "d": "2026-10-12",
+      "c": 259.53
+     },
+     {
+      "d": "2026-10-13",
+      "c": 258.58
+     },
+     {
+      "d": "2026-10-14",
+      "c": 254.08
+     },
+     {
+      "d": "2026-10-15",
+      "c": 254.76
+     },
+     {
+      "d": "2026-10-16",
+      "c": 250.0
+     },
+     {
+      "d": "2026-10-19",
+      "c": 262.45
+     },
+     {
+      "d": "2026-10-20",
+      "c": 262.63
+     },
+     {
+      "d": "2026-10-21",
+      "c": 262.37
+     },
+     {
+      "d": "2026-10-22",
+      "c": 250.38
+     },
+     {
+      "d": "2026-10-23",
+      "c": 248.0
+     },
+     {
+      "d": "2026-10-26",
+      "c": 249.09
+     },
+     {
+      "d": "2026-10-27",
+      "c": 253.1
+     },
+     {
+      "d": "2026-10-28",
+      "c": 254.6
+     },
+     {
+      "d": "2026-10-29",
+      "c": 243.79
+     },
+     {
+      "d": "2026-10-30",
+      "c": 240.35
+     },
+     {
+      "d": "2026-11-02",
+      "c": 245.63
+     },
+     {
+      "d": "2026-11-03",
+      "c": 250.69
+     },
+     {
+      "d": "2026-11-04",
+      "c": 266.03
+     },
+     {
+      "d": "2026-11-05",
+      "c": 260.21
+     },
+     {
+      "d": "2026-11-06",
+      "c": 259.3
+     },
+     {
+      "d": "2026-11-09",
+      "c": 266.93
+     },
+     {
+      "d": "2026-11-10",
+      "c": 270.87
+     },
+     {
+      "d": "2026-11-11",
+      "c": 266.17
+     },
+     {
+      "d": "2026-11-12",
+      "c": 267.44
+     },
+     {
+      "d": "2026-11-13",
+      "c": 266.66
+     },
+     {
+      "d": "2026-11-16",
+      "c": 257.75
+     },
+     {
+      "d": "2026-11-17",
+      "c": 257.89
+     },
+     {
+      "d": "2026-11-18",
+      "c": 267.74
+     },
+     {
+      "d": "2026-11-19",
+      "c": 257.37
+     },
+     {
+      "d": "2026-11-20",
+      "c": 246.82
+     },
+     {
+      "d": "2026-11-23",
+      "c": 255.39
+     },
+     {
+      "d": "2026-11-24",
+      "c": 252.29
+     },
+     {
+      "d": "2026-11-25",
+      "c": 244.43
+     },
+     {
+      "d": "2026-11-27",
+      "c": 254.12
+     },
+     {
+      "d": "2026-11-30",
+      "c": 258.74
+     },
+     {
+      "d": "2026-12-01",
+      "c": 262.48
+     },
+     {
+      "d": "2026-12-02",
+      "c": 262.47
+     },
+     {
+      "d": "2026-12-03",
+      "c": 258.78
+     },
+     {
+      "d": "2026-12-04",
+      "c": 254.52
+     },
+     {
+      "d": "2026-12-07",
+      "c": 255.26
+     },
+     {
+      "d": "2026-12-08",
+      "c": 259.43
+     },
+     {
+      "d": "2026-12-09",
+      "c": 257.55
+     },
+     {
+      "d": "2026-12-10",
+      "c": 249.89
+     },
+     {
+      "d": "2026-12-11",
+      "c": 252.39
+     },
+     {
+      "d": "2026-12-14",
+      "c": 253.28
+     },
+     {
+      "d": "2026-12-15",
+      "c": 250.87
+     },
+     {
+      "d": "2026-12-16",
+      "c": 250.29
+     },
+     {
+      "d": "2026-12-17",
+      "c": 259.43
+     },
+     {
+      "d": "2026-12-18",
+      "c": 264.38
+     },
+     {
+      "d": "2026-12-21",
+      "c": 269.62
+     },
+     {
+      "d": "2026-12-22",
+      "c": 272.83
+     },
+     {
+      "d": "2026-12-23",
+      "c": 273.24
+     },
+     {
+      "d": "2026-12-24",
+      "c": 274.21
+     },
+     {
+      "d": "2026-12-28",
+      "c": 274.04
+     },
+     {
+      "d": "2026-12-29",
+      "c": 272.49
+     }
+    ]
+   },
    {
     "id": "v",
     "symbol": "V",
@@ -987,8 +1735,8 @@
     "mode": "BUY ON BREAKOUT",
     "conviction": "HIGH",
     "score": 72,
-    "price": 447.08,
-    "chg": -0.07,
+    "price": 446.27,
+    "chg": -0.18,
     "entry": [
      449.08,
      452.22
@@ -1007,46 +1755,46 @@
      "Technical": 5,
      "Momentum": 4,
      "Volume": 2,
-     "Location": 2
+     "Location": 3
     },
     "indicators": {
-     "rsi": 61.4,
-     "sma20": 432.1,
-     "sma50": 422.04,
-     "sma200": 362.57,
-     "macd_hist": 1.364,
-     "atr": 7.03,
-     "vol_ratio": 0.58,
+     "rsi": 57.8,
+     "sma20": 432.98,
+     "sma50": 422.92,
+     "sma200": 363.26,
+     "macd_hist": 1.415,
+     "atr": 6.78,
+     "vol_ratio": 0.5,
      "resistance": 448.63,
      "support": 412.56,
      "hi52": 448.63,
      "lo52": 293.89
     },
     "thesis": [
-     "Visa trades at 447.08, testing its 52-week high and resistance at 448.63.",
-     "Moving averages are stacked bullishly, with price clearing the 20-day (432.10), 50-day (422.04), and 200-day (362.57) SMAs.",
-     "Momentum is positive with an RSI of 61.4 and MACD histogram at 1.364, but 5-day volume is depressed at 0.58x the 20-day average."
+     "Price is above both the 20- and 50-day averages, which are stacked bullishly.",
+     "MACD sits above its signal line — the momentum cross is positive.",
+     "The long-term 200-day trend is still up."
     ],
     "sections": {
-     "THE CHART": "The technical structure is an ascending trend pressing against 60-day resistance at 448.63. Moving averages are aligned in bullish stack order. RSI sits at 61.4 and MACD histogram is positive at 1.364. Volume is 0.58x average, indicating lack of institutional participation near the highs.",
+     "THE CHART": "Last price 446.27. The 20-day average sits at 432.98 and the 50-day at 422.92, putting price +3.1% from its short-term mean. RSI(14) reads 58 and the MACD histogram is +1.42. Nearest resistance from the last 60 sessions is 448.63; the 20-session swing low is 412.56. Average true range is 6.78 (1.5% of price), which is what sets the stop distance below.",
      "THE BUSINESS": "Visa sits in the financials sector. Alladin's engine scores price behaviour, not company filings — fundamentals are not modelled here, so treat this as a technical read and pair it with your own view of the business.",
-     "THE MACRO": "The stock trades at the absolute ceiling of its 52-week range, just below 448.63 and well above its 52-week low of 293.89.",
-     "THE CATALYST": "Headlines offer general commentary on multi-year performance and long-term comparisons. No dated fundamental catalysts, earnings data, or corporate developments are present in the feed.",
-     "THE RISKS": "Low-volume rejection at 448.63 risks a reversal toward the 50-day SMA at 422.04. The engine cannot detect regulatory interventions, interchange fee litigation, or consumer credit deterioration.",
-     "THE SIGNAL": "The score of 72 reflects price persistence and multi-timeframe moving average alignment. It is limited by its inability to discount the risk of a low-volume false breakout."
+     "THE MACRO": "Over the last 20 sessions the stock has moved +4.1% against its own trend, and +3.1% over the last five. Its 52-week range is 293.89 to 448.63, so price is currently 98% of the way up that range.",
+     "THE CATALYST": "Alladin does not model scheduled events. Check the headlines below and the company's own calendar before entering — an earnings date inside the holding window changes the risk materially.",
+     "THE RISKS": "The setup fails on a close below 411.73, which is 8.6% under the entry midpoint. That level is placed beneath the recent swing low and roughly 1.6 ATR away, so normal volatility should not trigger it — but a gap through it will fill worse than the stop price.",
+     "THE SIGNAL": "Composite score reflects trend, momentum, volume and entry location computed from real OHLCV. The plan below is arithmetic on those levels: stop from swing low and ATR, targets at 1.3, 2.2 and 3.4 times the risk distance."
     },
     "news": [
      {
       "h": "Why Visa Stock Is Pacing Its Best Year Since 2019",
       "src": "Barron's",
-      "time": "11h ago",
+      "time": "18h ago",
       "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBlQ09lNkZqY2QxUFE3QkRuVkMzaUNnY0s4bmRxT3daSlB6bUhVT3JCS2JhaHE0c2VvU19hNF9pdE5FUUhlRHcwamxWWGZLdEE2ajIxb2Y0YV9ReWI3VTU4Q2tGclBVRG5ZNnZLWlNBOVg5cmRGWDU2NmRVYmp4Zw?oc=5",
       "why": "Context only — Alladin's score is computed from price and volume, not from this headline. Read it before you act."
      },
      {
       "h": "Is Visa Stock Safe For Money You Need Soon?",
       "src": "Trefis",
-      "time": "19h ago",
+      "time": "1d ago",
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQMkd1YWRmZmVCeGJCVXRFUWF3LWJvbWhwRGxZMWVocjc3OFpfYWdZZXRBQjBCOEZWcnU0WVZjcjJxaEk2VC1NVDZNV01FcEw2YnMzNHhObWY4Q09mQ2FQV1YyY19pNnJROWgwdDZ6QWNhdjRjQXdOWVA5WnBpcS1lenYtZ0JXei10cHUyYUZNZjN3Yl9IcFRiRGVwV2E5VEhxaEZocTNaRnpUczg?oc=5",
       "why": "Context only — Alladin's score is computed from price and volume, not from this headline. Read it before you act."
      },
@@ -1059,21 +1807,17 @@
      }
     ],
     "workcase": [
-     "A close above 448.63 confirms the breakout into fresh territory.",
-     "RSI at 61.4 leaves room to run before reaching overbought extremes.",
-     "Stacked SMAs at 432.10 and 422.04 provide defined ascending dynamic support."
+     "Price is above both the 20- and 50-day averages, which are stacked bullishly.",
+     "The long-term 200-day trend is still up.",
+     "RSI at 58 — strength with room left before exhaustion.",
+     "MACD sits above its signal line — the momentum cross is positive."
     ],
     "failcase": [
-     "Volume running at 0.58x average creates high risk of an exhaustion wick at resistance.",
-     "Price is 3.5% above its 20-day SMA, leaving it exposed to a mean-reverting pull.",
-     "A failure to hold 412.56 support opens downside toward the 200-day SMA at 362.57."
+     "Volume is only 0.50× average — conviction behind the move is thin.",
+     "Price is 3.1% extended above its 20-day average."
     ],
-    "invalidation": "A daily close below 412.56 support or a decline to the fixed stop at 411.73 invalidates the bullish thesis.",
+    "invalidation": "A daily close below $411.73.",
     "chart": [
-     {
-      "d": "2026-09-18",
-      "c": 368.29
-     },
      {
       "d": "2026-09-21",
       "c": 369.95
@@ -1349,768 +2093,10 @@
      {
       "d": "2026-12-28",
       "c": 447.08
-     }
-    ],
-    "critique": "Chasing a breakout at resistance on 0.58x volume risks paying top-of-range prices while taking on an 8.64% stop distance.",
-    "news_read": {
-     "verdict": "IRRELEVANT",
-     "detail": "The articles provide backward-looking praise and long-horizon commentary, offering zero actionable context for a breakout setup."
-    },
-    "analyst": "Google Gemini"
-   },
-   {
-    "id": "msft",
-    "symbol": "MSFT",
-    "ticker": "MSFT",
-    "name": "Microsoft",
-    "market": "USA",
-    "sector": "Technology",
-    "art": "tech",
-    "cur": "$",
-    "action": "BUY",
-    "mode": "BUY NOW",
-    "conviction": "MEDIUM",
-    "score": 62,
-    "price": 463.73,
-    "chg": -0.62,
-    "entry": [
-     462.34,
-     466.05
-    ],
-    "window": "First 60–90 minutes of the session",
-    "stop": 431.7,
-    "targets": [
-     506.44,
-     535.68,
-     574.67
-    ],
-    "rr": "1 : 2.2",
-    "risk_pct": 7.0,
-    "size": 5.0,
-    "scores": {
-     "Technical": 3,
-     "Momentum": 3,
-     "Volume": 2,
-     "Location": 3
-    },
-    "indicators": {
-     "rsi": 52.1,
-     "sma20": 455.18,
-     "sma50": 494.14,
-     "sma200": 450.78,
-     "macd_hist": 4.843,
-     "atr": 13.1,
-     "vol_ratio": 0.57,
-     "resistance": 495.9,
-     "support": 418.67,
-     "hi52": 559.15,
-     "lo52": 344.79
-    },
-    "thesis": [
-     "Price has reclaimed the 20-day average but remains under the 50-day.",
-     "MACD sits above its signal line — the momentum cross is positive.",
-     "Price sits +1.9% from its 20-day average — a reasonable entry zone.",
-     "The long-term 200-day trend is still up."
-    ],
-    "sections": {
-     "THE CHART": "Last price 463.73. The 20-day average sits at 455.18 and the 50-day at 494.14, putting price +1.9% from its short-term mean. RSI(14) reads 52 and the MACD histogram is +4.84. Nearest resistance from the last 60 sessions is 495.90; the 20-session swing low is 418.67. Average true range is 13.10 (2.8% of price), which is what sets the stop distance below.",
-     "THE BUSINESS": "Microsoft sits in the technology sector. Alladin's engine scores price behaviour, not company filings — fundamentals are not modelled here, so treat this as a technical read and pair it with your own view of the business.",
-     "THE MACRO": "Over the last 20 sessions the stock has moved -5.9% against its own trend, and +2.6% over the last five. Its 52-week range is 344.79 to 559.15, so price is currently 55% of the way up that range.",
-     "THE CATALYST": "Alladin does not model scheduled events. Check the headlines below and the company's own calendar before entering — an earnings date inside the holding window changes the risk materially.",
-     "THE RISKS": "The setup fails on a close below 431.70, which is 7.0% under the entry midpoint. That level is placed beneath the recent swing low and roughly 1.6 ATR away, so normal volatility should not trigger it — but a gap through it will fill worse than the stop price.",
-     "THE SIGNAL": "Composite score reflects trend, momentum, volume and entry location computed from real OHLCV. The plan below is arithmetic on those levels: stop from swing low and ATR, targets at 1.3, 2.2 and 3.4 times the risk distance."
-    },
-    "news": [
-     {
-      "h": "Nadella Publicly Doubts Basic AI Premise, Microsoft Stock (NASDAQ:MSFT) Slips",
-      "src": "TipRanks",
-      "time": "15h ago",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPamlscmFsRVVmREwzaFNzc3ZDcWNURHc4cTVtUXpIN18zbzNiTHdNQkJTaFM4TTZtRUQ5QlZFbER4b0NSUy1sVy1Cc1JlZTV0Q1lweFc0MG13d0otOXlqWW5KN3JLUEMxOC10Nko0QTVPcHl5OHhsUlMxcDNWTU84VHhFVkFMVC1QNEZUd0hXNVgwQzFqYV9iZndCUFBPdzhoZGdOTmpn?oc=5",
-      "why": "Context only — Alladin's score is computed from price and volume, not from this headline. Read it before you act."
-     },
-     {
-      "h": "Will Dividends and Buybacks Keep Microsoft Stock Appealing Amid Capex?",
-      "src": "Yahoo Finance",
-      "time": "19h ago",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNUWM3Zmh6bXQtMGlqWjJ4RlVTcDdESGhBQ3hfamR5QUx3VHdBYnZiVGxtcDFhcEsxeGlRVDQzNkJvVHU4WGtMMDFVTmMzOVc1TTlCRUJKckd0bkFzSmk3TW4ydEtoRkpuSTRfcDhOZzNSbTlzNHF6empWNTd5OFpFSnk5U2FZZVJzMEZsbXhPaVRJRHM4RU93RGs0c05XaHA5bm9zcG9nWQ?oc=5",
-      "why": "Context only — Alladin's score is computed from price and volume, not from this headline. Read it before you act."
-     },
-     {
-      "h": "Why Microsoft, Private Equity Firms Should Consider Buying CoreWeave",
-      "src": "The Information",
-      "time": "18h ago",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPZnZ2Y1hkTG1NbjZ6NEtCelM3UHF3cjlEMTdlN1gzekdkR04zblJRbTRJa1hTXzJ0R0NmTGFjYU10azJHY1VMUk9TRVlVNk5kV215cHR4UlBQLVdQRjZXYjhKOTZxVUFtalRxZWwyaVhlam03ejMyNmt1eG9nY2ptdEVQSk5XSWdDMy1tMDI2SFFIdjU5M1UzbTJMWG8?oc=5",
-      "why": "Context only — Alladin's score is computed from price and volume, not from this headline. Read it before you act."
-     }
-    ],
-    "workcase": [
-     "Price has reclaimed the 20-day average but remains under the 50-day.",
-     "The long-term 200-day trend is still up.",
-     "RSI at 52 — strength with room left before exhaustion.",
-     "MACD sits above its signal line — the momentum cross is positive."
-    ],
-    "failcase": [
-     "Volume is only 0.57× average — conviction behind the move is thin."
-    ],
-    "invalidation": "A daily close below $431.70.",
-    "chart": [
-     {
-      "d": "2026-09-18",
-      "c": 493.78
-     },
-     {
-      "d": "2026-09-21",
-      "c": 501.61
-     },
-     {
-      "d": "2026-09-22",
-      "c": 498.0
-     },
-     {
-      "d": "2026-09-23",
-      "c": 500.59
-     },
-     {
-      "d": "2026-09-24",
-      "c": 497.93
-     },
-     {
-      "d": "2026-09-25",
-      "c": 516.17
-     },
-     {
-      "d": "2026-09-28",
-      "c": 509.22
-     },
-     {
-      "d": "2026-09-29",
-      "c": 508.96
-     },
-     {
-      "d": "2026-09-30",
-      "c": 512.9
-     },
-     {
-      "d": "2026-10-01",
-      "c": 512.8
-     },
-     {
-      "d": "2026-10-02",
-      "c": 517.53
-     },
-     {
-      "d": "2026-10-05",
-      "c": 525.18
-     },
-     {
-      "d": "2026-10-06",
-      "c": 529.3
-     },
-     {
-      "d": "2026-10-07",
-      "c": 529.76
-     },
-     {
-      "d": "2026-10-08",
-      "c": 522.61
-     },
-     {
-      "d": "2026-10-09",
-      "c": 535.07
-     },
-     {
-      "d": "2026-10-12",
-      "c": 541.15
-     },
-     {
-      "d": "2026-10-13",
-      "c": 543.45
-     },
-     {
-      "d": "2026-10-14",
-      "c": 533.69
-     },
-     {
-      "d": "2026-10-15",
-      "c": 539.44
-     },
-     {
-      "d": "2026-10-16",
-      "c": 529.05
-     },
-     {
-      "d": "2026-10-19",
-      "c": 533.52
-     },
-     {
-      "d": "2026-10-20",
-      "c": 531.87
-     },
-     {
-      "d": "2026-10-21",
-      "c": 532.95
-     },
-     {
-      "d": "2026-10-22",
-      "c": 521.08
-     },
-     {
-      "d": "2026-10-23",
-      "c": 524.51
-     },
-     {
-      "d": "2026-10-26",
-      "c": 532.6
-     },
-     {
-      "d": "2026-10-27",
-      "c": 531.33
-     },
-     {
-      "d": "2026-10-28",
-      "c": 531.01
-     },
-     {
-      "d": "2026-10-29",
-      "c": 530.14
-     },
-     {
-      "d": "2026-10-30",
-      "c": 521.91
-     },
-     {
-      "d": "2026-11-02",
-      "c": 507.12
-     },
-     {
-      "d": "2026-11-03",
-      "c": 520.99
-     },
-     {
-      "d": "2026-11-04",
-      "c": 555.8
-     },
-     {
-      "d": "2026-11-05",
-      "c": 535.93
-     },
-     {
-      "d": "2026-11-06",
-      "c": 530.61
-     },
-     {
-      "d": "2026-11-09",
-      "c": 545.18
-     },
-     {
-      "d": "2026-11-10",
-      "c": 533.16
-     },
-     {
-      "d": "2026-11-11",
-      "c": 521.13
-     },
-     {
-      "d": "2026-11-12",
-      "c": 523.0
-     },
-     {
-      "d": "2026-11-13",
-      "c": 523.88
-     },
-     {
-      "d": "2026-11-16",
-      "c": 517.99
-     },
-     {
-      "d": "2026-11-17",
-      "c": 506.24
-     },
-     {
-      "d": "2026-11-18",
-      "c": 508.29
-     },
-     {
-      "d": "2026-11-19",
-      "c": 498.3
-     },
-     {
-      "d": "2026-11-20",
-      "c": 484.52
-     },
-     {
-      "d": "2026-11-23",
-      "c": 492.5
-     },
-     {
-      "d": "2026-11-24",
-      "c": 496.13
-     },
-     {
-      "d": "2026-11-25",
-      "c": 489.93
-     },
-     {
-      "d": "2026-11-27",
-      "c": 492.85
-     },
-     {
-      "d": "2026-11-30",
-      "c": 487.2
-     },
-     {
-      "d": "2026-12-01",
-      "c": 475.46
-     },
-     {
-      "d": "2026-12-02",
-      "c": 476.54
-     },
-     {
-      "d": "2026-12-03",
-      "c": 467.11
-     },
-     {
-      "d": "2026-12-04",
-      "c": 450.0
-     },
-     {
-      "d": "2026-12-07",
-      "c": 458.57
-     },
-     {
-      "d": "2026-12-08",
-      "c": 476.88
-     },
-     {
-      "d": "2026-12-09",
-      "c": 457.89
-     },
-     {
-      "d": "2026-12-10",
-      "c": 441.6
-     },
-     {
-      "d": "2026-12-11",
-      "c": 439.91
-     },
-     {
-      "d": "2026-12-14",
-      "c": 428.19
-     },
-     {
-      "d": "2026-12-15",
-      "c": 422.28
-     },
-     {
-      "d": "2026-12-16",
-      "c": 422.29
-     },
-     {
-      "d": "2026-12-17",
-      "c": 439.2
-     },
-     {
-      "d": "2026-12-18",
-      "c": 452.15
-     },
-     {
-      "d": "2026-12-21",
-      "c": 458.76
-     },
-     {
-      "d": "2026-12-22",
-      "c": 458.91
-     },
-     {
-      "d": "2026-12-23",
-      "c": 460.21
-     },
-     {
-      "d": "2026-12-24",
-      "c": 466.63
-     },
-     {
-      "d": "2026-12-28",
-      "c": 463.73
-     }
-    ]
-   },
-   {
-    "id": "amd",
-    "symbol": "AMD",
-    "ticker": "AMD",
-    "name": "Advanced Micro Devices",
-    "market": "USA",
-    "sector": "Technology",
-    "art": "tech",
-    "cur": "$",
-    "action": "BUY",
-    "mode": "WAIT",
-    "conviction": "MEDIUM",
-    "score": 60,
-    "price": 484.13,
-    "chg": 0.63,
-    "entry": [
-     454.53,
-     459.1
-    ],
-    "window": "On a pullback to the 20-day average",
-    "stop": 424.84,
-    "targets": [
-     498.39,
-     527.16,
-     565.54
-    ],
-    "rr": "1 : 2.2",
-    "risk_pct": 7.0,
-    "size": 5.0,
-    "scores": {
-     "Technical": 3,
-     "Momentum": 4,
-     "Volume": 2,
-     "Location": 1
-    },
-    "indicators": {
-     "rsi": 61.2,
-     "sma20": 456.81,
-     "sma50": 483.88,
-     "sma200": 459.51,
-     "macd_hist": 7.884,
-     "atr": 28.72,
-     "vol_ratio": 0.69,
-     "resistance": 515.64,
-     "support": 402.69,
-     "hi52": 658.52,
-     "lo52": 76.48
-    },
-    "thesis": [
-     "Price holds above the 50-day average, though the short-term average has not confirmed.",
-     "MACD sits above its signal line — the momentum cross is positive.",
-     "The long-term 200-day trend is still up."
-    ],
-    "sections": {
-     "THE CHART": "Last price 484.13. The 20-day average sits at 456.81 and the 50-day at 483.88, putting price +6.0% from its short-term mean. RSI(14) reads 61 and the MACD histogram is +7.88. Nearest resistance from the last 60 sessions is 515.64; the 20-session swing low is 402.69. Average true range is 28.72 (5.9% of price), which is what sets the stop distance below.",
-     "THE BUSINESS": "Advanced Micro Devices sits in the technology sector. Alladin's engine scores price behaviour, not company filings — fundamentals are not modelled here, so treat this as a technical read and pair it with your own view of the business.",
-     "THE MACRO": "Over the last 20 sessions the stock has moved +14.0% against its own trend, and -5.6% over the last five. Its 52-week range is 76.48 to 658.52, so price is currently 70% of the way up that range.",
-     "THE CATALYST": "Alladin does not model scheduled events. Check the headlines below and the company's own calendar before entering — an earnings date inside the holding window changes the risk materially.",
-     "THE RISKS": "The setup fails on a close below 424.84, which is 7.0% under the entry midpoint. That level is placed beneath the recent swing low and roughly 1.6 ATR away, so normal volatility should not trigger it — but a gap through it will fill worse than the stop price.",
-     "THE SIGNAL": "Composite score reflects trend, momentum, volume and entry location computed from real OHLCV. The plan below is arithmetic on those levels: stop from swing low and ATR, targets at 1.3, 2.2 and 3.4 times the risk distance."
-    },
-    "news": [
-     {
-      "h": "Advanced Micro Devices (AMD) Stock Is Down 26% Heading Into 2027. Should You Buy the Dip, or Run for the Hills?",
-      "src": "The Motley Fool",
-      "time": "21h ago",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOQUZDT3lLTzR0NUhYcTRhbHM3OUY3RWYwUmRZR1dHUk1BSGlrTVdjbGtUZ1F5c0ZlRzlvanpUb1R5d3VEQ3hGTU0wOVk0RXVxZUZTaFkyM1BuLXNNMHZzcWtHM18zZzA1LWVjY0FSNWhYSWVCNHNReW5DOE9SdkgwWjhpMEN1OUpXbDVJSGx5NzN4bURsZEJ5dlNJZGlkc3hGanEwZDNGVzQteUxUQjF6Qm1EOVM?oc=5",
-      "why": "Context only — Alladin's score is computed from price and volume, not from this headline. Read it before you act."
-     },
-     {
-      "h": "“Another 100x” in AI Compute Over 4 to 5 Years, Says AMD CEO Lisa Su. Time to Buy AMD?",
-      "src": "Yahoo Finance",
-      "time": "2d ago",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOMDlEcU44MzZjWldiY184cTcwRHY1ZjR4dE8wODYyUEMzNndDdG1WRmtsREdkckstSTdvaGFMUHpvOWNQMXJObWVmbXlUSXlfZGhOaU5OY3NISnFVM3oyZXpmMUxlUzIybGxDUElzdEE1Tm0zYUNUTW92TGNQS0ZpdG1IRnNkLUZ5R2Uwb3pfa2RTMDFOTG9J?oc=5",
-      "why": "Context only — Alladin's score is computed from price and volume, not from this headline. Read it before you act."
-     },
-     {
-      "h": "AMD Stock Is Up 125% in 2026, and a New AI Agent Test Hands It Another Win Over Intel",
-      "src": "24/7 Wall St.",
-      "time": "19h ago",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPU1FwSXIxS3pCeHZFLXhNWnJIR0JiX014XzJ3MWo3Yzl6VGx4bjBVYUtWcktBWWpxMnZYc2ZMMkFHdGtRT3ltUUZRZTJlNGtUaGZLY044dFlnWlNPWWNYdmdlajI3Z1ZjRXJlajdnVklUNEZkSVB1dmZ0S2FhcEVWUHlvSmZRQWw1QXBVVE03d3JnSURkMEVCSzN4a0U4QklUUlY1ZHFBVDlLQWRsalBkWjRRVVJUV1A2dGtGWG1pMG50OHJnNXc?oc=5",
-      "why": "Context only — Alladin's score is computed from price and volume, not from this headline. Read it before you act."
-     }
-    ],
-    "workcase": [
-     "Price holds above the 50-day average, though the short-term average has not confirmed.",
-     "The long-term 200-day trend is still up.",
-     "RSI at 61 — strength with room left before exhaustion.",
-     "MACD sits above its signal line — the momentum cross is positive."
-    ],
-    "failcase": [
-     "Volume is only 0.69× average — conviction behind the move is thin.",
-     "Price is 6.0% extended above its 20-day average."
-    ],
-    "invalidation": "A daily close below $424.84.",
-    "chart": [
-     {
-      "d": "2026-09-18",
-      "c": 559.82
-     },
-     {
-      "d": "2026-09-21",
-      "c": 615.52
-     },
-     {
-      "d": "2026-09-22",
-      "c": 623.77
-     },
-     {
-      "d": "2026-09-23",
-      "c": 614.61
-     },
-     {
-      "d": "2026-09-24",
-      "c": 629.26
-     },
-     {
-      "d": "2026-09-25",
-      "c": 630.63
-     },
-     {
-      "d": "2026-09-28",
-      "c": 607.87
-     },
-     {
-      "d": "2026-09-29",
-      "c": 607.57
-     },
-     {
-      "d": "2026-09-30",
-      "c": 611.76
-     },
-     {
-      "d": "2026-10-01",
-      "c": 615.73
-     },
-     {
-      "d": "2026-10-02",
-      "c": 633.91
-     },
-     {
-      "d": "2026-10-05",
-      "c": 631.75
-     },
-     {
-      "d": "2026-10-06",
-      "c": 649.42
-     },
-     {
-      "d": "2026-10-07",
-      "c": 645.86
-     },
-     {
-      "d": "2026-10-08",
-      "c": 620.68
-     },
-     {
-      "d": "2026-10-09",
-      "c": 608.1
-     },
-     {
-      "d": "2026-10-12",
-      "c": 594.24
-     },
-     {
-      "d": "2026-10-13",
-      "c": 605.53
-     },
-     {
-      "d": "2026-10-14",
-      "c": 570.82
-     },
-     {
-      "d": "2026-10-15",
-      "c": 562.23
-     },
-     {
-      "d": "2026-10-16",
-      "c": 528.75
-     },
-     {
-      "d": "2026-10-19",
-      "c": 538.05
-     },
-     {
-      "d": "2026-10-20",
-      "c": 534.74
-     },
-     {
-      "d": "2026-10-21",
-      "c": 552.72
-     },
-     {
-      "d": "2026-10-22",
-      "c": 507.93
-     },
-     {
-      "d": "2026-10-23",
-      "c": 516.79
-     },
-     {
-      "d": "2026-10-26",
-      "c": 531.28
-     },
-     {
-      "d": "2026-10-27",
-      "c": 560.26
-     },
-     {
-      "d": "2026-10-28",
-      "c": 578.44
-     },
-     {
-      "d": "2026-10-29",
-      "c": 566.42
-     },
-     {
-      "d": "2026-10-30",
-      "c": 504.8
-     },
-     {
-      "d": "2026-11-02",
-      "c": 466.84
-     },
-     {
-      "d": "2026-11-03",
-      "c": 483.9
-     },
-     {
-      "d": "2026-11-04",
-      "c": 488.78
-     },
-     {
-      "d": "2026-11-05",
-      "c": 404.4
-     },
-     {
-      "d": "2026-11-06",
-      "c": 449.04
-     },
-     {
-      "d": "2026-11-09",
-      "c": 508.58
-     },
-     {
-      "d": "2026-11-10",
-      "c": 515.21
-     },
-     {
-      "d": "2026-11-11",
-      "c": 552.9
-     },
-     {
-      "d": "2026-11-12",
-      "c": 585.3
-     },
-     {
-      "d": "2026-11-13",
-      "c": 534.06
-     },
-     {
-      "d": "2026-11-16",
-      "c": 504.28
-     },
-     {
-      "d": "2026-11-17",
-      "c": 503.41
-     },
-     {
-      "d": "2026-11-18",
-      "c": 530.14
-     },
-     {
-      "d": "2026-11-19",
-      "c": 489.19
-     },
-     {
-      "d": "2026-11-20",
-      "c": 424.39
-     },
-     {
-      "d": "2026-11-23",
-      "c": 453.46
-     },
-     {
-      "d": "2026-11-24",
-      "c": 413.27
-     },
-     {
-      "d": "2026-11-25",
-      "c": 406.03
-     },
-     {
-      "d": "2026-11-27",
-      "c": 424.54
-     },
-     {
-      "d": "2026-11-30",
-      "c": 427.78
-     },
-     {
-      "d": "2026-12-01",
-      "c": 463.7
-     },
-     {
-      "d": "2026-12-02",
-      "c": 457.75
-     },
-     {
-      "d": "2026-12-03",
-      "c": 490.43
-     },
-     {
-      "d": "2026-12-04",
-      "c": 451.14
-     },
-     {
-      "d": "2026-12-07",
-      "c": 428.69
-     },
-     {
-      "d": "2026-12-08",
-      "c": 418.96
-     },
-     {
-      "d": "2026-12-09",
-      "c": 437.85
-     },
-     {
-      "d": "2026-12-10",
-      "c": 407.45
-     },
-     {
-      "d": "2026-12-11",
-      "c": 420.28
-     },
-     {
-      "d": "2026-12-14",
-      "c": 408.5
-     },
-     {
-      "d": "2026-12-15",
-      "c": 415.79
-     },
-     {
-      "d": "2026-12-16",
-      "c": 454.45
-     },
-     {
-      "d": "2026-12-17",
-      "c": 507.18
-     },
-     {
-      "d": "2026-12-18",
-      "c": 512.84
-     },
-     {
-      "d": "2026-12-21",
-      "c": 504.94
-     },
-     {
-      "d": "2026-12-22",
-      "c": 475.64
-     },
-     {
-      "d": "2026-12-23",
-      "c": 487.62
-     },
-     {
-      "d": "2026-12-24",
-      "c": 481.1
      },
      {
-      "d": "2026-12-28",
-      "c": 484.13
+      "d": "2026-12-29",
+      "c": 446.27
      }
     ]
    }
@@ -2118,98 +2104,98 @@
  },
  "watchlist": [
   {
-   "ticker": "V",
-   "name": "Visa",
-   "cur": "$",
-   "px": 447.08,
-   "chg": -0.07,
-   "score": 7.2
-  },
-  {
    "ticker": "TITAN",
    "name": "Titan Company",
    "cur": "₹",
-   "px": 4750.0,
-   "chg": -0.88,
-   "score": 6.6
+   "px": 4772.0,
+   "chg": -0.41,
+   "score": 7.5
   },
   {
-   "ticker": "MSFT",
-   "name": "Microsoft",
+   "ticker": "AMZN",
+   "name": "Amazon",
    "cur": "$",
-   "px": 463.73,
-   "chg": -0.62,
-   "score": 6.2
+   "px": 272.49,
+   "chg": -0.57,
+   "score": 7.2
   },
   {
-   "ticker": "AMD",
-   "name": "Advanced Micro Devices",
+   "ticker": "V",
+   "name": "Visa",
    "cur": "$",
-   "px": 484.13,
-   "chg": 0.63,
+   "px": 446.27,
+   "chg": -0.18,
+   "score": 7.2
+  },
+  {
+   "ticker": "LT",
+   "name": "Larsen & Toubro",
+   "cur": "₹",
+   "px": 4187.0,
+   "chg": -0.78,
    "score": 6.0
   },
   {
    "ticker": "KOTAKBANK",
    "name": "Kotak Mahindra Bank",
    "cur": "₹",
-   "px": 513.55,
-   "chg": -0.62,
+   "px": 516.0,
+   "chg": -0.14,
    "score": 5.8
   },
   {
-   "ticker": "GOOGL",
-   "name": "Alphabet",
+   "ticker": "CAT",
+   "name": "Caterpillar",
    "cur": "$",
-   "px": 290.16,
-   "chg": -0.94,
+   "px": 584.62,
+   "chg": -0.29,
    "score": 5.6
   },
   {
-   "ticker": "AMZN",
-   "name": "Amazon",
-   "cur": "$",
-   "px": 274.04,
-   "chg": -0.06,
-   "score": 5.6
-  },
-  {
-   "ticker": "XOM",
-   "name": "Exxon Mobil",
-   "cur": "$",
-   "px": 161.4,
-   "chg": 0.77,
+   "ticker": "ITC",
+   "name": "ITC Limited",
+   "cur": "₹",
+   "px": 298.05,
+   "chg": 0.29,
    "score": 5.5
+  },
+  {
+   "ticker": "AMD",
+   "name": "Advanced Micro Devices",
+   "cur": "$",
+   "px": 480.61,
+   "chg": -0.73,
+   "score": 5.2
   }
  ],
  "analysis": {
-  "enabled": true,
-  "model": "Google Gemini",
-  "provider": "gemini",
-  "analysed": 3,
-  "failed": [
-   "MSFT: ValueError: no JSON object in response",
-   "AMD: ValueError: no JSON object in response"
-  ],
-  "scope": "Google Gemini wrote the thesis, the analysis sections, the bull and bear cases, the news read and the critique. It never chose a stock and never set a price — every level on this page is arithmetic from the rule engine."
+  "enabled": false,
+  "reason": "Every analysis attempt failed; showing computed analysis instead.",
+  "errors": [
+   "TITAN: RuntimeError: HTTP 400: { \"error\": { \"code\": 400, \"message\": \"Developer instruction is not enabled for this model\", \"status\": \"INVALID_ARGUMENT\" } }",
+   "LT: RuntimeError: HTTP 400: { \"error\": { \"code\": 400, \"message\": \"Developer instruction is not enabled for this model\", \"status\": \"INVALID_ARGUMENT\" } }",
+   "KOTAKBANK: RuntimeError: HTTP 400: { \"error\": { \"code\": 400, \"message\": \"Developer instruction is not enabled for this model\", \"status\": \"INVALID_ARGUMENT\" } }",
+   "AMZN: RuntimeError: HTTP 400: { \"error\": { \"code\": 400, \"message\": \"Developer instruction is not enabled for this model\", \"status\": \"INVALID_ARGUMENT\" } }",
+   "V: RuntimeError: HTTP 400: { \"error\": { \"code\": 400, \"message\": \"Developer instruction is not enabled for this model\", \"status\": \"INVALID_ARGUMENT\" } }"
+  ]
  },
  "live": {
   "started": "2026-09-04",
-  "published": 745,
-  "settled": 303,
-  "open": 35,
-  "no_fill": 407,
+  "published": 746,
+  "settled": 304,
+  "open": 29,
+  "no_fill": 413,
   "outcomes": {
    "TARGET_1": 24,
    "STOPPED": 25,
-   "CLOSED": 254,
-   "NO_FILL": 407,
+   "CLOSED": 255,
+   "NO_FILL": 413,
    "OPEN": 19,
-   "PENDING": 16
+   "PENDING": 10
   },
-  "winRate": 51.5,
-  "avg": 0.3,
-  "total": 0.39,
+  "winRate": 51.6,
+  "avg": 0.31,
+  "total": 0.43,
   "days": [
    {
     "date": "2026-09-14",
@@ -2871,11 +2857,11 @@
    {
     "date": "2026-12-29",
     "d": "2026-12-29",
-    "all": -0.023,
+    "all": 0.024,
     "ind": -0.565,
-    "usa": 0.0,
-    "eq": 100387.66,
-    "n": 2
+    "usa": 2.93,
+    "eq": 100434.45,
+    "n": 3
    }
   ],
   "markets": {
@@ -2886,10 +2872,10 @@
     "sum": 116.18
    },
    "usa": {
-    "n": 162,
-    "win": 52.5,
-    "avg": -0.16,
-    "sum": -25.47
+    "n": 163,
+    "win": 52.8,
+    "avg": -0.14,
+    "sum": -22.54
    }
   },
   "conviction": {
@@ -2900,10 +2886,10 @@
     "sum": 41.11
    },
    "medium": {
-    "n": 97,
-    "win": 48.5,
-    "avg": 0.51,
-    "sum": 49.6
+    "n": 98,
+    "win": 49.0,
+    "avg": 0.54,
+    "sum": 52.53
    }
   },
   "sectors": [
@@ -2925,7 +2911,7 @@
    ],
    [
     "Industrials",
-    -0.38
+    -0.14
    ],
    [
     "Energy",
@@ -3226,6 +3212,53 @@
    }
   },
   {
+   "key": "AMZN|2026-12-29",
+   "ticker": "AMZN",
+   "name": "Amazon",
+   "market": "USA",
+   "sector": "Consumer",
+   "cur": "$",
+   "published": "2026-12-29",
+   "original": {
+    "price_at_publish": 272.49,
+    "action": "BUY",
+    "mode": "BUY ON BREAKOUT",
+    "conviction": "HIGH",
+    "score": 72,
+    "entry": [
+     275.88,
+     277.8
+    ],
+    "stop": 257.46,
+    "targets": [
+     302.03,
+     319.47,
+     342.73
+    ],
+    "risk_pct": 7.0,
+    "rr": "1 : 2.2",
+    "size": 5.0,
+    "window": "On a close above 275.60",
+    "thesis": [
+     "Price is above both the 20- and 50-day averages, which are stacked bullishly.",
+     "MACD sits above its signal line — the momentum cross is positive."
+    ]
+   },
+   "result": {
+    "status": "PENDING",
+    "filled_on": null,
+    "fill_price": null,
+    "exit_on": null,
+    "exit_price": null,
+    "ret": null,
+    "mfe": null,
+    "mae": null,
+    "bars_held": 0,
+    "note": null,
+    "last_checked": "2026-12-29T21:34:54.896723+05:30"
+   }
+  },
+  {
    "key": "AMD|2026-12-29",
    "ticker": "AMD",
    "name": "Advanced Micro Devices",
@@ -3358,12 +3391,12 @@
     "fill_price": 4785.0,
     "exit_on": null,
     "exit_price": null,
-    "ret": -0.73,
+    "ret": -0.27,
     "mfe": 0.0,
     "mae": -0.88,
     "bars_held": 1,
     "note": null,
-    "last_checked": "2026-12-29T14:46:08.888708+05:30"
+    "last_checked": "2026-12-29T21:34:54.896723+05:30"
    }
   },
   {
@@ -3400,17 +3433,17 @@
     ]
    },
    "result": {
-    "status": "PENDING",
-    "filled_on": null,
-    "fill_price": null,
+    "status": "OPEN",
+    "filled_on": "2026-12-29",
+    "fill_price": 465.16,
     "exit_on": null,
     "exit_price": null,
-    "ret": null,
-    "mfe": null,
-    "mae": null,
-    "bars_held": 0,
+    "ret": -0.88,
+    "mfe": 0.02,
+    "mae": -0.94,
+    "bars_held": 1,
     "note": null,
-    "last_checked": "2026-12-28T15:01:25.007328+05:30"
+    "last_checked": "2026-12-29T21:34:54.896723+05:30"
    }
   },
   {
@@ -3452,59 +3485,12 @@
     "fill_price": 4222.72,
     "exit_on": null,
     "exit_price": null,
-    "ret": -1.11,
+    "ret": -0.85,
     "mfe": 0.13,
-    "mae": -1.22,
+    "mae": -1.32,
     "bars_held": 1,
     "note": null,
-    "last_checked": "2026-12-29T14:46:08.888708+05:30"
-   }
-  },
-  {
-   "key": "AMZN|2026-12-28",
-   "ticker": "AMZN",
-   "name": "Amazon",
-   "market": "USA",
-   "sector": "Consumer",
-   "cur": "$",
-   "published": "2026-12-28",
-   "original": {
-    "price_at_publish": 274.21,
-    "action": "BUY",
-    "mode": "WAIT",
-    "conviction": "MEDIUM",
-    "score": 67,
-    "entry": [
-     258.39,
-     260.99
-    ],
-    "stop": 245.07,
-    "targets": [
-     278.7,
-     291.86,
-     309.4
-    ],
-    "risk_pct": 5.63,
-    "rr": "1 : 2.2",
-    "size": 5.0,
-    "window": "On a pullback to the 20-day average",
-    "thesis": [
-     "Price is above both the 20- and 50-day averages, which are stacked bullishly.",
-     "MACD sits above its signal line — the momentum cross is positive."
-    ]
-   },
-   "result": {
-    "status": "PENDING",
-    "filled_on": null,
-    "fill_price": null,
-    "exit_on": null,
-    "exit_price": null,
-    "ret": null,
-    "mfe": null,
-    "mae": null,
-    "bars_held": 0,
-    "note": null,
-    "last_checked": "2026-12-28T15:01:25.007328+05:30"
+    "last_checked": "2026-12-29T21:34:54.896723+05:30"
    }
   }
  ],
@@ -5928,14 +5914,14 @@
    },
    {
     "date": "2026-12-21",
-    "ind": -1.072,
+    "ind": -0.662,
     "usa": 0.0,
-    "all": -0.043,
-    "eq": 99511.05,
+    "all": -0.026,
+    "eq": 99527.39,
     "n": 3
    }
   ],
-  "total": -0.49,
+  "total": -0.47,
   "annualized": -0.4,
   "maxdd": -2.0,
   "winRate": 45.4,
@@ -5947,7 +5933,7 @@
     "tips": 870,
     "win": 42.2,
     "avg": -0.31,
-    "ret": -10.74
+    "ret": -10.69
    },
    "usa": {
     "tips": 850,
@@ -5967,7 +5953,7 @@
    ],
    [
     "Financials",
-    0.32
+    0.34
    ],
    [
     "Healthcare",
@@ -5975,7 +5961,7 @@
    ],
    [
     "Consumer",
-    -3.49
+    -3.46
    ],
    [
     "Communication",
@@ -5987,13 +5973,13 @@
     "tips": 862,
     "win": 45.7,
     "avg": -0.14,
-    "ret": -4.86
+    "ret": -4.84
    },
    "medium": {
     "tips": 858,
     "win": 45.1,
     "avg": -0.1,
-    "ret": -3.49
+    "ret": -3.46
    }
   },
   "best": {
