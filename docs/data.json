@@ -1,19 +1,19 @@
 {
- "generated": "2027-01-01T14:59:31.103298+05:30",
- "generated_utc": "2027-01-01T09:34:46.366604+00:00",
+ "generated": "2027-01-01T21:42:59.402151+05:30",
+ "generated_utc": "2027-01-01T16:14:30.587346+00:00",
  "sources": {
   "prices": "Yahoo Finance chart API (public)",
   "news": "Google News RSS (public)",
   "engine": "Deterministic rule engine over computed indicators — selection and every price level",
-  "analysis": "Written by Google Gemini"
+  "analysis": "Computed from the indicators (no model available this build)"
  },
  "indices": [
   {
    "symbol": "^NSEI",
    "label": "NIFTY 50",
    "market": "INDIA",
-   "price": 25306.8,
-   "chg": -0.01,
+   "price": 25275.5,
+   "chg": -0.14,
    "spark": [
     23960.6,
     24536.6,
@@ -54,15 +54,15 @@
     25274.85,
     25078.65,
     25309.9,
-    25306.8
+    25275.5
    ]
   },
   {
    "symbol": "^NSEBANK",
    "label": "BANK NIFTY",
    "market": "INDIA",
-   "price": 62895.95,
-   "chg": -0.1,
+   "price": 62838.0,
+   "chg": -0.19,
    "spark": [
     55913.6,
     57773.65,
@@ -103,7 +103,7 @@
     62849.75,
     62653.45,
     62959.55,
-    62895.95
+    62838.0
    ]
   },
   {
@@ -220,18 +220,18 @@
     "mode": "BUY NOW",
     "conviction": "MEDIUM",
     "score": 70,
-    "price": 518.0,
-    "chg": -0.71,
+    "price": 519.1,
+    "chg": -0.5,
     "entry": [
-     516.45,
-     520.59
+     517.54,
+     521.7
     ],
     "window": "First 60–90 minutes of the session",
-    "stop": 501.55,
+    "stop": 502.65,
     "targets": [
-     540.58,
-     555.86,
-     576.22
+     541.68,
+     556.96,
+     577.32
     ],
     "rr": "1 : 2.2",
     "risk_pct": 3.27,
@@ -243,45 +243,38 @@
      "Location": 5
     },
     "indicators": {
-     "rsi": 48.0,
-     "sma20": 517.57,
-     "sma50": 495.42,
+     "rsi": 48.9,
+     "sma20": 517.62,
+     "sma50": 495.44,
      "sma200": 418.88,
-     "macd_hist": -1.962,
+     "macd_hist": -1.891,
      "atr": 10.61,
-     "vol_ratio": 0.91,
+     "vol_ratio": 0.92,
      "resistance": 537.05,
      "support": 504.5,
      "hi52": 537.05,
      "lo52": 344.75
     },
     "thesis": [
-     "Price sits at ₹518.0, directly on the 20-day simple moving average of ₹517.57 within an intact larger uptrend above the 50-day average of ₹495.42…",
-     "Momentum is neutral with RSI at 48.0, while the MACD histogram remains negative at -1.962.",
-     "Nearest overhead resistance coincides with the 52-week high at ₹537.05, leaving ₹19.05 of room from current levels.",
-     "Defined risk is set to ₹501.55, which is 3.27% below the entry zone and sits below the 60-day support of ₹504.5."
+     "Price is above both the 20- and 50-day averages, which are stacked bullishly.",
+     "RSI at 49 — momentum is recovering from neutral.",
+     "Price sits +0.3% from its 20-day average — a reasonable entry zone.",
+     "The long-term 200-day trend is still up."
     ],
     "sections": {
-     "THE CHART": "The moving averages are stacked bullishly with the 20-day at ₹517.57, the 50-day at ₹495.42, and the 200-day at ₹418.88. Momentum is cooling, evidenced by an RSI of 48.0 and a negative MACD histogram of -1.962. Trading volume has dropped, with 5-day volume at 0.91 times the 20-day average, showing consolidation at the 20-day line rather than aggressive buying.",
+     "THE CHART": "Last price 519.10. The 20-day average sits at 517.62 and the 50-day at 495.44, putting price +0.3% from its short-term mean. RSI(14) reads 49 and the MACD histogram is -1.89. Nearest resistance from the last 60 sessions is 537.05; the 20-session swing low is 504.50. Average true range is 10.61 (2.0% of price), which is what sets the stop distance below.",
      "THE BUSINESS": "Kotak Mahindra Bank sits in the financials sector. Alladin's engine scores price behaviour, not company filings — fundamentals are not modelled here, so treat this as a technical read and pair it with your own view of the business.",
-     "THE MACRO": "The stock trades within 4% of its 52-week high of ₹537.05 and well clear of its 52-week low of ₹344.75, confirming an extended structural uptrend testing its upper range.",
-     "THE CATALYST": "A leadership transition occurred with Anup Kumar Saha assuming the MD and CEO role 14 hours ago. The older headline regarding RBI approval for a stake in IndusInd Bank is 13 days old, and no earnings date or guidance catalysts are present.",
-     "THE RISKS": "A breakdown below the 60-day support at ₹504.5 exposes the fixed stop at ₹501.55. The engine is blind to management execution risk under the new CEO, regulatory scrutiny, and asset quality shifts.",
-     "THE SIGNAL": "The 70 composite score reflects strong trend alignment across moving averages and proximity to short-term support. Its limit is that it rewards historical price location while ignoring negative MACD momentum and sub-par volume."
+     "THE MACRO": "Over the last 20 sessions the stock has moved +0.3% against its own trend, and +1.8% over the last five. Its 52-week range is 344.75 to 537.05, so price is currently 91% of the way up that range.",
+     "THE CATALYST": "Alladin does not model scheduled events. Check the headlines below and the company's own calendar before entering — an earnings date inside the holding window changes the risk materially.",
+     "THE RISKS": "The setup fails on a close below 502.65, which is 3.3% under the entry midpoint. That level is placed beneath the recent swing low and roughly 1.6 ATR away, so normal volatility should not trigger it — but a gap through it will fill worse than the stop price.",
+     "THE SIGNAL": "Composite score reflects trend, momentum, volume and entry location computed from real OHLCV. The plan below is arithmetic on those levels: stop from swing low and ATR, targets at 1.3, 2.2 and 3.4 times the risk distance."
     },
     "news": [
      {
-      "h": "Anup Kumar Saha assumes Kotak Mahindra Bank MD & CEO role",
-      "src": "scanx.trade",
-      "time": "14h ago",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQMndKbW1GMGtzcTFjV09ZNGpwemNzLXMxdkZQaml6SU1JNGpGT2dPbDQ2OWZ3c0Z1anNBck1MMDVZYWlQMnlPaE5BdnRLMTNIN3kwN3NiWjAtSjdoRjQ0a0RCVVVrRGVmS2tzTjJMVEYzVFhMRDUwYlk1SXlCdDZJejNqdmdMUEVscldZWndNTEhsNGg3VmtlaDkyTk9KV1p1N2NJQlpJcVZzeG1iSVlkQUJn?oc=5",
-      "why": "Context only — Alladin's score is computed from price and volume, not from this headline. Read it before you act."
-     },
-     {
-      "h": "News by CNBC TV18 on TradingView, 2027-01-01 — cnbctv:fa0a63c88094b:0",
-      "src": "TradingView",
-      "time": "4h ago",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9SUkczd1FJLVJrZm9JWWh3ZUZtTmR3SUFxOFNtRENTNmJ3RU5xRWtLYTZSWE13cFU4STlTRlduNk92cEFobzhEa1FsQjliU2czVnZtZ3E0cGxsLVJKcDlyNEttSGI1dGM?oc=5",
+      "h": "Kotak Mahindra Bank slips Friday, underperforms competitors",
+      "src": "MarketWatch",
+      "time": "5h ago",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPVllVa2RjYUNtaVJyWjJuRlc1VWR0NmpnQ2ZXY24tdTVhQ0JHMzRlSUZzNVNMUFl3bTVLakplYnF6bW15NnVWUDRDbE84YWpxOVo0MVlrS1c3QmZtZDhza1pUdl91RzFpa19kS0xXSzMxM3M3bnh5T0twWk5tMHkxendUQzRzVUdqNzdtY3NGbmZ1SHJTVU02M0RfMzBQRlFRQThnMXFISTZWRVljTjVfdjE2cjQ?oc=5",
       "why": "Context only — Alladin's score is computed from price and volume, not from this headline. Read it before you act."
      },
      {
@@ -290,17 +283,25 @@
       "time": "13d ago",
       "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPWU82TXo0dnEyYUdIRkJQbmhUWU1aazdBYWU0ZFJ5V1hrU3JONUlUdnpjMlZ0Yk12TFBTeEg2X0pTTGVlUXM4QVZwWjRfdjNlaWxhR0VjX3FONUkyN3pIZWs5RHVLWmxzOFFNTGF0RUJIUldSOHBCVmZlWXUweDVXc2lWQzBpOXlWc3U5S05IVEs0RlNsYzdZeVBtaDRTdDIwRzVOek5OeVJnY0pyd2FkTVRIYndFWHRjdEFtN0dpbkFFX01KRkdOMkhVTjdVZjdnRFNBLWFIVU9SdG1k?oc=5",
       "why": "Context only — Alladin's score is computed from price and volume, not from this headline. Read it before you act."
+     },
+     {
+      "h": "Anup Kumar Saha assumes Kotak Mahindra Bank MD & CEO role",
+      "src": "scanx.trade",
+      "time": "20h ago",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQMndKbW1GMGtzcTFjV09ZNGpwemNzLXMxdkZQaml6SU1JNGpGT2dPbDQ2OWZ3c0Z1anNBck1MMDVZYWlQMnlPaE5BdnRLMTNIN3kwN3NiWjAtSjdoRjQ0a0RCVVVrRGVmS2tzTjJMVEYzVFhMRDUwYlk1SXlCdDZJejNqdmdMUEVscldZWndNTEhsNGg3VmtlaDkyTk9KV1p1N2NJQlpJcVZzeG1iSVlkQUJn?oc=5",
+      "why": "Context only — Alladin's score is computed from price and volume, not from this headline. Read it before you act."
      }
     ],
     "workcase": [
-     "Price holds the 20-day average of ₹517.57 and moves toward the first target of ₹540.58.",
-     "RSI turns up from 48.0, bringing momentum back in line with the primary moving average stack."
+     "Price is above both the 20- and 50-day averages, which are stacked bullishly.",
+     "The long-term 200-day trend is still up.",
+     "RSI at 49 — momentum is recovering from neutral.",
+     "Price sits +0.3% from its 20-day average — a reasonable entry zone."
     ],
     "failcase": [
-     "Negative MACD histogram at -1.962 drives price through the 60-day support of ₹504.5.",
-     "Volume remains soft below 1.0 relative volume, failing to absorb selling pressure."
+     "MACD remains below its signal line."
     ],
-    "invalidation": "A sustained print below the stop level of ₹501.55 falsifies the entry thesis.",
+    "invalidation": "A daily close below ₹502.65.",
     "chart": [
      {
       "d": "2026-09-21",
@@ -580,15 +581,9 @@
      },
      {
       "d": "2027-01-01",
-      "c": 518.0
+      "c": 519.1
      }
-    ],
-    "critique": "Entering a long position while the MACD histogram is negative at -1.962 and volume is trailing at 0.91 means buying into decelerating momentum right beneath the 52-week high resistance of ₹537.05.",
-    "news_read": {
-     "verdict": "MIXED",
-     "detail": "The assumption of office by the new MD and CEO is a material corporate event, but its directional price impact is uncertain, while the remaining headlines are either aged or technical noise."
-    },
-    "analyst": "Google Gemini"
+    ]
    },
    {
     "id": "sunpharma",
@@ -603,18 +598,18 @@
     "mode": "BUY NOW",
     "conviction": "MEDIUM",
     "score": 65,
-    "price": 2147.7,
-    "chg": 0.55,
+    "price": 2139.0,
+    "chg": 0.14,
     "entry": [
-     2141.26,
-     2158.44
+     2132.58,
+     2149.69
     ],
     "window": "First 60–90 minutes of the session",
-    "stop": 1999.36,
+    "stop": 1991.26,
     "targets": [
-     2345.49,
-     2480.93,
-     2661.51
+     2335.98,
+     2470.87,
+     2650.73
     ],
     "rr": "1 : 2.2",
     "risk_pct": 7.0,
@@ -626,13 +621,13 @@
      "Location": 2
     },
     "indicators": {
-     "rsi": 73.6,
-     "sma20": 2062.7,
-     "sma50": 1930.33,
-     "sma200": 1863.09,
-     "macd_hist": 1.501,
+     "rsi": 73.1,
+     "sma20": 2062.27,
+     "sma50": 1930.16,
+     "sma200": 1863.04,
+     "macd_hist": 0.945,
      "atr": 51.48,
-     "vol_ratio": 0.89,
+     "vol_ratio": 0.9,
      "resistance": 2206.2,
      "support": 1872.4,
      "hi52": 2206.2,
@@ -644,11 +639,11 @@
      "The long-term 200-day trend is still up."
     ],
     "sections": {
-     "THE CHART": "Last price 2,147.70. The 20-day average sits at 2,062.70 and the 50-day at 1,930.33, putting price +4.1% from its short-term mean. RSI(14) reads 74 and the MACD histogram is +1.50. Nearest resistance from the last 60 sessions is 2,206.20; the 20-session swing low is 1,872.40. Average true range is 51.48 (2.4% of price), which is what sets the stop distance below.",
+     "THE CHART": "Last price 2,139.00. The 20-day average sits at 2,062.27 and the 50-day at 1,930.16, putting price +3.7% from its short-term mean. RSI(14) reads 73 and the MACD histogram is +0.95. Nearest resistance from the last 60 sessions is 2,206.20; the 20-session swing low is 1,872.40. Average true range is 51.48 (2.4% of price), which is what sets the stop distance below.",
      "THE BUSINESS": "Sun Pharmaceutical sits in the healthcare sector. Alladin's engine scores price behaviour, not company filings — fundamentals are not modelled here, so treat this as a technical read and pair it with your own view of the business.",
-     "THE MACRO": "Over the last 20 sessions the stock has moved +13.0% against its own trend, and +0.8% over the last five. Its 52-week range is 1,548.00 to 2,206.20, so price is currently 91% of the way up that range.",
+     "THE MACRO": "Over the last 20 sessions the stock has moved +12.5% against its own trend, and +0.4% over the last five. Its 52-week range is 1,548.00 to 2,206.20, so price is currently 90% of the way up that range.",
      "THE CATALYST": "Alladin does not model scheduled events. Check the headlines below and the company's own calendar before entering — an earnings date inside the holding window changes the risk materially.",
-     "THE RISKS": "The setup fails on a close below 1,999.36, which is 7.0% under the entry midpoint. That level is placed beneath the recent swing low and roughly 1.6 ATR away, so normal volatility should not trigger it — but a gap through it will fill worse than the stop price.",
+     "THE RISKS": "The setup fails on a close below 1,991.26, which is 7.0% under the entry midpoint. That level is placed beneath the recent swing low and roughly 1.6 ATR away, so normal volatility should not trigger it — but a gap through it will fill worse than the stop price.",
      "THE SIGNAL": "Composite score reflects trend, momentum, volume and entry location computed from real OHLCV. The plan below is arithmetic on those levels: stop from swing low and ATR, targets at 1.3, 2.2 and 3.4 times the risk distance."
     },
     "news": [
@@ -660,17 +655,17 @@
       "why": "Context only — Alladin's score is computed from price and volume, not from this headline. Read it before you act."
      },
      {
+      "h": "Sun Pharmaceutical Industries rises Friday, outperforms market",
+      "src": "MarketWatch",
+      "time": "5h ago",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQcFJBck1DcUltTjh1NTZVa1c4M0N3a2xTYVFlalYxblgycVJTeDRxOUlVeTg2VVJ6Rl9qb1B2bFhpN3BtVG1IV0hMV3NnZDBIV3d3OUNjTnNLTnNlNHpMRndTbnh4NE1EYTdaWDVRLWlpNDBLSDNiWWhEVzNJOEJ0Q3kxN0RmS2txelg5M2pyLVRQeHFrc0xzR2Fod0xrRGtmRnppLXBVZzJIbF80emFCUmFtalBkQmZ4?oc=5",
+      "why": "Context only — Alladin's score is computed from price and volume, not from this headline. Read it before you act."
+     },
+     {
       "h": "Sun Pharma market cap nears ₹5 trillion; stock hits new high, gains 2%",
       "src": "Business Standard",
       "time": "16d ago",
       "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOcDFyZEUwOVVvVXkxLVR3UmZDR3lybkU4R1MyVHFhcWtWOGhIVms4V0NzRWdNVngxQlp0VG1HaUNFM3A4U0RRZTVUdjdMbXJiRjFkcjJrZlhPQlpxN3ZzWm9tMHRZNWRCaTRlQkU1a1J1bEZKZ2dreXVWYXlnMU9qbjRyamZVblZuQ3I5emN1dTdVVkJCNzlMWnVoNmU2MWtDQVRnMExpWTBqMFItZGphZF9YM0lLZFNYbW1uN1draWpBcTF6YzNleDVmSlJoUdIB0wFBVV95cUxORkVrMWgwOUthVFZWTVVUa05uazFQbm96N1c0ZFVGTFFKbFlQd3p6RFZzNHNFMC13N2YwN3dpLUpETk53dzFaVDVqbnZiMm10bUFCQVFuTlNMRkQ1amxEWktMYmhJWmlWWndadUZVbE5takJERFkzTUZPWkxwYVFQUkU2b3BlUFR6NFZRcFRERnBrcGxpdDFELTlwM3dPQ1dsQVVLMlY2bEd1NGZKaFBEOGpxZFJGc0dGeGVvdmRjUUktTkY2SGQ0WHRDR2IxQnFiQkc0?oc=5",
-      "why": "Context only — Alladin's score is computed from price and volume, not from this headline. Read it before you act."
-     },
-     {
-      "h": "Sun Pharma Completes Acquisition of Organon & Co.",
-      "src": "Nasdaq",
-      "time": "21d ago",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOZFZGSDBBcTZpTVRnc0Y1ZkVGcm1ITnViWU52eVB6bGpZTmlkbWY2X3gwOUNyUEFSUjNUanRKc0hKTkM1ZTNRblBNczJINWN0R05UTEdtYmNXMHhfOENnOTBGSmpiNmxqZmwtMmVEWU9JMXVLRnNQQjFoWjkyeHVfUg?oc=5",
       "why": "Context only — Alladin's score is computed from price and volume, not from this headline. Read it before you act."
      }
     ],
@@ -680,10 +675,10 @@
      "MACD sits above its signal line — the momentum cross is positive."
     ],
     "failcase": [
-     "RSI at 74 is overbought; entries here carry pullback risk.",
-     "Price is 4.1% extended above its 20-day average."
+     "RSI at 73 is overbought; entries here carry pullback risk.",
+     "Price is 3.7% extended above its 20-day average."
     ],
-    "invalidation": "A daily close below ₹1,999.36.",
+    "invalidation": "A daily close below ₹1,991.26.",
     "chart": [
      {
       "d": "2026-09-21",
@@ -963,7 +958,7 @@
      },
      {
       "d": "2027-01-01",
-      "c": 2147.7
+      "c": 2139.0
      }
     ]
    },
@@ -980,21 +975,21 @@
     "mode": "BUY NOW",
     "conviction": "MEDIUM",
     "score": 60,
-    "price": 4209.1,
-    "chg": 0.22,
+    "price": 4193.5,
+    "chg": -0.15,
     "entry": [
-     4196.47,
-     4230.15
+     4180.92,
+     4214.47
     ],
     "window": "First 60–90 minutes of the session",
     "stop": 4071.84,
     "targets": [
-     4397.22,
-     4524.54,
-     4694.31
+     4361.31,
+     4474.58,
+     4625.6
     ],
     "rr": "1 : 2.2",
-    "risk_pct": 3.36,
+    "risk_pct": 3.0,
     "size": 5.0,
     "scores": {
      "Technical": 3,
@@ -1003,13 +998,13 @@
      "Location": 5
     },
     "indicators": {
-     "rsi": 56.1,
-     "sma20": 4211.7,
-     "sma50": 4093.08,
-     "sma200": 3958.03,
-     "macd_hist": -14.878,
+     "rsi": 54.0,
+     "sma20": 4210.92,
+     "sma50": 4092.77,
+     "sma200": 3957.95,
+     "macd_hist": -15.874,
      "atr": 72.87,
-     "vol_ratio": 0.7,
+     "vol_ratio": 0.71,
      "resistance": 4363.7,
      "support": 4080.0,
      "hi52": 4440.0,
@@ -1017,50 +1012,50 @@
     },
     "thesis": [
      "Price holds above the 50-day average, though the short-term average has not confirmed.",
-     "RSI at 56 — strength with room left before exhaustion.",
-     "Price sits -0.1% from its 20-day average — a reasonable entry zone.",
+     "RSI at 54 — strength with room left before exhaustion.",
+     "Price sits -0.4% from its 20-day average — a reasonable entry zone.",
      "The long-term 200-day trend is still up."
     ],
     "sections": {
-     "THE CHART": "Last price 4,209.10. The 20-day average sits at 4,211.70 and the 50-day at 4,093.08, putting price -0.1% from its short-term mean. RSI(14) reads 56 and the MACD histogram is -14.88. Nearest resistance from the last 60 sessions is 4,363.70; the 20-session swing low is 4,080.00. Average true range is 72.87 (1.7% of price), which is what sets the stop distance below.",
+     "THE CHART": "Last price 4,193.50. The 20-day average sits at 4,210.92 and the 50-day at 4,092.77, putting price -0.4% from its short-term mean. RSI(14) reads 54 and the MACD histogram is -15.87. Nearest resistance from the last 60 sessions is 4,363.70; the 20-session swing low is 4,080.00. Average true range is 72.87 (1.7% of price), which is what sets the stop distance below.",
      "THE BUSINESS": "Larsen & Toubro sits in the industrials sector. Alladin's engine scores price behaviour, not company filings — fundamentals are not modelled here, so treat this as a technical read and pair it with your own view of the business.",
-     "THE MACRO": "Over the last 20 sessions the stock has moved +1.9% against its own trend, and -0.3% over the last five. Its 52-week range is 2,965.30 to 4,440.00, so price is currently 84% of the way up that range.",
+     "THE MACRO": "Over the last 20 sessions the stock has moved +1.5% against its own trend, and -0.6% over the last five. Its 52-week range is 2,965.30 to 4,440.00, so price is currently 83% of the way up that range.",
      "THE CATALYST": "Alladin does not model scheduled events. Check the headlines below and the company's own calendar before entering — an earnings date inside the holding window changes the risk materially.",
-     "THE RISKS": "The setup fails on a close below 4,071.84, which is 3.4% under the entry midpoint. That level is placed beneath the recent swing low and roughly 1.6 ATR away, so normal volatility should not trigger it — but a gap through it will fill worse than the stop price.",
+     "THE RISKS": "The setup fails on a close below 4,071.84, which is 3.0% under the entry midpoint. That level is placed beneath the recent swing low and roughly 1.6 ATR away, so normal volatility should not trigger it — but a gap through it will fill worse than the stop price.",
      "THE SIGNAL": "Composite score reflects trend, momentum, volume and entry location computed from real OHLCV. The plan below is arithmetic on those levels: stop from swing low and ATR, targets at 1.3, 2.2 and 3.4 times the risk distance."
     },
     "news": [
      {
       "h": "L&T Technology Services Bags $68.62 Million Five-Year Deal for Industrial Technology Solutions",
       "src": "Kotak Neo",
-      "time": "2h ago",
+      "time": "6h ago",
       "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNTXlJd1RGZDl5d1Z1V01pYzhSSHUzS1hmV05RVnEwSXl1MFpkTU9rWDZiLVU3UzhSRWNLbFZ6NEE2RzYxLWFrYW5NOHE5VzhqVGJxRHBhejBfaXNjMVE2WGdpcEpTQXYyRXRNN1pxTWQ4am10dUs5eGwyWDdvVVItTnNYc1dqZXBxSGhXR2tGSC1HUEhQUWNfLURaRFgtRW5sWnMwdXlaR0U5RUdQbUNiWGhLMWxyNDVhNHdPTmxmZEVaUGZGRk5FUjctX2x1bC1S?oc=5",
       "why": "Context only — Alladin's score is computed from price and volume, not from this headline. Read it before you act."
      },
      {
-      "h": "Stocks to watch: Cupid, Lupin, Adani Energy, NCC, L&T, HDFC Life, Axis Bank",
+      "h": "Larsen & Toubro gains 2%; stock nears record high after 20% rally in 2 mths",
       "src": "Business Standard",
-      "time": "7h ago",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQSGk2RnlfTjFrSjNpY1RkYi1mU2hhTFFpZ2wwVkN4bS1jaURGTHdhWTJmSHBsRjVhTV8tNWEwRlpaSi12Zk1hZUpGdi1EWnJwZ0JnSEtHWnZsbU0zQjNmYVMyUnNjcV8zUTdaREVPVjlTUVM5eG1PT3ZQWWpWTGRCLUl6bnhISGRlVnl1VF9fYXZUd04wVEV2clhNci1TRzhTOEZJc2drRFNXWmZrN2E4aEJPTmlPYnEyREE4aHYwa3ljWUd3bGxDWGtDdVM2ejBK0gHWAUFVX3lxTE9VRTFlM3NoVndkdDhWQm5NTnkzd2lmMnEyaGlLcmFEbHVCb01yc21vUXBDN1lTZ1V0U1ktYzQ1VWM1bWNRMGpzT2ZvTzFaU3pQQlNxaUxRU01qZGpiZUFaOWlNQS1LNnBiTHhZLVMyZGk4WkNzY003QU9iemVtTElpWVJpNVVXaFlYcXQzTEp5TWMtVWdZNTJpRlJCRU95XzNKYjhtTlJXYUhQSTdrUFdXR1NlNUZGcHZlSUIwdVdOeENQUXdBUGVwVzBMRy1KNi1ZTDJzdGc?oc=5",
+      "time": "16d ago",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNMFViTENPcmp3cWVyelpKZ0w5MUl2LTM5WTFCUWtGWVlvTlQyZlNjbDRlU2VHaFM0c1NRaDgySTY2X25kQ2ZiNlJ4S3dBNlYwQ2g3ckRpaGx1aGIzcWFFSkRzVjNxS3lIOVpNMFBjWGY3UGE0VE96RUQ0c2hfZWV3WnotblNtUFVZSk1FZVN6dVhyN0JyVXIzNFQ3V09qSGotRVpHYWs4MjN1Zl9iYnN6aEhzWnlqaHd0SWVuM1JFcjZVLTMydHBndzdjMTZ6OHZmX3RKeGpn0gHbAUFVX3lxTE5fNlNkYWx1UkxHdFFOUEh2Zzd3UE1uMHhuMHdfT0JJZzVGUU5HVVhyWjZDQXExMFJHbkpmNDdrY0ZZdzBLZHhSUzd4bURMalRrMjREd3dCX21ic2xrbmR6cm45RmgxN1FneFh6UU1HVmpQcFU3d1V2WXN1TFc3QkR2VjZKTjk0cjBOSjdsVndIN3JaYjNhX0hKbUtPUXVsSm5hUnZkekRkc1RDaDl0dWFFQ2w3ZXlrSjN3U3IyYTRsRGx5bXptZWQzeGpEZE5FRXUxOWdvQXNHVTEtWQ?oc=5",
       "why": "Context only — Alladin's score is computed from price and volume, not from this headline. Read it before you act."
      },
      {
-      "h": "Stocks to Watch Today: Ion Exchange, Rail Vikas Nigam, Bajel Projects, Viviana Power, NCC, Lupin, Larsen...",
-      "src": "Moneycontrol.com",
-      "time": "8h ago",
-      "url": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxOYlI3LXQ0bHp1R2JvTVFNYmF3d2t3SHVGWEFDODA1S3FOTEw4MHZDMHU5UVRJampkM2xYZjFvV2xaR2Npck5kTDIzajNYYlRXLVd2RVcxSnI2Rm9UTkhEZU1felI1Unc3SEp2U21XSmpzdnh4Y1JaSXViMzZvbU12b2paREtra1NVQTlkRW9QOXh5OThvLXJ4ZUxHaFl4WlE4NXBDcFhHM01GSzZkUlk5bzg2TDJVMndHR0dXVG4ySTZFSVYyU2xfcVRsVlNzSTRaeU5VYVN0WVQ1cnpaZXI2VDhtcFVWQzMxc19PNktNRTk3V1Z1UjI2REFjYjlTWHBlTU9FbENNT0pMelRoY1lNTjdEeTNfQnNCSVV0M0FGWWdGRmpnamY4dnIzeG9MbEVqM2l0cVhMVndOSFJVT3hfVVQ2b9IByAJBVV95cUxQaXJmYVB0UE5ycEY5OWJXSVRiS0hCR3Q4U011SWFjZGhvSVZxZ2o4VDdYNzFUdGEzNkIzemdJVlVuejVSVDdfMkJJTjgycERia2NyTlgyeFRCUXpwSU5zSE9pbkVBNmF0bHFYUGxRRzdCX0dscmt0TTg4a005NEZFNng5SGJEMzB3TEFDeWFpX2RUVFNLMDk1OGtReXBveExCWGxzVlJLbmJ0V3NaY3dPX1lNV1J2aTZHbUw2a2x5UU1CekR2TVR0T1NfMTNvcnFKWlhEaW44am9IMWd3d2xpajF2b1hJSl9ZWEd3NjBVRVRjNVBnNmtBNkZKVXpqOHRfbkplRThxMFZRUGdhZUZOZUlJTlR6UXBRUUl4b1NLTmNXd3FZYzdsVHB0em9qREsxd0lHUkZTR2hJdWtSc1JrcV8tZHZuSDZt?oc=5",
+      "h": "Larsen & Toubro advances Friday, outperforms market",
+      "src": "MarketWatch",
+      "time": "5h ago",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNdHpldXkyaHdNeVdNaTFxLUhVS3g3ckZ6RFRrdjRUTXVkbmlFWXRfbzdlVDltUERIcTAyb0o1TjUwQmxMS05DUUo5X1Z3TmREdE1yUkhNcEhKdEthWEh6aFh6ZzVyWFJldG5MdWdxTVRDZmJwYjVpZmZjdmU5YW1IMVc1TTRPSkVHcWtoMzBWWHRpZFAtVTFKeFBzSzRhN2FjZnVyMXlPOA?oc=5",
       "why": "Context only — Alladin's score is computed from price and volume, not from this headline. Read it before you act."
      }
     ],
     "workcase": [
      "Price holds above the 50-day average, though the short-term average has not confirmed.",
      "The long-term 200-day trend is still up.",
-     "RSI at 56 — strength with room left before exhaustion.",
-     "Price sits -0.1% from its 20-day average — a reasonable entry zone."
+     "RSI at 54 — strength with room left before exhaustion.",
+     "Price sits -0.4% from its 20-day average — a reasonable entry zone."
     ],
     "failcase": [
      "MACD remains below its signal line.",
-     "Volume is only 0.70× average — conviction behind the move is thin."
+     "Volume is only 0.71× average — conviction behind the move is thin."
     ],
     "invalidation": "A daily close below ₹4,071.84.",
     "chart": [
@@ -1342,7 +1337,7 @@
      },
      {
       "d": "2027-01-01",
-      "c": 4209.1
+      "c": 4193.5
      }
     ]
    }
@@ -1421,14 +1416,14 @@
      {
       "h": "Amazon, Meta, Shopify: A look at some of Wall Street analysts' favorite stocks heading into 2027",
       "src": "CNBC",
-      "time": "2d ago",
+      "time": "3d ago",
       "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPOFlhMi15QjNGNGtzc19Mck8xczQyY0c5V2F4alEzblh1Y0xHSExPb3ZiQmN2d19NX1JyODFkd0pERmxQRU5lZm45VUp6WnZuOTlkY0UwOEU4a05HUU9LRkxaemZhdzJuVTB6N1pMMW1LOGlzOHM0SV82UmVXLUZGYm52czZsbVFRdnpn?oc=5",
       "why": "Context only — Alladin's score is computed from price and volume, not from this headline. Read it before you act."
      },
      {
       "h": "If You Bought $1,000 of Facebook Stock in 2016 and Never Sold, Here's What You'd Have Today",
       "src": "24/7 Wall St.",
-      "time": "15h ago",
+      "time": "22h ago",
       "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQQmt6VGJ3S3BZV2JjYTBrcEZ0eWhhazE5amlJZFhsRHVfWkEybWp1VkxXd3pMTXRmbWpsbkNWS3l5TG1maHpWclo1OUhGOHZsZmkteDY4Y0YwR255b01DdWlwOVpSUzBUUzJ3SENuLTUybGltTWY0UDZlN2xyS1V2M3VpQktHak9wTVgyOFc5bGRzNjYzOXBYWmw3UXA0a0d4M21fTmdXRXBJanpra2VMRkdlTEZnVmx6M0RxQmpKVkRJanBfam1rQ3hR?oc=5",
       "why": "Context only — Alladin's score is computed from price and volume, not from this headline. Read it before you act."
      }
@@ -1790,10 +1785,10 @@
     },
     "news": [
      {
-      "h": "Where Visa Stock Could Trade by 2030 if Earnings Keep Compounding",
+      "h": "Visa Stock Has Soared 27% This Year. Is There More Room to Run in 2027?",
       "src": "The Motley Fool",
-      "time": "23h ago",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQX2Z4V21QYXVGZEtKRnp4ZTNvX2ZpQlhoSEtDWVNnV0xRWUpiZ2hvSGd3MHlWOVJ3bXN2d01feHhrY0hQUXMzSm5yOGtEUzdzSnpQRlV0Um4wQ3Y4cE1NeUU1bnc0eS16X0gtcG5MR3dnLVpmeS1FZ3pGQ3FsOHV4NVRqcW9WaTZweGZ6LTJNSFpWV0hmZ1J0VWJ5TENub3JNVTZNWndyUkd2Zm5B?oc=5",
+      "time": "4h ago",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPU2E1MG1tU2dEaDFQV2VLZWFxRnBYUmdHOHNHRU5vME05c01MR19VZ3VlTkxoaTR4YzRuWFlxMG1US0JPTVBMYXZrZW1TRXoyYXpLUFN0aVNQeDdtd1lCMWIxZ2QybTZOaVlEWGlDRWJoR0ZLY3Q0a1lpUThoQ3BaXzN6T2dpREllNjNFbk5XYmRYV3FFZjVYZGtldFBQaE9vb2pCTHZvQ1JGaFkwRm1UYw?oc=5",
       "why": "Context only — Alladin's score is computed from price and volume, not from this headline. Read it before you act."
      },
      {
@@ -1804,10 +1799,10 @@
       "why": "Context only — Alladin's score is computed from price and volume, not from this headline. Read it before you act."
      },
      {
-      "h": "Is Visa Stock a Buy, Sell, or Hold Within 1% of Its 52-Week High?",
-      "src": "Yahoo Finance",
+      "h": "Visa Or JPMorgan Stock: Which Should You Buy?",
+      "src": "Trefis",
       "time": "1d ago",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxONmxwSkJYNi1KbVIydmVTTFQzUmh3X3ZialpJV2M2dkp0M0o5M0dHdElZTDlSQmx6OVI2YmxEZ3BFMTZqWS1BRm1GM1VJMk1fa2hBYTRiNTZKNlM2M2NMX3hsSUxCVlBkazN5OTlIYjdJNEJOb0NKMjBEUGZmNHI2a2ZJdTFKNVA5ZUM2ZHpfRlc3R3c?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPb1BxTllHaXZySDc4MTU1LUdkLWVzM0xVTVZBNS02V2ZxdWI4X0wxTUtEamxOcng0ZHQ5clRhZ293dlRZRFRTQ1ZHeUNzRk1jNTlNcjdKMDQ5TkkyMVptRGowLXl3QXlmM25fZmNSWFB4NFE2bUV5cDZaanBCRjZJV0RES2NWMVJaelk5ZDFNX3RxNlE2YzM3WnB2Wk96MWpPdnYzT0VrV1loS0Z6a0ZDQTcwRVQxTkppbWNHOXR3SU05Mk9mSjNlbzVqdjJMM29ua3lQbVZVVkJUWjQ?oc=5",
       "why": "Context only — Alladin's score is computed from price and volume, not from this headline. Read it before you act."
      }
     ],
@@ -2177,15 +2172,15 @@
      {
       "h": "Amazon stock crushes Microsoft, Alphabet, Meta, and Oracle in 2026 as AWS fuels its AI comeback",
       "src": "Yahoo Finance",
-      "time": "19h ago",
+      "time": "1d ago",
       "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQb2Q2eTAyRWQzZWFqX1BuQ2s5S1VYT0QxQ24yUnlOcklZZDRVcDRfMmVtbEthQlpXQUR6UTVyaHVIODdTV0tickZpNVAzMlJqRWFyX0J4OV9FcjNySTl2am4yOFdtZlJ0SDdMN0c3NW5id3RWdW9VTzdPelpCbkh5eU9rN0p1WFE3NmtGZXJ0aF80bEg2QkJyc1Y3OXZYVHctUnFweXM1RVdkSTlxeW1yME9GeHRHa2xzaUItOW5YRENtLUNxU3VqRng4bUdOdGFUQ01zdHdfdWMzYlRrNlRHd2pZS1JPV252RUx4MQ?oc=5",
       "why": "Context only — Alladin's score is computed from price and volume, not from this headline. Read it before you act."
      },
      {
-      "h": "I Own Alphabet and Amazon Stock. Do I Really Need to Own Anthropic, Too?",
+      "h": "3 Great Companies on My Watch List for 2027, and the Stock Price I'd Want for Each",
       "src": "The Motley Fool",
       "time": "1d ago",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPV0g0SnA0NkZMRFRVbUJRbU9Za1hYbm9rdFFHbG55aFZnQ0k3Zm9WN3pWb3VVNFNHOGYzXzNONTlCX1dwVS1mbjk4bmljUlJoNGk4QWJ3cllvV19RTUFvcU5aY29PVFdoazhqM1h3aE1kcFpweTVMMEFSTmRqaUZWNFdfeTZ1NGtsYTRHY3ZDamItQnVFeWJVM2tTX09sa3pxX3hhT21oazc1dEtZUE12Q2hn?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQVVp3eTdUaTdacWxmbjVzcVZhaTBlRkt6N05jSTJFT19RYk4zUHZnQ1lvcGtDU19Fenhycm8yaDBFWlc1bmh3cHJOR0E2RTNRRVhBa0V0b01vVzRBYVZUczMyanhQVnQtNjBYazVRNm5iTk5FNUswMEpzdG5JNkJrV1NwcHNXV2lvQW5icWVydVlBNjRLOEpUZUluMjR5dlllTVp2ZXlhUWwxNXBSeVRjc2pIRHdXclBlV0VkbjRVWkp5Zw?oc=5",
       "why": "Context only — Alladin's score is computed from price and volume, not from this headline. Read it before you act."
      }
     ],
@@ -2506,8 +2501,8 @@
    "ticker": "KOTAKBANK",
    "name": "Kotak Mahindra Bank",
    "cur": "₹",
-   "px": 518.0,
-   "chg": -0.71,
+   "px": 519.1,
+   "chg": -0.5,
    "score": 7.0
   },
   {
@@ -2522,8 +2517,8 @@
    "ticker": "SUNPHARMA",
    "name": "Sun Pharmaceutical",
    "cur": "₹",
-   "px": 2147.7,
-   "chg": 0.55,
+   "px": 2139.0,
+   "chg": 0.14,
    "score": 6.5
   },
   {
@@ -2546,24 +2541,22 @@
    "ticker": "LT",
    "name": "Larsen & Toubro",
    "cur": "₹",
-   "px": 4209.1,
-   "chg": 0.22,
+   "px": 4193.5,
+   "chg": -0.15,
    "score": 6.0
   }
  ],
  "analysis": {
-  "enabled": true,
-  "model": "Google Gemini",
-  "provider": "gemini",
-  "analysed": 1,
-  "failed": [
-   "SUNPHARMA: JSONDecodeError: Expecting ',' delimiter: line 15 column 3 (char 1686)",
-   "LT: JSONDecodeError: Expecting ',' delimiter: line 15 column 3 (char 1787)",
-   "META: ValueError: no JSON object in response",
-   "V: ValueError: no JSON object in response",
-   "AMZN: ValueError: no JSON object in response"
-  ],
-  "scope": "Google Gemini wrote the thesis, the analysis sections, the bull and bear cases, the news read and the critique. It never chose a stock and never set a price — every level on this page is arithmetic from the rule engine."
+  "enabled": false,
+  "reason": "Every analysis attempt failed; showing computed analysis instead.",
+  "errors": [
+   "KOTAKBANK: RuntimeError: HTTP 400: { \"error\": { \"code\": 400, \"message\": \"Developer instruction is not enabled for this model\", \"status\": \"INVALID_ARGUMENT\" } }",
+   "SUNPHARMA: RuntimeError: HTTP 400: { \"error\": { \"code\": 400, \"message\": \"Developer instruction is not enabled for this model\", \"status\": \"INVALID_ARGUMENT\" } }",
+   "LT: RuntimeError: HTTP 400: { \"error\": { \"code\": 400, \"message\": \"Developer instruction is not enabled for this model\", \"status\": \"INVALID_ARGUMENT\" } }",
+   "META: RuntimeError: HTTP 400: { \"error\": { \"code\": 400, \"message\": \"Developer instruction is not enabled for this model\", \"status\": \"INVALID_ARGUMENT\" } }",
+   "V: RuntimeError: HTTP 400: { \"error\": { \"code\": 400, \"message\": \"Developer instruction is not enabled for this model\", \"status\": \"INVALID_ARGUMENT\" } }",
+   "AMZN: RuntimeError: HTTP 400: { \"error\": { \"code\": 400, \"message\": \"Developer instruction is not enabled for this model\", \"status\": \"INVALID_ARGUMENT\" } }"
+  ]
  },
  "live": {
   "started": "2026-09-04",
@@ -3757,12 +3750,12 @@
     "fill_price": 4730.0,
     "exit_on": null,
     "exit_price": null,
-    "ret": 0.29,
+    "ret": 0.42,
     "mfe": 0.87,
     "mae": -0.92,
     "bars_held": 1,
     "note": null,
-    "last_checked": "2027-01-01T14:59:31.103298+05:30"
+    "last_checked": "2027-01-01T21:42:59.402151+05:30"
    }
   },
   {
@@ -3804,12 +3797,12 @@
     "fill_price": 2140.73,
     "exit_on": null,
     "exit_price": null,
-    "ret": 0.33,
+    "ret": -0.08,
     "mfe": 0.67,
     "mae": -0.97,
     "bars_held": 1,
     "note": null,
-    "last_checked": "2027-01-01T14:59:31.103298+05:30"
+    "last_checked": "2027-01-01T21:42:59.402151+05:30"
    }
   },
   {
@@ -3898,12 +3891,12 @@
     "fill_price": 4191.18,
     "exit_on": null,
     "exit_price": null,
-    "ret": 0.43,
+    "ret": 0.06,
     "mfe": 0.71,
     "mae": -0.74,
     "bars_held": 1,
     "note": null,
-    "last_checked": "2027-01-01T14:59:31.103298+05:30"
+    "last_checked": "2027-01-01T21:42:59.402151+05:30"
    }
   }
  ],
@@ -6335,10 +6328,10 @@
    },
    {
     "date": "2026-12-24",
-    "ind": -0.568,
+    "ind": -0.685,
     "usa": 0.0,
-    "all": -0.023,
-    "eq": 99441.22,
+    "all": -0.027,
+    "eq": 99436.54,
     "n": 2
    }
   ],
@@ -6354,7 +6347,7 @@
     "tips": 862,
     "win": 41.6,
     "avg": -0.31,
-    "ret": -10.79
+    "ret": -10.8
    },
    "usa": {
     "tips": 846,
@@ -6366,7 +6359,7 @@
   "sectors": [
    [
     "Industrials",
-    3.27
+    3.25
    ],
    [
     "Energy",
@@ -6382,7 +6375,7 @@
    ],
    [
     "Consumer",
-    -3.22
+    -3.21
    ],
    [
     "Communication",
@@ -6394,7 +6387,7 @@
     "tips": 856,
     "win": 45.2,
     "avg": -0.14,
-    "ret": -4.85
+    "ret": -4.86
    },
    "medium": {
     "tips": 852,
